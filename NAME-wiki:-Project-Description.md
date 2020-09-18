@@ -8,14 +8,14 @@
         <h3>Must Have<br /></h3>
         <ul role="list">
             <li>User can search for a song and display detailed data about that song</li>
-            <li>From the requested song a list of similar songs will be displayed</li>
-            <li>Compare songs based on specific qualities (genre, artist, album, etc)</li>
-            <li>The user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)</li>
+            <li>Compare two or more songs based on specific qualities (genre, artist, album, etc)</li>
+            <li>After entering one song, the user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)</li>
+            <li>The user should also be able to generate a list of similar songs after entering two or more songs as an input</li>
         </ul>
         <h3>Should Have</h3>
         <ul role="list">
-            <li>The ability to enter multiple songs and compare all of them (as opposed to 2 at a time)</li>
-            <li>The ability to enter multiple songs and generate a list of similar songs from them (as opposed to just from one song)</li>
+            <li>When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs) </li>
+            <When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)>
             <li>Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists</li>
             <li>Allow logged in users to generate a list of similar songs based on an existing Spotify playlist, (again with the ability to choose which song qualities they want to consider)</li>
             <li>Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)</li>
@@ -27,6 +27,7 @@
             <li>Let the user make fancy plots of the similarites between different songs</li>
             <li>Use machine learning to predict what genre a song should belong to</li>
             <li>Use lyrics API to compare songs based on properties of their lyrics</li>
+            <li>Rather than just a list of songs, an actual playlist or soundbytes of songs will be generated</li>
         </ul>
         <h3>Technology</h3>
         <ul role="list">
