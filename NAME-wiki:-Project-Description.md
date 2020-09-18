@@ -10,12 +10,12 @@
             <li>User can search for a song and display detailed data about that song</li>
             <li>From the requested song a list of similar songs will be displayed</li>
             <li>Compare songs based on specific qualities (genre, artist, album, etc)</li>
-            <li>Generate playlists based on the other must haves: in particular, the user has control over which qualities will be considered when generating a new playlist</li>
+            <li>The user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)</li>
         </ul>
         <h3>Should Have</h3>
         <ul role="list">
             <li>The ability to enter multiple songs and compare all of them (as opposed to 2 at a time)</li>
-            <li></li>
+            <li>The ability to enter multiple songs and generate a list of similar songs from them</li>
             <li></li>
             <li></li>
         </ul>
@@ -34,7 +34,7 @@
         </ul>
         <h2>Group Members</h2>
         <ul role="list" class="list">
-            <li>Elizabeth Reid &lt;&gt;</li>
+            <li>Elizabeth Reid &lt;emr237@mail.usask.ca&gt;</li>
             <li>Sean Warren &lt;&gt;</li>
             <li>Benjamin Camplin &lt;&gt;</li>
             <li>Laurence Craig Garcia &lt;lsg913@usask.ca&gt;</li>
