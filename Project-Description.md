@@ -1,7 +1,7 @@
 <html>
     <body>
         <p>
-            <strong><em>NAME </em></strong>is a piece of software to compare songs using the Spotify API. <strong><em>NAME </em></strong>will help the user find other similar songs to the ones they are interested in, as well as detailed
+            <strong><em>NAME (Nearly Analogous Music Engine) </em></strong>is a piece of software to compare songs using the Spotify API. <strong><em>NAME </em></strong>will help the user find other similar songs to the ones they are interested in, as well as detailed
             info about their favorite songs. We feel that Spotify&#x27;s current &quot;radio&quot; system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre,
             artist, album, tempo, total number of bars, etc) and provide the user with a more indepth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music. <br />
         </p>
