@@ -38,7 +38,7 @@
         <h2>Group Members</h2>
         <ul role="list" class="list">
             <li>Elizabeth Reid &lt;emr237@mail.usask.ca&gt;</li>
-            <li>Sean Warren &lt;&gt;</li>
+            <li>Sean Warren &lt;smw279@mail.usask.ca&gt;</li>
             <li>Benjamin Camplin &lt;&gt;</li>
             <li>Laurence Craig Garcia &lt;lsg913@usask.ca&gt;</li>
             <li>Michael Coquet &lt;mic224@usask.ca&gt;</li>
