@@ -2,15 +2,15 @@
     <body>
         <p>
             <strong><em>NAME </em></strong>is a piece of software to compare songs using the Spotify API. <strong><em>NAME </em></strong>will help the user find other similar songs to the ones they are interested in, as well as detailed
-            info about their favorite songs. Spotify&#x27;s current &quot;radio&quot; system, we feel is sorely lacking and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre,
-            artist, album, tempo, total number of bars, etc) and provide the user with a more indepth way to unearth new tunes.<br />
+            info about their favorite songs. We feel that Spotify&#x27;s current &quot;radio&quot; system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre,
+            artist, album, tempo, total number of bars, etc) and provide the user with a more indepth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music. <br />
         </p>
         <h3>Must Have<br /></h3>
         <ul role="list">
             <li>User can search for a song and display detailed data about that song</li>
             <li>From the requested song a list of similar songs will be displayed</li>
             <li>Compare songs based on specific qualities (genre, artist, album, etc)</li>
-            <li>Generate playlists based on the other must haves</li>
+            <li>Generate playlists based on the other must haves: in particular, the user has control over which qualities will be considered when generating a new playlist</li>
         </ul>
         <h3>Should Have</h3>
         <ul role="list">
