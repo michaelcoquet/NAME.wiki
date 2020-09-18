@@ -1,6 +1,5 @@
 <html>
     <body>
-        <h1 class="heading">Group 5 Project Name</h1>
         <p>
             <strong><em>NAME </em></strong>is a piece of software to compare songs using the Spotify API. <strong><em>NAME </em></strong>will help the user find other similar songs to the ones they are interested in, as well as detailed
             info about their favorite songs. Spotify&#x27;s current &quot;radio&quot; system, we feel is sorely lacking and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre,
