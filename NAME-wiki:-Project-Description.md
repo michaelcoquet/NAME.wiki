@@ -15,15 +15,17 @@
         <h3>Should Have</h3>
         <ul role="list">
             <li>The ability to enter multiple songs and compare all of them (as opposed to 2 at a time)</li>
-            <li>The ability to enter multiple songs and generate a list of similar songs from them</li>
-            <li></li>
-            <li></li>
+            <li>The ability to enter multiple songs and generate a list of similar songs from them (as opposed to just from one song)</li>
+            <li>Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists</li>
+            <li>Allow logged in users to generate a list of similar songs based on an existing Spotify playlist, (again with the ability to choose which song qualities they want to consider)</li>
+            <li>Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)</li>
         </ul>
         <h3>Could Have</h3>
         <ul role="list">
-            <li>Use data from Spotify users account (favorites lists, etc) to find songs</li>
+            <li>Search by artist or album, and compare the song data from one album to another, or one artist to another</li>
+            <li>Display and compare song data from specific genres rather than a list of songs</li>
             <li>Let the user make fancy plots of the similarites between different songs</li>
-            <li>Use machine learning to predict what genre a song should belong too</li>
+            <li>Use machine learning to predict what genre a song should belong to</li>
             <li>Use lyrics API to compare songs based on properties of their lyrics</li>
         </ul>
         <h3>Technology</h3>
