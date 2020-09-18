@@ -15,7 +15,7 @@
         <h3>Should Have</h3>
         <ul role="list">
             <li>When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs) </li>
-            <When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)>
+            <li>When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)</li>
             <li>Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists</li>
             <li>Allow logged in users to generate a list of similar songs based on an existing Spotify playlist, (again with the ability to choose which song qualities they want to consider)</li>
             <li>Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)</li>
