@@ -1,0 +1,45 @@
+<html>
+    <body>
+        <h1 class="heading">Group 5 Project Name</h1>
+        <p>
+            <strong><em>NAME </em></strong>is a piece of software to compare songs using the Spotify API. <strong><em>NAME </em></strong>will help the user find other similar songs to the ones they are interested in, as well as detailed
+            info about their favorite songs. Spotify&#x27;s current &quot;radio&quot; system, we feel is sorely lacking and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre,
+            artist, album, tempo, total number of bars, etc) and provide the user with a more indept way to unearth new tunes.<br />
+        </p>
+        <h3>Must Have<br /></h3>
+        <ul role="list">
+            <li>User can search for a song and display detailed data about that song</li>
+            <li>From the requested song a list of similar songs will be displayed</li>
+            <li>Compare songs based on specific qualities (genre, artist, album, etc)</li>
+            <li>Generate playlists based on the other must haves</li>
+        </ul>
+        <h3>Should Have</h3>
+        <ul role="list">
+            <li>The ability to enter multiple songs and compare all of them (as opposed to 2 at a time)</li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+        <h3>Could Have</h3>
+        <ul role="list">
+            <li>Use data from Spotify users account (favorites lists, etc) to find songs</li>
+            <li>Let the user make fancy plots of the similarites between different songs</li>
+            <li>Use machine learning to predict what genre a song should belong too</li>
+            <li>Use lyrics API to compare songs based on properties of their lyrics</li>
+        </ul>
+        <h3>Technology</h3>
+        <ul role="list">
+            <li>Python</li>
+            <li>Spotify API</li>
+            <li>GUI library (tkinter/PyQt)</li>
+        </ul>
+        <h2>Group Members</h2>
+        <ul role="list" class="list">
+            <li>Elizabeth Reid &lt;&gt;</li>
+            <li>Sean Warren &lt;&gt;</li>
+            <li>Benjamin Camplin &lt;&gt;</li>
+            <li>Laurence Craig Garcia &lt;lsg913@usask.ca&gt;</li>
+            <li>Michael Coquet &lt;mic224@usask.ca&gt;</li>
+        </ul>
+    </body>
+</html>
