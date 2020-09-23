@@ -11,17 +11,17 @@ September 22, 2020 4:30pm on Discord
 
 # Agenda
 
-1. Inform about current progress of the project, discuss our plans for using the spotify API. Go over our project discription and prod for more feedback.
+1. Inform about current progress of the project, discuss our plans for using the Spotify API. Go over our project description and prod for more feedback.
 
-2. Actors: Is the spotify API an actor too? One actor could be a logged in user and another could be a non-logged in user, each with different use cases.
+2. Actors: Is the Spotify API an actor too? One actor could be a logged in user and another could be a non-logged in user, each with different use cases.
 
 3. Use Cases: discuss possible use cases for the different actors (eg logged in: get list of users favorite songs, non-logged in:  search for a song and get a list of similar songs, etc)
 
 # Notes
 
 1. Went over our project idea with TA and asked for feedback.
-   - Feedback: - We should merge our must-haves and should-have features
-               - We need to make sure the Spotify API gives us access to necessary data
+    - We should merge our must-haves and should-have features
+    - We need to make sure the Spotify API gives us access to necessary data
 
 2. Discussion over project actors
    - Is the API an actor? TA confirmed that the API itself is a main actor. Users are sub actors.
