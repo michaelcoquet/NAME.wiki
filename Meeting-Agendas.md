@@ -5,3 +5,11 @@ Meeting 1 (2020-09-22):
 2) Actors: Is the spotify API an actor too? One actor could be a logged in user and another could be a non-logged in user, each with different use cases.
 
 3) Use Cases: discuss possible use cases for the different actors (eg logged in: get list of users favorite songs, non-logged in:  search for a song and get a list of similar songs, etc)
+
+
+Meeting 2 (2020-09-25) (Not a TA meeting): 
+1) Go over everyone's experiences trying the Spotify API: any concerns?
+ 
+2) Decide how to proceed: Good to go with Spotify? Any other APIs we need? Address scoping issue? How are we splitting up work for milestone 1?
+
+3) Decide on chair/secretary, and possibly agenda for the next TA meeting.
