@@ -13,3 +13,9 @@ Meeting 2 (2020-09-25) (Not a TA meeting):
 2) Decide how to proceed: Good to go with Spotify? Any other APIs we need? Address scoping issue? How are we splitting up work for milestone 1?
 
 3) Decide on chair/secretary, and possibly agenda for the next TA meeting.
+
+Meeting 3 (2020-09-27) (Not a TA meeting): 
+1) Review API related issues again -> good to go? 
+2) Address scoping
+3) Assign tasks for milestone 1
+4) Assign secretary, chair for next meeting + plan agenda
