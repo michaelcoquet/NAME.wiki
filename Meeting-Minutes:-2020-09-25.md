@@ -1,3 +1,5 @@
+# Group 5 Meeting Minutes
+
 September 25, 2020 1:00pm on Discord
 
 ***Attendees***
