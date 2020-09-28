@@ -5,10 +5,10 @@ September 25, 2020 1:00pm on Discord
 ***Attendees***
 
 * Elizabeth Reid - Chair
-* Sean Warren - Secretary
+* Sean Warren
 * Benjamin Camplin
 * Laurence Craig Garcia
-* Michael Coquet
+* Michael Coquet - Secretary
 
 # Agenda
 
