@@ -4,11 +4,6 @@
 
 <div class=WordSection1>
 
-<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'>Preliminary
-list of actors, scenarios, and use cases</span></u></b></p>
-
-<p class=MsoNormal><u><span style='text-decoration:none'>&nbsp;</span></u></p>
-
 <p class=MsoNormal><b><u>List of Actors</u></b></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
