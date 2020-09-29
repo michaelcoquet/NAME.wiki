@@ -2,4 +2,4 @@
 
 [Project Discription](../Requirements/Project\ Description)
 
-[Meeting Minutes](../Meetings)
+[Meeting Minutes](../Meetings/)
