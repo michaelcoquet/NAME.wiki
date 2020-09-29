@@ -1,4 +1,4 @@
-Meeting 1 (2020-09-22):
+Meeting 1 (2020-09-22): [Test Link](Meeting-Minutes:-2020-09-22)
 
 1) Inform about current progress of the project, discuss our plans for using the spotify API. Go over our project discription and prod for more feedback.
 
