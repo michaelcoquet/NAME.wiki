@@ -1,115 +1,360 @@
-**Preliminary list of actors, scenarios, and use cases**
+<html>
 
-**List of Actors**
+<body lang=EN-CA>
 
-- Logged in user
-- Guest user (not logged in)
-- Spotify API
-- Family/Friends\*\*
+<div class=WordSection1>
 
-<code></code>
+<p class=MsoNormal><b><u><span style='font-size:14.0pt;line-height:107%'>Preliminary
+list of actors, scenarios, and use cases</span></u></b></p>
 
-**List of Scenarios**
+<p class=MsoNormal><u><span style='text-decoration:none'>&nbsp;</span></u></p>
 
-- A guest user looks up a song to find information just on that song
-  - Collect guest users request from interface and pass that to the API to find information on the users input.
-  - Potentially also start collecting a list of similar songs.
-  - Return the collected information back to the interface
-  - Have the data displayed neatly to the guest user
-- A guest user looks up a song to find songs which are similar based on the feature they are interested in.
-  - Collect guest users request from interface and pass that to the API to find information on the users input.
-  - Start collecting a list of similar songs.
-  - Returning the similar songs while still searching
-  - Potentially start playing the first song returned while searching
-  - Have the data displayed neatly to the guest user with the interface
-- A guest user enters 1 or more songs to compare based on some property to get information on similarities
-  - Collect guest users request from interface if the input includes multiple tracks then compare them based on the users given audio property
-  - Start collecting a list of similar songs.
-  - Returning the similar songs while still searching
-  - Potentially start playing the first song returned while searching
-  - Have the data displayed neatly to the guest user with the interface
-- A user logs into their Spotify account to find information on a song from their playlists, favorites, recent, search, etc.
-  - The user pushes the login button and is linked to the Spotify authentication system, whatever that might be, and is returned to our logged in interface
-  - The logged in user is displayed options to select their playlists, favorites, recently played songs, etc.
-  - If the user selects a song from their playlists, favorites, recently played songs then find similar songs for these songs
-  - If the user searches for a song/s then compare the input song/s
-  - Start collecting a list of similar songs.
-  - Returning the similar songs while still searching
-  - Potentially start playing the first song returned while searching
-  - Have the data displayed neatly to the guest user with the interface
-- A logged in user gets information on their listening habits (top artists, top tracks, average bpm favorites, etc.)
-  - Collect listening habit information on the logged in user
-  - Allow the user to find display the information for top artists, top tracks, etc.
-- A logged in user gets information on their friends&#39; playlists, and favorites.
-  - Give the logged in user an option to view their friend&#39;s playlists and favorites and allow the user to search for information, or similar songs, as that they find here.
-- A logged in user gets similar songs for a song/s in a friend&#39;s playlist, etc.
-  - See above
+<p class=MsoNormal><b><u>List of Actors</u></b></p>
 
-<code></code>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Logged in user</p>
 
-**Use Case 000 Log into Spotify**
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Guest user (not logged in)</p>
 
-**Primary Actors:**
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Spotify API</p>
 
-- Guest
-- Member
-- Spotify API
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Family/Friends**</p>
 
-**Preconditions:**
+<p class=MsoNormal>&nbsp;</p>
 
-- Must not be logged in
-- Must have already registered for Spotify
+<p class=MsoNormal><b><u>List of Scenarios</u></b></p>
 
-**Basic Event Flow:**
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A guest user looks up a song to find information just on that
+song</p>
 
-1. The Guest clicks log in
-2. The Guest is presented with Spotify authentication forms
-3. The Member is returned to the logged in (Members) home screen
-4. The Member can now use the features of the application which require a Spotify membership
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Collect guest users request from interface and pass that to the
+API to find information on the users input.</p>
 
-<code></code>
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Potentially also start collecting a list of similar songs.</p>
 
-**Use Case 001 Find basic information on a given song (Guest/Member)**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Return the collected information back to the interface</p>
 
-**Primary Actors:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Have the data displayed neatly to the guest user</p>
 
-- Guest
-- Member
-- Spotify API
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A guest user looks up a song to find songs which are similar
+based on the feature they are interested in.</p>
 
-**Preconditions:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Collect guest users request from interface and pass that to the
+API to find information on the users input.</p>
 
-- Must not be logged in
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Start collecting a list of similar songs.</p>
 
-**Basic Event Flow:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Returning the similar songs while still searching</p>
 
-1. The guest enters a song, or multiple, into the search form
-2. Collect the users input
-3. Pass to the Spotify API
-4. Return the collected information back to the interface
-5. Also collect list of similar songs (not necessary for this use case but probably should be done)
-6. Interface displays the song information neatly back to the guest
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Potentially start playing the first song returned while searching</p>
 
-<code></code>
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Have the data displayed neatly to the guest user with the
+interface</p>
 
-**Use Case 002 Find similar songs for a given song (Guest/Member)**
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A guest user enters 1 or more songs to compare based on some
+property to get information on similarities</p>
 
-**Primary Actors:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Collect guest users request from interface if the input includes
+multiple tracks then compare them based on the users given audio property</p>
 
-- Guest
-- Member
-- Spotify API
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Start collecting a list of similar songs.</p>
 
-**Preconditions:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Returning the similar songs while still searching</p>
 
-- Must not be logged in
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Potentially start playing the first song returned while searching</p>
 
-**Basic Event Flow:**
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Have the data displayed neatly to the guest user with the
+interface</p>
 
-1. The guest enters a song into the search form, as well as search filters (desired audio property for example 120 bpm)
-2. Collect the users input
-3. Pass to API
-4. Begin searching for similar songs with respect to the desired audio property
-5. Display the search results as they are found, concurrently
-6. Return basic information on the given song
-7. Display all the song information and similar song list neatly back to the guest with the interface
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A user logs into their Spotify account to find information on a
+song from their playlists, favorites, recent, search, etc.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>The user pushes the login button and is linked to the Spotify
+authentication system, whatever that might be, and is returned to our logged in
+interface</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>The logged in user is displayed options to select their
+playlists, favorites, recently played songs, etc.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>If the user selects a song from their playlists, favorites,
+recently played songs then find similar songs for these songs</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>If the user searches for a song/s then compare the input song/s</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Start collecting a list of similar songs.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Returning the similar songs while still searching</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Potentially start playing the first song returned while searching</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Have the data displayed neatly to the guest user with the
+interface</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A logged in user gets information on their listening habits (top
+artists, top tracks, average bpm favorites, etc.)</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Collect listening habit information on the logged in user</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Allow the user to find display the information for top artists,
+top tracks, etc.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A logged in user gets information on their friends’ playlists,
+and favorites.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>Give the logged in user an option to view their friend’s
+playlists and favorites and allow the user to search for information, or
+similar songs, as that they find here.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>A logged in user gets similar songs for a song/s in a friend’s
+playlist, etc.</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:72.0pt;text-indent:-18.0pt'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span>See above</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><b><u>Use Case 000     Log into Spotify</u></b></p>
+
+<p class=MsoNormal>               <b>Primary Actors:</b> </p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Guest</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Member</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Spotify API</p>
+
+<p class=MsoNormal>               <b>Preconditions: </b></p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Must not be logged in</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Must have already registered for Spotify</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal style='margin-left:36.0pt'><b>Basic Event Flow:</b></p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'>1.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
+Guest clicks log in</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>The Guest is presented with Spotify authentication forms</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>The Member is returned to the logged in (Members) home screen</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'>4.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
+Member can now use the features of the application which require a Spotify
+membership</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><b><u>Use Case 001     Find basic information on a given
+song (Guest/Member)</u></b></p>
+
+<p class=MsoNormal>               <b>Primary Actors:</b> </p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Guest</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Member</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Spotify API</p>
+
+<p class=MsoNormal>               <b>Preconditions: </b></p>
+
+<p class=MsoListParagraph style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Must not be logged in</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal style='margin-left:36.0pt'><b>Basic Event Flow:</b></p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'>1.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
+guest enters a song, or multiple, into the search form</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Collect the users input</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Pass to the Spotify API</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Return the collected information back to the interface</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Also collect list of similar songs (not necessary for this use case but
+probably should be done)</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'>6.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Interface
+displays the song information neatly back to the guest</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><b><u>Use Case 002     Find similar songs for a given song
+(Guest/Member)</u></b></p>
+
+<p class=MsoNormal>               <b>Primary Actors:</b> </p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Guest</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Member</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Spotify API</p>
+
+<p class=MsoNormal>               <b>Preconditions: </b></p>
+
+<p class=MsoListParagraph style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Must not be logged in</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal style='margin-left:36.0pt'><b>Basic Event Flow:</b></p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:90.0pt;text-indent:-18.0pt'>1.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
+guest enters a song into the search form, as well as search filters (desired
+audio property for example 120 bpm)</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>2.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Collect
+the users input</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>3.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Pass
+to API</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>4.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Begin
+searching for similar songs with respect to the desired audio property</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>5.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Display
+the search results as they are found, concurrently</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>6.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Return
+basic information on the given song</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:90.0pt;text-indent:-18.0pt'>7.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Display
+all the song information and similar song list neatly back to the guest with
+the interface</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
