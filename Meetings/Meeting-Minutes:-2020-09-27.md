@@ -51,6 +51,6 @@ September 27, 2020 1:00pm on Discord
 3. Elizabeth will create Gitlab issues for tasks
 
 # Next Meeting
-Next meeting is scheduled for Monday, September 28
+Next meeting is scheduled for Tuesday, September 29
 
 **Meeting Adjourned 2:00 pm**
