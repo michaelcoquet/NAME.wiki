@@ -1,1 +1,3 @@
-Home page: Will be made nice later. For now, check out the Project Description page. 
+***Group 5 Project Homepage***
+
+[Project Discription](Requirements/Project Discription)
