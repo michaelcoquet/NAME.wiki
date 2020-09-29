@@ -1,4 +1,4 @@
 ***Group 5 Project Homepage***
 
-[Project Discription](../Requirements/Project\ Description)
+[Project Description](../Requirements/Project\ Description)
 
