@@ -11,14 +11,24 @@
             <li>Compare two or more songs based on specific qualities (genre, artist, album, etc)</li>
             <li>After entering one song, the user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)</li>
             <li>The user should also be able to generate a list of similar songs after entering two or more songs as an input</li>
-        </ul>
-        <h3>Should Have</h3>
-        <ul role="list">
+            <li>Create a GUI that gives the user an easy-to-use experience to search for songs and create playlists</li>
             <li>When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs) </li>
             <li>When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)</li>
             <li>Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists</li>
             <li>Allow logged in users to generate a list of similar songs based on an existing Spotify playlist, (again with the ability to choose which song qualities they want to consider)</li>
             <li>Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)</li>
+            <li>The program returns a list of songs in under 2 minutes</li>
+            <li>The program returns 25 songs per search, with an option to restart the search for a new 25 songs</li>
+        </ul>
+        <h3>Should Have</h3>
+        <ul role="list">
+            <li>Rather than just a list of songs, an actual playlist or soundbytes of songs will be generated</li>
+            <li>Use lyrics API to compare songs based on properties of their lyrics</li>
+            <li>When the user logs in, access their recently played songs and automatically start generating a list based on that</li>
+            <li>Have some form of entertainment going while a user is searching for songs, whether that is an interesting loading screen or a song playing or something else</li>
+            <li>An option for a Family/Group mode where users can share songs and playlists and create lists based on a group listening habit</li>
+            <li>Along with the Family/Group mode, allow users to create an account which can save songs and playlists and give info on user listening habits</li>
+            <li>Along with account creation, create the required security features, such as hashing user's passwords</li>
         </ul>
         <h3>Could Have</h3>
         <ul role="list">
@@ -26,8 +36,6 @@
             <li>Display and compare song data from specific genres rather than a list of songs</li>
             <li>Let the user make fancy plots of the similarites between different songs</li>
             <li>Use machine learning to predict what genre a song should belong to</li>
-            <li>Use lyrics API to compare songs based on properties of their lyrics</li>
-            <li>Rather than just a list of songs, an actual playlist or soundbytes of songs will be generated</li>
         </ul>
         <h3>Technology</h3>
         <ul role="list">
