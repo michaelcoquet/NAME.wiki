@@ -504,7 +504,7 @@ the data displayed neatly to the guest user with the interface</p>
 
 <p class=MsoNormal><sub>&nbsp;</sub></p>
 
-<p class=MsoNormal><b><u>Use Case 007     Get information on listening habits
+<p class=MsoNormal><b><u>Use Case 006     Get information on listening habits
 (Member)</u></b></p>
 
 <p class=MsoNormal>               Primary Actors: </p>
@@ -554,7 +554,7 @@ and favorites.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><b><u>Use Case 008     Get information on a friend’s
+<p class=MsoNormal><b><u>Use Case 007     Get information on a friend’s
 playlists, favorites, etc. (Member)</u></b></p>
 
 <p class=MsoNormal>               Primary Actors: </p>
@@ -611,7 +611,7 @@ retrieved data neatly to the user</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><b><u>Use Case 009     Get similar tracks to a track from a friend’s
+<p class=MsoNormal><b><u>Use Case 008     Get similar tracks to a track from a friend’s
 playlists, favorites, etc. (Member)</u></b></p>
 
 <p class=MsoNormal>               Primary Actors: </p>
