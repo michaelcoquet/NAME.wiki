@@ -54,6 +54,6 @@ September 29, 2020 4:40pm on Discord
 2. Finish up the diagrams before Friday
 
 # Next Meeting
-Next meeting is schedule for Friday, September 29 at 1:00 pm
+Next meeting is schedule for Friday, October 2 at 1:00 pm
 
 **Meeting Adjourned 5:10 pm**
