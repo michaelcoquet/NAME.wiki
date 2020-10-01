@@ -23,7 +23,15 @@
 
 **Should have Scenarios**
 
-- S
+- A member creates a spotify playlist based on search results
+- A member clicks lyrics button(possibly a button)
+- A member views properties of lyrics
+- A member compares the properties of 2 or more songs
+- A member logs in and is immediately presented with songs similar to their recently played songs
+- A user listenes to music while the search is running
+- A member logs in to a family/friend group to share songs
+- A member views a groups listening habits
+- A member gets similarity score for users in a group (maybe)
 
 **Could Have Use Cases:**
 
