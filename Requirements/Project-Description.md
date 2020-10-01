@@ -6,14 +6,15 @@
 *   Compare two or more songs based on specific qualities (genre, artist, album, etc)
 *   After entering one song, the user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)
 *   The user should also be able to generate a list of similar songs after entering two or more songs as an input
-*   Create a GUI that gives the user an easy-to-use experience to search for songs and create playlists
+*   Create a GUI that gives the user an easy-to-use experience to search for songs and display results
 *   When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs)
 *   When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)
 *   Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists
-*   Allow logged in users to generate a list of similar songs based on an existing Spotify playlist, (again with the ability to choose which song qualities they want to consider)
+*   Allow logged in users to generate a list of similar songs based on an existing Spotify playlist or their frequently played songs, (again with the ability to choose which song qualities they want to consider)
 *   Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)
 *   The program returns a list of songs in under 2 minutes
-*   The program returns 25 songs per search, with an option to restart the search for a new 25 songs
+*   The program returns at least 25 songs per search, with an option to restart the search for a new 25 songs
+* When users enter their Spotify login credentials, our system will ensure proper security measures are in place to protect their data
 
 ### Should Have
 
@@ -36,6 +37,7 @@
 
 *   Python
 *   Spotify API
+*   Genius API
 *   GUI library (tkinter/PyQt)
 
 ## Group Members
