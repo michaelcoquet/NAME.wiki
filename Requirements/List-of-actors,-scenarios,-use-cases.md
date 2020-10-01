@@ -13,19 +13,24 @@ list of actors, scenarios, and use cases</span></u></b></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Logged in user</p>
+</span></span>Member: A user who has logged in with their Spotify credentials. They must already have a Spotify account.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Guest user (not logged in)</p>
+</span></span>Guest: A user who has not logged in with their Spotify credentials. They either do not have a Spotify account, or have not provided their Spotify log-in information to our system.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Spotify API</p>
+</span></span>Spotify API: Can be used to search the Spotify database, return information about specific songs, and get playlists, top songs, etc from logged in Spotify users. Documentation can be found [here](https://developer.spotify.com/documentation/web-api/).</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Genius API: Can be used to get full lyrics for songs. Documentation can be found [here](https://docs.genius.com/#/getting-started-h1).</p>
+
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Family/Friends**</p>
+</span></span>Family/Friends: Can view song similarities and add to lists collectively. May be comprised of multiple Guests or Members, or a mixture of both.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -253,11 +258,15 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span>Spotify API</p>
 
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Genius API</p>
+
 <p class=MsoNormal>               Preconditions: </p>
 
 <p class=MsoListParagraph style='margin-left:108.0pt;text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Must only search for a single track</p>
+</span></span>Must only search for a single song</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -265,7 +274,7 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
-guest enters a song, or multiple, into the search form</p>
+guest enters a song into the search form</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
 -18.0pt'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -279,12 +288,7 @@ guest enters a song, or multiple, into the search form</p>
 -18.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>Return the collected information back to the interface</p>
 
-<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
--18.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Also collect list of similar songs (not necessary for this use case but
-probably should be done)</p>
-
-<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'>6.<span
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'>5.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Interface
 displays the song information neatly back to the guest</p>
 
@@ -292,7 +296,7 @@ displays the song information neatly back to the guest</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><b><u>Use Case 002     Find similar songs for a given song
+<p class=MsoNormal><b><u>Use Case 002     Find similar songs when given one song or a list of songs
 (Guest/Member)</u></b></p>
 
 <p class=MsoNormal>               Primary Actors: </p>
@@ -309,11 +313,15 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span>Spotify API</p>
 
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Genius API</p>
+
 <p class=MsoNormal>               Preconditions: </p>
 
 <p class=MsoListParagraph style='margin-left:108.0pt;text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Must only search for a single track</p>
+</span></span>A maximum of 50 songs can be entered for the search</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -321,8 +329,8 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:90.0pt;text-indent:-18.0pt'>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>The
-guest enters a song into the search form, as well as search filters (desired
-audio property for example 120 bpm)</p>
+guest enters a song/songs into the search form, as well as search filters (desired
+audio property, for example, tempo)</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Collect
@@ -342,7 +350,7 @@ the search results as they are found, concurrently</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>6.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Return
-basic information on the given song</p>
+basic information on the provided song(s)</p>
 
 <p class=MsoListParagraphCxSpLast style='margin-left:90.0pt;text-indent:-18.0pt'>7.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Display
@@ -370,11 +378,15 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span>Spotify API</p>
 
+<p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Genius API</p>
+
 <p class=MsoNormal>               Preconditions: </p>
 
 <p class=MsoListParagraph style='margin-left:108.0pt;text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Must search for/select 2 or more songs</p>
+</span></span>Must search for/enter 2 or more songs</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -383,15 +395,15 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 <p class=MsoListParagraphCxSpFirst style='margin-left:90.0pt;text-indent:-18.0pt'>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Collect
 users request from interface if the input includes multiple tracks then
-continue otherwise follow use case 002</p>
+continue otherwise follow use case 001</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;text-indent:-18.0pt'>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Allow
-the user to select a property/properties they wish to compare</p>
+the user to select the property/properties they wish to compare</p>
 
 <p class=MsoListParagraphCxSpLast style='margin-left:90.0pt;text-indent:-18.0pt'>3.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Display
-the information on how similar the songs are in which ways neatly to use,
+the information on how similar the songs are neatly,
 possibly in the form a similarity score</p>
 
 <p class=MsoNormal>&nbsp;</p>
@@ -415,7 +427,7 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:108.0pt;text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Must be logged in</p>
+</span></span>Must be logged in with their Spotify credentials</p>
 
 <p class=MsoListParagraphCxSpLast style='margin-left:108.0pt;text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
