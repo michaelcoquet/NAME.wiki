@@ -1,9 +1,13 @@
-### Use Case 000 - Login to Spotify Account
+### Use Case 000 - Login to Spotify account
 ![UpdatedUseCase000](uploads/f27594a5d55b2d9429fc9a6e70836f09/UpdatedUseCase000.png)
 ### Use Case 001 - Find basic information for song(s)
 ![UseCase001](uploads/ff23c391e4bbbbf99d5e9c4793a38827/UseCase001.png)
 ### Use Case 002 - Enter song(s) and get similar song list
-![UseCase002NewSketch](uploads/48e4a8bc18d6c5127cdd036bc561b754/UseCase002NewSketch.jpg)
+![UseCase002Final](uploads/88ea38bd1a248570c72e5fc77964e3ec/UseCase002Final.jpg)
+### Use Case 003 - Compare two or more songs for similarity
+![UseCase003](uploads/1f2c75c352d61ab4329edc5a994093a3/UseCase003.jpg)
+### Use Case 004 - Compare two or more songs from a Member's Spotify playlist, top songs, or recently played songs
+![UseCase004](uploads/5ec60fdea5e851bed7e4b0662aa1d9df/UseCase004.jpg)
 
 ### Use Case 005 - Find information on a song from a playlist, favorite, or recently played list (Member)
 ![case-005](uploads/ae92d9003e38ee93df3c742b62eeda08/case-005.PNG)
