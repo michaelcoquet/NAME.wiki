@@ -51,6 +51,15 @@
 | --- | --- |
 | 007 | Get information on a friend&#39;s playlists, favorites, etc. (Member) |
 | 008 | Get similar tracks to a track from a friend&#39;s playlists, favorites, etc. (Member) |
+| 009 | Add a Spotify playlist to a Members account based on search results |
+| 010 | Get lyrics for a song |
+| 011 | Analyze lyrics of a song |
+| 012 | Compare lyrics of songs |
+| 013 | Create a friend group |
+| 014 | add friends to a group |
+| 015 | Get a groups listening habits information |
+| 016 | Compare members of a friend group |
+
 
 **Use Case 000 Login to spotify account**
 
