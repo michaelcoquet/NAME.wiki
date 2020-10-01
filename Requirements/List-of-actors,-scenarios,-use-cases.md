@@ -239,12 +239,12 @@ Preconditions:
 
 Basic Event Flow:
 
-1. Follow use case 007, #1-5
+1. Follow use case 007, \#1-5
 2. Member selects a song from their friends list(s)
-3. Follow Use Case 002, Basic Flow: #2-7
+3. Follow Use Case 002, Basic Flow: \#2-7
 
 Alternative Flow:
 
-1. Follow use case 007, #1-5
+1. Follow use case 007, \#1-5
 2. Member selects multiple songs from their friends list(s)
-3. Follow use Case 002, Alternative Flow: #2-4
+3. Follow use Case 002, Alternative Flow: \#2-4
