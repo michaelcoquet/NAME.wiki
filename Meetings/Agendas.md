@@ -1,1 +1,28 @@
-test
+#### Agenda. [Tuesday, September 22](/Meetings/Meeting-Minutes:-2020-09-22) (TA meeting) 
+
+1. Inform about current progress of the project, discuss our plans for using the Spotify API. Go over our project description and prod for more feedback.
+
+2. Actors: Is the Spotify API an actor too? One actor could be a logged in user and another could be a non-logged in user, each with different use cases.
+
+3. Use Cases: discuss possible use cases for the different actors (eg logged in: get list of users favorite songs, non-logged in:  search for a song and get a list of similar songs, etc)
+
+#### Agenda. [Friday, September 25](/Meetings/Meeting-Minutes:-2020-09-25)
+1. Go over everyone's experiences trying the Spotify API: any concerns?
+2. Decide how to proceed: Good to go with Spotify? Any other APIs we need? Address scoping issue? How are we splitting up work for milestone 1?
+3. Decide on chair/secretary, and possibly agenda for the next TA meeting.
+
+#### Agenda. [Tuesday, September 27](/Meetings/Meeting-Minutes:-2020-09-27)
+
+1. Review API related issues again -> good to go? 
+2. Address scoping
+3. Assign tasks for milestone 1
+4. Assign secretary, chair for next meeting + plan agenda
+
+#### Agenda. [Thursday, September 29](/Meetings/Meeting-Minutes:-2020-09-29) (TA meeting)
+
+1. Confirm API will be sufficient for our project
+2. Confirm we are happy with product description
+3. Talk about our changes to scope
+4. Questions for Kawser
+5. Michael gives a status report on Actors/Scenarios/UseCases
+6. Discuss the UML diagrams
