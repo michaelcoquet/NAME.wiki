@@ -167,7 +167,7 @@ Basic Event Flow:
 1. Member selects their account
 2. Member selects 1, or possibly more, of their song lists (playlist, top songs, recently played, etc)
 3. Member selects 2 or more songs from the chosen list(s) to be compared
-4. Follow use case 003, #2-5
+4. Follow use case 003, 2-5
 
 **Use Case 005 Find information on a song from a playlist, favorite, or recently played list (Member)**
 
@@ -186,7 +186,7 @@ Basic Event Flow:
 1. Member selects their account
 2. Member selects 1, or possibly more, of their song lists (playlist, top songs, recently played, etc)
 3. Member selects 1 of the songs from their list(s)
-4. Follow use case 001, Basic Flow: #2-6
+4. Follow use case 001, Basic Flow: 2-6
 
 **Use Case 006 Get information on listening habits (Member)**
 
@@ -257,3 +257,4 @@ Alternative Flow:
 1. Follow use case 007, 1-5
 2. Member selects multiple songs from their friends list(s)
 3. Follow use Case 002, Alternative Flow: 2-4
+
