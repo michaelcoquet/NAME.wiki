@@ -5,7 +5,7 @@
 - Logged in user
 - Guest user (not logged in)
 - Spotify API
-- Family/Friends\*\*
+- Spotify friend
 
 **Must Have Scenarios**
 
