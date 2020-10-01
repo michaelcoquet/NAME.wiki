@@ -1,4 +1,4 @@
-****Group 5 Project Homepage****
+### Group 5 Project Homepage
 
 
 **Design Requirements:**
