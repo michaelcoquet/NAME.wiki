@@ -26,25 +26,24 @@
 
 **Could Have Use Cases:**
 
-000 Login to spotify account
-
-001 Find basic information for song(s)
-
-002 Enter song(s) and get similar song list
-
-003 Compare two or more songs for similarity
-
-004 Compare two or more songs from a Member&#39;s Spotify playlist, top songs, or recently played songs
-
-005 Find information on a song from a playlist, favorite, or recently played list (Member)
-
-006 Get information on listening habits (Member)
+| **Use Case ID** | **Use Case Description** |
+| --- | --- |
+| 000 | Login to spotify account |
+| 001 | Find basic information for song(s) |
+| 002 | Enter song(s) and get similar song list |
+| 003 | Compare two or more songs for similarity |
+| 004 | Compare two or more songs from a Member&#39;s Spotify playlist, top songs, or recently played songs |
+| 005 | Find information on a song from a playlist, favorite, or recently played list (Member)
+ |
+| 006 | Get information on listening habits (Member)
+ |
 
 **Should Have Use Cases:**
 
-007 Get information on a friend&#39;s playlists, favorites, etc. (Member)
-
-008 Get similar tracks to a track from a friend&#39;s playlists, favorites, etc. (Member)
+| **Use Case ID** | **Use Case Description** |
+| --- | --- |
+| 007 | Get information on a friend&#39;s playlists, favorites, etc. (Member) |
+| 008 | Get similar tracks to a track from a friend&#39;s playlists, favorites, etc. (Member) |
 
 **Use Case 000 Login to spotify account**
 
