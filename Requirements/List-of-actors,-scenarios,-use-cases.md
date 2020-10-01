@@ -33,10 +33,8 @@
 | 002 | Enter song(s) and get similar song list |
 | 003 | Compare two or more songs for similarity |
 | 004 | Compare two or more songs from a Member&#39;s Spotify playlist, top songs, or recently played songs |
-| 005 | Find information on a song from a playlist, favorite, or recently played list (Member)
- |
-| 006 | Get information on listening habits (Member)
- |
+| 005 | Find information on a song from a playlist, favorite, or recently played list (Member) |
+| 006 | Get information on listening habits (Member)|
 
 **Should Have Use Cases:**
 
