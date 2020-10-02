@@ -1,7 +1,7 @@
 ### Use Case 000 - Login to Spotify account
-![UseCase000__1_](uploads/cf879f1f40bef821402128e396bf0ff2/UseCase000__1_.png)
+![UseCase000__2_](uploads/2e88a103f50a432aa3433014f3d5f2fc/UseCase000__2_.png)
 ### Use Case 001 - Find basic information for song(s)
-![UseCase001__1_](uploads/3438962ac5baf21d921a7a56bc10c52b/UseCase001__1_.png)
+![UseCase001__2_](uploads/9a6b0385b496c30634c5479c0aade824/UseCase001__2_.png)
 ### Use Case 002 - Enter song(s) and get similar song list
 <!--- ![UseCase002Final](uploads/88ea38bd1a248570c72e5fc77964e3ec/UseCase002Final.jpg) --->
 ![case002](uploads/7f6818f8270d465b8fe0c6f35c78947d/case002.PNG)
