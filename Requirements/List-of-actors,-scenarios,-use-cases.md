@@ -10,28 +10,33 @@
 
 **Must Have Scenarios**
 
-- A guest user logs in
-- A guest user searches for a track
-- A user enters a track with no filters
-- A user enters a track with some filters (bpm, whatever other audio\_features)
-- A user enters multiple tracks with no filters
-- A user enters multiple tracks with some filters
+- A Guest user logs in
+- A Guest or Member (from this point on, User = Guest or Member) searches for a track 
+- A User enters a track with no filters
+- A User enters a track with some filters (bpm, whatever other audio\_features)
+- A User enters multiple tracks with no filters
+- A User enters multiple tracks with some filters
 - Return similar tracks without filters
 - Return similar tracks with filters set
 - Compare the similarity of 2 or more tracks
-- Display a Spotify members listening habits
+- Display a Spotify Member's listening habits
+- A Member searches for similar tracks based on existing Spotify playlists
+- A Member searches for similar tracks based on their most played Spotify songs
+- A Member searches for similar tracks based on recently played Spotify songs
 
 **Should have Scenarios**
 
-- A member creates a spotify playlist based on search results
-- A member clicks lyrics button(possibly a button)
-- A member views properties of lyrics
-- A member compares the properties of 2 or more songs
-- A member logs in and is immediately presented with songs similar to their recently played songs
-- A user listenes to music while the search is running
-- A member logs in to a family/friend group to share songs
-- A member views a groups listening habits
-- A member gets similarity score for users in a group (maybe)
+- A Member creates a playable Spotify playlist based on search results
+- A User clicks lyrics button(possibly a button)
+- A User views properties of lyrics
+- A User compares the lyrics properties of 2 or more songs
+- A Member logs in and is immediately presented with songs similar to their recently played songs
+- A User listens to music while the search is running
+- A Member accesses a family/friend group to share songs
+- A Member views Friends listening habits
+- A Member gets similarity score for Friends
+- A Member searches for similar tracks based on their Friends listening habits
+- A User saves song data or new song lists to be accessed later
 
 **Could Have Use Cases:**
 
