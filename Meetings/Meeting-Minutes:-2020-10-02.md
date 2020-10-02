@@ -6,7 +6,8 @@ October 2, 2020 1:00pm on Discord
 - Elizabeth Reid - Chair
 - Sean Warren - Secretary
 - Benjamin Camplin
-- Laurence Craig Garcia 
+- Laurence Craig Garcia
+- Michael Coquet (Absent with cause) 
 
 # Agenda
 
