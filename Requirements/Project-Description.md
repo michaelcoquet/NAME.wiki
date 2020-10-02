@@ -1,4 +1,16 @@
-**NAME (Nearly Analogous Music Engine)** is a piece of software to compare songs using the Spotify API. **NAME** will help the user find other similar songs to the ones they are interested in, as well as detailed info about their favorite songs. We feel that Spotify's current "radio" system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre, artist, album, tempo, total number of bars, etc) and provide the user with a more indepth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music.  
+# Project Description
+
+#### At a Glance
+**NAME (Nearly Analogous Music Engine)** is a piece of software to compare songs using the Spotify API. **NAME** will help the user find other similar songs to the ones they are interested in, as well as detailed info about their favorite songs. We feel that Spotify's current "radio" system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre, artist, album, tempo, total number of bars, etc) and provide the user with a more in-depth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music.
+
+#### A Closer Look
+At minimum, we want **NAME** to provide users with a platform to learn more about the songs they like, and have precise control over how they can discover new songs. Our goal is to produce software that has an easy to use GUI and an understandable feature set, so users can quickly start exploring their musical taste. The driving force behind **NAME** is its commitment to user-driven control: Spotify's current song recommendation system provides users with no insight into how the music they are interested in is related to the songs Spotify recommends. **NAME** will provide users with the insight that Spotify is lacking, showing them the musical characteristics of the songs they like (such as tempo, key, and time signature) and allowing them to search for similar songs based on the musical features of their choice. We want our software to be accessible to anyone, so all users will be able to enter in songs manually and receive song information or new recommended song lists. Existing Spotify members will also be able to retrieve information directly from their accounts, and get analysis results or similar song lists from existing playlists, top tracks, or recently played songs. 
+
+Ideally, **NAME** should provide actual playlists or soundbytes instead of a list of songs, so users can listen to recommended tunes directly from our app. We would also like to utilize the Genius API to compare songs based on lyrics, since the Spotify API currently does not provide access to song lyrics. Additionally, we want our users to be able to share the musical data they discover on our app with their friends, and find new music recommendations together. Providing users an option to save their playlists would also be ideal, whether this is through an account creation process or an option to download data from our app to their local computer. 
+
+Future goals for **NAME** include searching for new songs by albums, artists, or genres, as well as comparing full albums, artists, or genres against each other. An ambitious goal is to utilize machine learning to classify individual songs by genre, since the Spotify API only provides genre information for artists or albums rather than for individual songs. 
+
+# Requirements List
 
 ### Must Have  
 
@@ -22,8 +34,8 @@
 *   Use lyrics API to compare songs based on properties of their lyrics
 *   When the user logs in, access their recently played songs and automatically start generating a list based on that
 *   Have some form of entertainment going while a user is searching for songs, whether that is an interesting loading screen or a song playing or something else
-*   An option for a Family/Group mode where users can share songs and playlists and create lists based on a group listening habit
-*   Along with the Family/Group mode, allow users to create an account which can save songs and playlists and give info on user listening habits
+*   An option for a Friends/Group mode where users can share songs and playlists and create lists based on a group listening habit
+*   Along with the Friends/Group mode, allow users to create an account which can save songs and playlists and give info on user listening habits
 *   Along with account creation, create the required security features, such as hashing user's passwords
 
 ### Could Have
@@ -33,7 +45,7 @@
 *   Let the user make fancy plots of the similarites between different songs
 *   Use machine learning to predict what genre a song should belong to
 
-### Technology
+## Technology
 
 *   Python
 *   Spotify API
