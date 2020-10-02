@@ -6,7 +6,7 @@
 - Guest: A user who has not logged in with their Spotify account credentials. They either do not have a Spotify account or have not provided their Spotify log-in information to our system.
 - Spotify API: Can be used to search the Spotify database, return information about specific tracks, and get playlists, top tracks, and recently played tracks from logged in Members. Documentation can be found [here](https://developer.spotify.com/documentation/web-api/).
 - Genius API: Can be used to get full lyrics for tracks. Documentation can be found [here](https://docs.genius.com/). 
-- Family/Friends: Can view track similarities and add to lists collectively. May be comprised of multiple Guests, Members, or both.
+- Friends: Must have a Spotify account (free or premium). Friends can give other Members access to their playlists/top songs/ etc. so that the Members can get information on their Friends listening habits.  
 
 **Must Have Scenarios**
 
