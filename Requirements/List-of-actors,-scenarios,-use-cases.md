@@ -49,6 +49,8 @@
 
 ## Use Cases
 
+**Must Have Use Cases:**
+
 | **Use Case ID** | **Use Case Description** |
 | --- | --- |
 | 000 | Login to spotify account |
