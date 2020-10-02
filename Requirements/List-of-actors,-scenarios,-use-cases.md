@@ -336,7 +336,7 @@ Basic Event Flow:
 
 Alternative Flow:
 
-**Use Case 012 Compare lyrics of songs**
+**Use Case 011 Analyze lyrics of a song**
 
 Primary Actors:
 
@@ -349,6 +349,39 @@ Preconditions:
 Basic Event Flow:
 
 Alternative Flow:
+
+**Use Case 012 Compare lyrics of songs**
+
+Primary Actors:
+
+- Member
+- Friend
+- Spotify API
+
+Preconditions:
+
+-must enter 2 or more songs
+
+Basic Event Flow:
+
+1. user eneters 2 songs
+2. Get lyrics info for songs
+3. Select parameters to compare
+4. Display comparison data
+
+Alternative Flow:
+
+1a. user enters only one song
+
+&nbsp;&nbsp;&nbsp;1a1. Prompt user to enter a second song
+
+2a. Song lyrics not found
+
+&nbsp;&nbsp;&nbsp;2a1. Display error message
+
+3a. No parameters chosen
+
+&nbsp;&nbsp;&nbsp;3a1. Follow basic flow steps 3-4 using all comparisons
 
 **Use Case 013 Create a friend group**
 
@@ -360,9 +393,25 @@ Primary Actors:
 
 Preconditions:
 
+- Must be logged in
+
 Basic Event Flow:
 
+1. Member clicks button to create group
+2. Member is presented with list of friends
+3. Member selects friends to add
+4. Friends are sent a request to join group
+5. Group is created
+
 Alternative Flow:
+
+2a. User has no friends
+
+&nbsp;&nbsp;&nbsp;2a1. User is informed of their lonliness
+
+3a. User selects no friends
+
+&nbsp;&nbsp;&nbsp;3a1. Follow basic flow 3-5, group is created with only user as a member
 
 **Use Case 014 add friends to a group**
 
@@ -374,9 +423,29 @@ Primary Actors:
 
 Preconditions:
 
+- Must be logged in
+- Must be a member of a group
+
 Basic Event Flow:
 
+1. Member clicks a button to open friends list
+2. Member selects a friend
+3. Member selects a group
+4. Friends are send requests to join group
+5. Friend accepts and is added to group
 Alternative Flow:
+
+2a. Member has no friends
+
+&nbsp;&nbsp;&nbsp;2a1. Display error message
+
+3a. Member has no groups
+
+&nbsp;&nbsp;&nbsp;3a1. Display error message
+
+5a. Friend declines
+
+&nbsp;&nbsp;&nbsp;5a1. Friend not added to group
 
 **Use Case 015 Get a groups listening habits information**
 
