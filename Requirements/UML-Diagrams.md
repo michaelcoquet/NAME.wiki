@@ -23,7 +23,9 @@
 ![UseCase006](uploads/3d950ff9463f7c8b5fe12346d33ac78a/case-005-newv2.png)
 ### Use Case 007 - Get information on a friend’s playlists, favorites, etc. (Member)
 <!--- ![case-007](uploads/d56727d6e95911b5cd43eb10f31d44d5/case-007.PNG) --->
-![case007](uploads/fb8c9af1ed2b776ac187f370d1cf3055/case007.PNG)
+<!--- ![case007](uploads/fb8c9af1ed2b776ac187f370d1cf3055/case007.PNG) --->
+![case-007-new](uploads/4f8a1afdde44ebc458e2d5ee39153278/case-007-new.png)
 ### Use Case 008 - Get similar tracks to a track from a friend’s playlists, favorites, etc. (Member)
 <!--- ![case-008](uploads/b64d07dd303b16d7b5b57a4cdbf21059/case-008.PNG) --->
-![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG)
+<!--- ![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG) --->
+![case-008-new](uploads/62168ba475f276b8735cbfe54a50e227/case-008-new.png)
