@@ -12,38 +12,41 @@ Future goals for **NAME** include searching for new songs by albums, artists, or
 
 # Requirements List
 
+Note: **F** is used to label our functional requirements, and **NF** is used to label our non-functional requirements. 
+
 ### Must Have  
 
-*   User can search for a song and display detailed data about that song
-*   Compare two or more songs based on specific qualities (genre, artist, album, etc)
-*   After entering one song, the user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)
-*   The user should also be able to generate a list of similar songs after entering two or more songs as an input
-*   Create a GUI that gives the user an easy-to-use experience to search for songs and display results
-*   When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs)
-*   When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)
-*   Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists
-*   Allow logged in users to generate a list of similar songs based on an existing Spotify playlist or their frequently played songs, (again with the ability to choose which song qualities they want to consider)
-*   Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)
-*   The program returns a list of songs in under 2 minutes
-*   The program returns at least 25 songs per search, with an option to restart the search for a new 25 songs
-* When users enter their Spotify login credentials, our system will ensure proper security measures are in place to protect their data
+*   (**F**) User can search for a song and display detailed data about that song 
+*   (**F**) Compare two or more songs based on specific qualities (genre, artist, album, etc)
+*   (**F**) After entering one song, the user has the ability to generate a list of similar songs based on some or all of these specific qualities (i.g. just genre, just artist, just tempo, or a mix of these)
+*   (**F**) The user should also be able to generate a list of similar songs after entering two or more songs as an input
+*   (**F**) Create a GUI that gives the user an easy-to-use experience to search for songs and display results
+*   (**NF**) The user will be able to learn the full GUI functionality within at most 2 hours of use
+*   (**F**) When entering multiple songs, give the user an option to display information hierarchically (e.g. First check which songs in a list have a slow tempo, then display information for only those songs)
+*   (**F**) When generating a list of similar songs from a multiple song input, allow the user to first provide their own constraints (e.g. Only use songs from the input list that have a tempo over 120bmp when searching for similar songs)
+*   (**F**) Allow users to log in to a Spotify account, and compare songs from their existing Spotify playlists
+*   (**F**) Allow logged in users to generate a list of similar songs based on an existing Spotify playlist or their frequently played songs, (again with the ability to choose which song qualities they want to consider)
+*   (**F**) Display detailed data about a logged in user's general listening habits (top artists or top tracks, for example)
+*   (**NF**) The program returns a list of songs in under 2 minutes
+*   (**NF**) The program returns at least 25 songs per search, with an option to restart the search for a new 25 songs
+* (**NF**) When users enter their Spotify login credentials, our system will ensure proper security measures are in place to protect their data
 
 ### Should Have
 
-*   Rather than just a list of songs, an actual playlist or soundbytes of songs will be generated
-*   Use lyrics API to compare songs based on properties of their lyrics
-*   When the user logs in, access their recently played songs and automatically start generating a list based on that
-*   Have some form of entertainment going while a user is searching for songs, whether that is an interesting loading screen or a song playing or something else
-*   An option for a Friends/Group mode where users can share songs and playlists and create lists based on a group listening habit
-*   Along with the Friends/Group mode, allow users to create an account which can save songs and playlists and give info on user listening habits
-*   Along with account creation, create the required security features, such as hashing user's passwords
+*   (**F**) Rather than just a list of songs, an actual playlist or soundbytes of songs will be generated
+*   (**F**) Use lyrics API to compare songs based on properties of their lyrics
+*   (**F**) When the user logs in, access their recently played songs and automatically start generating a list based on that
+*   (**F**) Have some form of entertainment going while a user is searching for songs, whether that is an interesting loading screen or a song playing or something else
+*   (**F**) An option for a Friends/Group mode where users can share songs and playlists and create lists based on a group listening habit
+*   (**F**) Along with the Friends/Group mode, allow users to create an account which can save songs and playlists and give info on user listening habits
+*   (**NF**) Along with account creation, create the required security features, such as hashing user's passwords
 
 ### Could Have
 
-*   Search by artist or album, and compare the song data from one album to another, or one artist to another
-*   Display and compare song data from specific genres rather than a list of songs
-*   Let the user make fancy plots of the similarites between different songs
-*   Use machine learning to predict what genre a song should belong to
+*  (**F**) Search by artist or album, and compare the song data from one album to another, or one artist to another
+*   (**F**) Display and compare song data from specific genres rather than a list of songs
+*   (**F**) Let the user make fancy plots of the similarites between different songs
+*   (**F**) Use machine learning to predict what genre a song should belong to
 
 ## Technology
 
