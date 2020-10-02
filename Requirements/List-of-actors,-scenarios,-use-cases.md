@@ -38,7 +38,14 @@
 - A Member searches for similar tracks based on their Friends listening habits
 - A User saves song data or new song lists to be accessed later
 
-**Could Have Use Cases:**
+**Could Have Scenarios:**
+- A User enters albums, genres, or artists with no filters
+- A User enters albums, genres, or artists with some filters (bpm, key, etc.)
+- Compare similarity for two or more albums, genres, or artists
+- Return similar tracks based on albums, artists, or genres without filters
+- Return similar tracks based on albums, artists, or genres with filters
+- A User makes fancy plots of song similarity data
+- A User uses a ML algorithm to classify which genre a given song belongs to based on one or more filters (bpm, key, etc.) 
 
 | **Use Case ID** | **Use Case Description** |
 | --- | --- |
