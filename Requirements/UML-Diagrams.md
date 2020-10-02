@@ -15,7 +15,8 @@
 ### Use Case 005 - Find information on a song from a playlist, favorite, or recently played list (Member)
 <!--- ![case-005](uploads/ae92d9003e38ee93df3c742b62eeda08/case-005.PNG) --->
 <!--- ![case005](uploads/90b81f6693ff6d22d56b961d4572b2e1/case005.PNG) --->
-![case005-2](uploads/957f42a3bcf1e0eefc72b911092cb74d/case005-2.PNG)
+<!--- ![case005-2](uploads/957f42a3bcf1e0eefc72b911092cb74d/case005-2.PNG) --->
+![case-005-new](uploads/d0c9cb1833707e24f23319fdc6531d7b/case-005-new.png)
 ### Use Case 006 - Get information on listening habits (Member)
 <!--- ![case-006](uploads/16bcfc71f21bd208400c18b6e33525e2/case-006.PNG) --->
 ![case006](uploads/08eadd25403dc0044439017e92923e5b/case006.PNG)
