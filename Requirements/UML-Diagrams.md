@@ -1,14 +1,13 @@
+Note: Diagrams which include the Genius API are encapsulating the features from use cases 010, 011, and 012. We felt it made more sense to include it in these existing UML diagrams, rather than creating separate UML diagrams just to show the lyrics. 
+
 ### Use Case 000 - Login to Spotify account
 ![UseCase000__2_](uploads/2e88a103f50a432aa3433014f3d5f2fc/UseCase000__2_.png)
 ### Use Case 001 - Find basic information for song(s)
-Note: This UML diagram also accounts for use case 010 and 011
 ![UseCase001__2_](uploads/9a6b0385b496c30634c5479c0aade824/UseCase001__2_.png)
 ### Use Case 002 - Enter song(s) and get similar song list
-Note: This UML diagram also accounts for use case 012
 <!--- ![UseCase002Final](uploads/88ea38bd1a248570c72e5fc77964e3ec/UseCase002Final.jpg) --->
 ![case002](uploads/7f6818f8270d465b8fe0c6f35c78947d/case002.PNG)
 ### Use Case 003 - Compare two or more songs for similarity
-Note: This UML diagram also accounts for use case 012
 <!--- ![UseCase003](uploads/1f2c75c352d61ab4329edc5a994093a3/UseCase003.jpg) --->
 ![case003](uploads/575fb81612c8026b0bec092386e90ff7/case003.PNG)
 ### Use Case 004 - Compare two or more songs from a Member's Spotify playlist, top songs, or recently played songs
