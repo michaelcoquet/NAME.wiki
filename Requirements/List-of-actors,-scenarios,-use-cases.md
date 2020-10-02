@@ -1,12 +1,12 @@
-**Preliminary list of actors, scenarios, and use cases**
-
-**List of Actors**
+## Actors
 
 - Member: A user who has logged in with their Spotify account credentials. They must already have a Spotify account (free or premium). 
 - Guest: A user who has not logged in with their Spotify account credentials. They either do not have a Spotify account or have not provided their Spotify log-in information to our system.
 - Spotify API: Can be used to search the Spotify database, return information about specific tracks, and get playlists, top tracks, and recently played tracks from logged in Members. Documentation can be found [here](https://developer.spotify.com/documentation/web-api/).
 - Genius API: Can be used to get full lyrics for tracks. Documentation can be found [here](https://docs.genius.com/). 
 - Friends: Must have a Spotify account (free or premium). Friends can give other Members access to their playlists/top songs/ etc. so that the Members can get information on their Friends listening habits.  
+
+## Scenarios
 
 **Must Have Scenarios**
 
@@ -46,6 +46,8 @@
 - Return similar tracks based on albums, artists, or genres with filters
 - A User makes fancy plots of song similarity data
 - A User uses a ML algorithm to classify which genre a given song belongs to based on one or more filters (bpm, key, etc.) 
+
+## Use Cases
 
 | **Use Case ID** | **Use Case Description** |
 | --- | --- |
