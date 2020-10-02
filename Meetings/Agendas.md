@@ -24,3 +24,8 @@
 4. Questions for Kawser
 5. Michael gives a status report on Actors/Scenarios/UseCases
 6. Discuss the UML diagrams
+
+#### Agenda. [Friday, October 2](/Meetings/Meeting-Minutes:-2020-10-06)
+1. Confirm progress so far - any concerns? 
+2. TODOs for tonight
+3. Assign tasks
