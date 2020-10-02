@@ -75,7 +75,7 @@
 | 016 | Compare members of a friend group |
 
 
-**Use Case 000 Login to spotify account**
+**Use Case 000 Login to Spotify account**
 
 Primary Actors:
 
@@ -87,13 +87,19 @@ Preconditions:
 
 - Must not be logged in
 - Must have already registered for Spotify
+- Network connection is active
 
 Basic Event Flow:
 
 1. The Guest clicks log in
 2. The Guest is presented with Spotify authentication forms
-3. The Member is returned to the logged in (Members) home screen
+3. The Member is validated and returned to the logged in (Members) home screen
 4. The Member can now use the features of the application which require a Spotify membership to be linked
+
+Alternative Flows:
+3a. The Guest was not validated successfully
+   3a1. An error message is displayed
+   3a2. The Guest is returned to the Guest home screen
 
 **Use Case 001 Find basic information for song(s)**
 
@@ -105,7 +111,7 @@ Primary Actors:
 
 Preconditions:
 
-- Can be either guest or member
+- Network connection is active
 
 Basic Event Flow:
 
@@ -113,15 +119,15 @@ Basic Event Flow:
 2. Collect the users input
 3. Pass to the Spotify API
 4. Return the collected information back to the interface
-5. Also collect list of similar songs (not necessary for this use case but probably should be done)
 6. Interface displays the song information neatly back to the guest
 
 Alternative Flow:
 
-1. The user enters multiple songs
-2. Display basic info for multiple (or possibly only the first entry then the user can select to view info for subsequent entries to save space) tracks
-3. Return collected info
-4. Display
+1a. The user enters multiple songs
+   1a1. Follow basic flow steps 2-6, but with multiple songs passed to Spotify
+3a. Spotify was unable to find the song
+   3a1. Display an error message to the user
+   3a2. If multiple songs were entered, continue searching the other songs
 
 **Use Case 002 Enter song(s) and get similar song list**
 
@@ -133,25 +139,29 @@ Primary Actors:
 
 Preconditions:
 
-- Can either be guest or member
+- Network connection is active
 
 Basic Event Flow:
 
 1. The user enters a track
-2. User enters search filters (desired audio\_features)
-3. Collect the users input
-4. Search the API for tracks that conform to the filters
+2. User chooses search filters (desired audio\_features)
+3. Collect the users input, pass to Spotify API 
+4. Search the API for new tracks that conform to the filters and are similar to the given songs
 5. Display the search results as they are found, concurrently
 6. Return basic information on the given track
 7. Display all the track information and similar track list
 
 Alternative Flow:
 
-1. The user enters multiple tracks
-2. User enters search filters
-3. Basic Event Flow 3-5
-4. Return info for the first track (possibly let the user select others to view basic info)
-5. Display
+1a. The user enters multiple tracks
+   1a1. Follow basic flow steps 2-7
+2a. The user chooses no search filters
+   2a1. Follow basic flow steps 3-7, using all possible features
+3a. The entered song was not valid/ not found in Spotify's library
+   3a1. Display an error message to the user
+   3a2. If multiple songs were entered, continue passing the other songs to Spotify
+
+
 
 **Use Case 003 Compare two or more songs for similarity**
 
