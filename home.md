@@ -1,9 +1,9 @@
 ### Group 5 Project Homepage
 
 
-**Design Requirements:**
+**Milestone 1: Requirements:**
 
-[Project Description](../Requirements/Project\ Description)
+[Project Description](../Requirements/Project\ Description) (Includes Must Have/ Should Have/ Could Have lists)
 
 [Actors, Scenarios, Use Cases](../Requirements/List\ of\ actors\,\ scenarios\,\ use\ cases)
 
