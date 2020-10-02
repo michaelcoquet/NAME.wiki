@@ -96,10 +96,11 @@ Basic Event Flow:
 3. The Member is validated and returned to the logged in (Members) home screen
 4. The Member can now use the features of the application which require a Spotify membership to be linked
 
-Alternative Flows:
-3a. The Guest was not validated successfully
-   3a1. An error message is displayed
-   3a2. The Guest is returned to the Guest home screen
+Alternative Flow:
+
+3a. The Guest was not validated successfully  
+  &nbsp;&nbsp;&nbsp;3a1. An error message is displayed  
+  &nbsp;&nbsp;&nbsp;3a2. The Guest is returned to the Guest home screen  
 
 **Use Case 001 Find basic information for song(s)**
 
@@ -123,11 +124,11 @@ Basic Event Flow:
 
 Alternative Flow:
 
-1a. The user enters multiple songs
-   1a1. Follow basic flow steps 2-6, but with multiple songs passed to Spotify
-3a. Spotify was unable to find the song
-   3a1. Display an error message to the user
-   3a2. If multiple songs were entered, continue searching the other songs
+1a. The user enters multiple songs  
+    &nbsp;&nbsp;&nbsp;1a1. Follow basic flow steps 2-6, but with multiple songs passed to Spotify  
+3a. Spotify was unable to find the song  
+    &nbsp;&nbsp;&nbsp;3a1. Display an error message to the user  
+    &nbsp;&nbsp;&nbsp;3a2. If multiple songs were entered, continue searching the other songs  
 
 **Use Case 002 Enter song(s) and get similar song list**
 
@@ -153,13 +154,13 @@ Basic Event Flow:
 
 Alternative Flow:
 
-1a. The user enters multiple tracks
-   1a1. Follow basic flow steps 2-7
-2a. The user chooses no search filters
-   2a1. Follow basic flow steps 3-7, using all possible features
-3a. The entered song was not valid/ not found in Spotify's library
-   3a1. Display an error message to the user
-   3a2. If multiple songs were entered, continue passing the other songs to Spotify
+1a. The user enters multiple tracks   
+    &nbsp;&nbsp;&nbsp;1a1. Follow basic flow steps 2-7  
+2a. The user chooses no search filters   
+    &nbsp;&nbsp;&nbsp;2a1. Follow basic flow steps 3-7, using all possible features  
+3a. The entered song was not valid/ not found in Spotify's library  
+    &nbsp;&nbsp;&nbsp;3a1. Display an error message to the user  
+    &nbsp;&nbsp;&nbsp;3a2. If multiple songs were entered, continue passing the other songs to Spotify  
 
 
 
