@@ -150,7 +150,7 @@ Basic Event Flow:
 1. The user enters a track
 2. User chooses search filters (desired audio\_features)
 3. Collect the users input, pass to Spotify API 
-4. Search the API for new tracks that conform to the filters and are similar to the given songs
+4. Search the API for new tracks that conform to the filters and are similar to the given song
 5. Display the search results as they are found, concurrently
 6. Return basic information on the given track
 7. Display all the track information and similar track list
@@ -158,7 +158,7 @@ Basic Event Flow:
 Alternative Flow:
 
 1a. The user enters multiple tracks   
-    &nbsp;&nbsp;&nbsp;1a1. Follow basic flow steps 2-7  
+    &nbsp;&nbsp;&nbsp;1a1. Follow basic flow steps 2-7, but with multiple tracks  
 2a. The user chooses no search filters   
     &nbsp;&nbsp;&nbsp;2a1. Follow basic flow steps 3-7, using all possible features  
 3a. The entered song was not valid/ not found in Spotify's library  
@@ -300,9 +300,8 @@ Basic Event Flow:
 
 Alternative Flow:
 
-1. Follow use case 007, 1-5
-2. Member selects multiple songs from their friends list(s)
-3. Follow use Case 002, Alternative Flow: 2-4
+2a. Member selects multiple songs from their friends list(s)  
+    &nbsp;&nbsp;&nbsp;2a1.Follow step 3 of basic flow, but with multiple songs
 
 **Use Case 009 Add a Spotify playlist to a Members account based on search results**
 
@@ -448,6 +447,7 @@ Basic Event Flow:
 3. Member selects a group
 4. Friends are send requests to join group
 5. Friend accepts and is added to group
+
 Alternative Flow:
 
 2a. Member has no friends
