@@ -32,4 +32,4 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 <!--- ![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG) --->
 ![case-008-new](uploads/62168ba475f276b8735cbfe54a50e227/case-008-new.png)
 ### Use Case 015-016 - Get group info and compare (Member)
-![015-016](uploads/625923410192b4e99a40f4425a212b0b/015-016.png)
+![015-016-finalform](uploads/4096df91d8a48c95755dbf3d213a059d/015-016-finalform.png)
