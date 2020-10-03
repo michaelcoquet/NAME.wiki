@@ -31,3 +31,5 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 <!--- ![case-008](uploads/b64d07dd303b16d7b5b57a4cdbf21059/case-008.PNG) --->
 <!--- ![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG) --->
 ![case-008-new](uploads/62168ba475f276b8735cbfe54a50e227/case-008-new.png)
+### Use Case 015-016 - Get group info and compare (Member)
+![015-016](uploads/625923410192b4e99a40f4425a212b0b/015-016.png)
