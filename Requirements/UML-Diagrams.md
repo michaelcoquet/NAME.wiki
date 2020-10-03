@@ -37,3 +37,6 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 ![UseCase013_014](uploads/0867c64dfac19c61caf6c2724c97878d/UseCase013_014.jpg)
 ### Use Case 015-016 - Get group info and compare (Member)
 ![015-016-finalform](uploads/4096df91d8a48c95755dbf3d213a059d/015-016-finalform.png)
+### Use Case 017 - Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs
+![UseCase017](uploads/2a295fb2812e76427abc602e105ce1eb/UseCase017.jpg)
+
