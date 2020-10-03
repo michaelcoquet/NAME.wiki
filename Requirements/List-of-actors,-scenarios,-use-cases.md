@@ -344,7 +344,8 @@ Basic Event Flow:
 Alternative Flow:
 
 3a. Genius is not able to find the song
-   3a1. Display an error message to the user
+
+   &nbsp;3a1. Display an error message to the user
 
 
 **Use Case 011 Analyze lyrics of a song**
