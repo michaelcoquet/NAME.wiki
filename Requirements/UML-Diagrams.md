@@ -32,11 +32,14 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 <!--- ![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG) --->
 ![case-008-new](uploads/62168ba475f276b8735cbfe54a50e227/case-008-new.png)
 ### Use Case 009 - Add a Spotify playlist to a Member's account based on search results
-![UseCase009](uploads/745a867f56d08cd5e9eca18119e6e3a5/UseCase009.jpg)
+<!--- ![UseCase009](uploads/745a867f56d08cd5e9eca18119e6e3a5/UseCase009.jpg) --->
+![case009](uploads/d07966c4bccd80789094b9f317b669f2/case009.PNG)
 ### Use Case 013-014 - Create new group, add friends to groups
-![UseCase013_014](uploads/0867c64dfac19c61caf6c2724c97878d/UseCase013_014.jpg)
+<!--- ![UseCase013_014](uploads/0867c64dfac19c61caf6c2724c97878d/UseCase013_014.jpg) --->
+![case013-014](uploads/fdad5a616d2f4c98058780ae1baaa1f0/case013-014.PNG)
 ### Use Case 015-016 - Get group info and compare (Member)
 ![015-016-finalform](uploads/4096df91d8a48c95755dbf3d213a059d/015-016-finalform.png)
 ### Use Case 017 - Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs
-![UseCase017](uploads/2a295fb2812e76427abc602e105ce1eb/UseCase017.jpg)
+<!--- ![UseCase017](uploads/2a295fb2812e76427abc602e105ce1eb/UseCase017.jpg) --->
+![case017](uploads/01ba1d273fc91a7c9775332382767b69/case017.PNG)
 
