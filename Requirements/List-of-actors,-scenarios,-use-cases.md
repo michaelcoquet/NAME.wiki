@@ -470,11 +470,18 @@ Primary Actors:
 - Friend
 - Spotify API
 
-Preconditions:
+Preconditions: 
+
+- Must be logged in
+- Must have one or more friends
+- Must be a member of a group with 1 or more other members
 
 Basic Event Flow:
 
-Alternative Flow:
+1. Member selects their account
+2. Member selects a friend group
+3. Select listening habits
+4. Return interesting information
 
 **Use Case 016 Compare members of a friend group**
 
@@ -486,9 +493,17 @@ Primary Actors:
 
 Preconditions:
 
+- Must be logged in
+- Must have one or more friends
+- Must be a member of a group with 1 or more other members
+
 Basic Event Flow:
 
-Alternative Flow:
+1. Member selects their account
+2. Member selects a friend group
+3. Member selects some or all of the friends in a group
+4. Member selects compare
+5. Return interesting information
 
 **Use Case 017 Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs**
 
