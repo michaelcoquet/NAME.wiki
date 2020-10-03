@@ -9,7 +9,7 @@
 
 **Meetings:**
 
-[Meeting Minutes for September 27](../Meetings/Meeting-Minutes:-2020-09-27) (Initial meeting to assign tasks)
+[Meeting Minutes for September 27](../Meetings/Meeting-Minutes:-2020-09-27) (Initial meeting to think about tasks)
 
 
 [Meeting Minutes for September 29](../Meetings/Meeting-Minutes:-2020-09-29) (Initial meeting to assign tasks)
