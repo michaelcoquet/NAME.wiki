@@ -180,7 +180,7 @@ Preconditions:
 
 Basic Event Flow:
 
-1. User enters \&gt; 1 track
+1. User enters 1 song
 2. Collect info from API on all the entered songs
 3. Determine an overall similarity score (possibly)
 4. User selects which audio property, possibly multiple, they wish to see a comparison for (maybe assign a score for each one, or have various metrics such as mean, median, std\_dev, or both)
@@ -364,7 +364,7 @@ Preconditions:
 
 Basic Event Flow:
 
-1. user eneters 2 songs
+1. user enters 2 songs
 2. Get lyrics info for songs
 3. Select parameters to compare
 4. Display comparison data
