@@ -176,15 +176,24 @@ Primary Actors:
 
 Preconditions:
 
+- Network connection is active
 - Must enter 2 or more tracks
 
 Basic Event Flow:
 
-1. User enters 1 song
+1. User enters songs
 2. Collect info from API on all the entered songs
 3. Determine an overall similarity score (possibly)
 4. User selects which audio property, possibly multiple, they wish to see a comparison for (maybe assign a score for each one, or have various metrics such as mean, median, std\_dev, or both)
 5. Display
+
+Alternative Flow:
+
+1a. Only one song is entered  
+     &nbsp;&nbsp;&nbsp;1a1. Prompt user to enter more songs or cancel  
+2a. One of the entered songs was not valid/ in Spotify's library  
+     &nbsp;&nbsp;&nbsp;2a1. Display error message  
+     &nbsp;&nbsp;&nbsp;2a2. If at least two songs are valid, continue with the valid songs  
 
 **Use Case 004 Compare two or more songs from a Member&#39;s Spotify playlist, top songs, or recently played songs**
 
