@@ -60,6 +60,7 @@
 | 004 | Compare two or more songs from a Member&#39;s Spotify playlist, top songs, or recently played songs |
 | 005 | Find information on a song from a playlist, favorite, or recently played list (Member) |
 | 006 | Get information on listening habits (Member)|
+| 017 | Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs |
 
 **Should Have Use Cases:**
 
@@ -483,3 +484,28 @@ Preconditions:
 Basic Event Flow:
 
 Alternative Flow:
+
+**Use Case 017 Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs**
+
+Primary Actors:
+
+- Member
+- Spotify API
+
+Preconditions:
+
+- Must be logged in
+- Must have one of the following lists within members Spotify account: playlist, favorite, recently played
+
+Basic Event Flow:
+
+1. Member selects their account
+2. Member selects one, or possibly more, of their song lists (playlist, top songs, recently played, etc)
+3. Member selects some or all of the songs in their chosen playlist to be considered in the similarity search
+4. Member chooses search filters (desired audio features)
+5. Follow Use Case 002, steps 4-7
+
+Alternative Flow: 
+
+4a. The Member chooses no search filters  
+&nbsp;&nbsp;&nbsp;4a1. Follow Basic Flow steps 3-5, using all possible features
