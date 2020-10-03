@@ -31,5 +31,7 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 <!--- ![case-008](uploads/b64d07dd303b16d7b5b57a4cdbf21059/case-008.PNG) --->
 <!--- ![case008](uploads/be797b78173bf1e05697eb2822e869b1/case008.PNG) --->
 ![case-008-new](uploads/62168ba475f276b8735cbfe54a50e227/case-008-new.png)
+### Use Case 013-014 - Create new group, add friends to groups
+![UseCase013_014](uploads/0867c64dfac19c61caf6c2724c97878d/UseCase013_014.jpg)
 ### Use Case 015-016 - Get group info and compare (Member)
 ![015-016-finalform](uploads/4096df91d8a48c95755dbf3d213a059d/015-016-finalform.png)
