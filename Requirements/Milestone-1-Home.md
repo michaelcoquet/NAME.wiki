@@ -12,6 +12,6 @@
 [Meeting Minutes for September 27](../Meetings/Meeting-Minutes:-2020-09-27) (Initial meeting to assign tasks)
 
 
-[Meeting Minutes for September 29](../Meetings/Meeting-Minutes:-2020-09-27) (Initial meeting to assign tasks)
+[Meeting Minutes for September 29](../Meetings/Meeting-Minutes:-2020-09-29) (Initial meeting to assign tasks)
 
 [Meeting Minutes for October 2](../Meetings/Meeting-Minutes:-2020-10-02) (Final meeting to review progress and assign final tasks)
