@@ -365,20 +365,6 @@ Basic Event Flow:
 2. Analyze the lyrics for number of words, number of syllables, rhyme scheme, etc.
 3. Display that information back to the user, along with the lyrics
 
-**Use Case 011 Analyze lyrics of a song**
-
-Primary Actors:
-
-- Member
-- Friend
-- Spotify API
-
-Preconditions:
-
-Basic Event Flow:
-
-Alternative Flow:
-
 **Use Case 012 Compare lyrics of songs**
 
 Primary Actors:
