@@ -309,42 +309,60 @@ Alternative Flow:
 Primary Actors:
 
 - Member
-- Friend
 - Spotify API
 
 Preconditions:
 
+- Must be logged in
+
 Basic Event Flow:
 
-Alternative Flow:
+1. Follow Use Case 002, Basic Flow 1-7
+2. Create a new playlist in Member's Spotify account through Spotify API
+3. Ask Member for a title for their new playlist
+4. Automatically import displayed songs into playlist
 
 **Use Case 010 Get lyrics for a song**
 
 Primary Actors:
 
-- Member
-- Friend
+- Member or Guest
 - Spotify API
 
 Preconditions:
 
+- Must have a network connection
+
 Basic Event Flow:
 
+1. The user enters a song
+2. Collect the user's input
+3. Pass to the Genius API
+4. Return the collected information back to the interface
+5. Interface displays the lyrics in an easy-to-read fashion
+
 Alternative Flow:
+
+3a. Genius is not able to find the song
+   3a1. Display an error message to the user
+
 
 **Use Case 011 Analyze lyrics of a song**
 
 Primary Actors:
 
-- Member
-- Friend
+- Member or Guest
 - Spotify API
 
 Preconditions:
 
+- Must have a network connection
+
 Basic Event Flow:
 
-Alternative Flow:
+1. Follow Use Case 010, Basic Flow 1-4
+2. Analyze the lyrics for number of words, number of syllables, rhyme scheme, etc.
+3. Display that information back to the user, along with the lyrics
 
 **Use Case 011 Analyze lyrics of a song**
 
