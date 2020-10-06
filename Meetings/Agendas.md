@@ -25,12 +25,14 @@
 5. Michael gives a status report on Actors/Scenarios/UseCases
 6. Discuss the UML diagrams
 
-#### Agenda. [Friday, October 2](/Meetings/Meeting-Minutes:-2020-10-06)
+#### Agenda. [Friday, October 2](/Meetings/Meeting-Minutes:-2020-10-02)
 1. Confirm progress so far - any concerns? 
 2. TODOs for tonight
 3. Assign tasks
 
-#### Agenda. Tuesday, October 6 (TA meeting)
+#### Agenda. [Tuesday, October 6](/Meetings/Meeting-Minutes:-2020-10-06)(TA meeting)
 1. Any feedback from Milestone 1?
 2. Go over Milestone 2 Requirements
 3. Discuss timeline
+4. Assign tasks (extended meeting after TA left)
+5. Brief discussion on finding Spotify friends (extended meeting after TA left)
