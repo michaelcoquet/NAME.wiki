@@ -29,3 +29,8 @@
 1. Confirm progress so far - any concerns? 
 2. TODOs for tonight
 3. Assign tasks
+
+#### Agenda. [Tuesday, October 6](/Meetings/Meeting-Minutes:-2020-10-06) (TA meeting)
+1. Any feedback from Milestone 1?
+2. Go over Milestone 2 Requirements
+3. Discuss timeline
