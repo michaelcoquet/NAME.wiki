@@ -30,6 +30,7 @@ We will aim to be done the storyboards and domain models by Friday Oct. 9 at the
 4. After the TA left, we extended the meeting to assign who would work on each task this week: 
 
 Storyboards: Ben*, Elizabeth 
+
 Domain Models: Michael*, Sean, Laurence
 
 *= Assigned as the head of the task
