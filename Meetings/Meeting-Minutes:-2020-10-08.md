@@ -1,5 +1,5 @@
 # Group 5 Meeting Minutes
-October 6, 2020 4:40pm on Discord
+October 8, 2020 3:00 pm on Discord
 
 **Attendees**
 
