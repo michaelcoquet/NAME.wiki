@@ -36,3 +36,9 @@
 3. Discuss timeline
 4. Assign tasks (extended meeting after TA left)
 5. Brief discussion on finding Spotify friends (extended meeting after TA left)
+
+#### Agenda. [Thursday, October 8](/Meetings/Meeting-Minutes:-2020-10-08)
+1. Go over domain model
+2. Go over storyboards
+3. Decide next tasks
+4. Assign tasks
