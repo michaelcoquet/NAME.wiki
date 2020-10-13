@@ -42,3 +42,10 @@
 2. Go over storyboards
 3. Decide next tasks
 4. Assign tasks
+
+
+#### Agenda. Tuesday, October 13(TA meeting)
+1) Discuss progress on the storyboards
+2) Discuss the system architecture stuff
+3) Discuss the Domain models
+4) Determine what what else needs to be done
