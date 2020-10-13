@@ -44,7 +44,7 @@
 4. Assign tasks
 
 
-#### Agenda. Tuesday, October 13(TA meeting)
+#### Agenda. [Tuesday, October 13](/Meetings/Meeting-Minutes:-2020-10-13) (TA meeting)
 1) Discuss progress on the storyboards
 2) Discuss the system architecture stuff
 3) Discuss the Domain models
