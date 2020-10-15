@@ -2,6 +2,7 @@
 link pages here
 
 **Meetings:** 
+
 [Meeting Minutes for October 6](../Meetings/Meeting-Minutes:-2020-10-06) (Initial meeting to discuss timeline and assign first tasks) 
 
 [Meeting Minutes for October 8](../Meetings/Meeting-Minutes:-2020-10-08) (Meeting to go over progress and assign next tasks) 
