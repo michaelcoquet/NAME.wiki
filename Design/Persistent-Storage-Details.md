@@ -31,7 +31,42 @@ Therefore, all persistent storage requirements apply only to Members, and each e
                    }
                    ]
         groups: [
-                
+                {
+                groupID: "an integer" 
+                name: "a string with the name of the group" 
+                members: [
+                         {
+                         memberID: "string of the Spotify account ID for this group member" 
+                         },
+                         {
+                         memberID: "string of the Spotify account ID for this group member"
+                         }
+                         ]
+                groupOwner: "a string with the Spotify account ID for the group owner" 
+                playlists: [
+                           {title: "a string with the playlist's title
+                           songs: [
+                                  {spotifySongID: "a string with the unique Spotify song ID"
+                                   songTitle: "a string with the human readable song title"
+                                  },
+                                  {spotifySongID: "a string with the unique Spotify song ID"
+                                   songTitle: "a string with the human readable song title"
+                                  }
+                                  ]
+                            },
+                            {title: "a string with the playlist's title
+                            songs: [
+                                   {spotifySongID: "a string with the unique Spotify song ID"
+                                    songTitle: "a string with the human readable song title"
+                                   },
+                                   {spotifySongID: "a string with the unique Spotify song ID"
+                                    songTitle: "a string with the human readable song title"
+                                   }
+                                   ]
+                            }
+                          ]
+                },
+                {same for group2, etc.}
                 ]
     
     }
