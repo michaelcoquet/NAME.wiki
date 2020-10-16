@@ -49,3 +49,8 @@
 2) Discuss the system architecture stuff
 3) Discuss the Domain models
 4) Determine what what else needs to be done
+
+
+#### Agenda. [Friday, October 16](/Meetings/Meeting-Minutes:-2020-10-16)
+1. Anything left to do with domain models/storyboards
+1. Progress on the other tasks
