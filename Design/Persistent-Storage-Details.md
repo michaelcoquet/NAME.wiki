@@ -61,3 +61,5 @@ Therefore, all persistent storage requirements apply only to Members, and each e
                 ]
     
     }
+
+Note that we plan to use JSON to store our data, however if needed we would adapt this structure into a SQL database. 
