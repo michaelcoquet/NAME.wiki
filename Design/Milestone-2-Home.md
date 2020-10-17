@@ -1,4 +1,4 @@
-## **Milestone 2: Requirements**
+## **Milestone 2: Design**
 
 [Domain Model](../Design/Domain-Model)
 
