@@ -22,3 +22,6 @@
 [Meeting Minutes for October 13](../Meetings/Meeting-Minutes:-2020-10-13) (Another progress update meeting, review current state with the TA) 
 
 [Meeting Minutes for October 16](/Meetings/Meeting-Minutes:-2020-10-16) (Progress report. Final tasks delegated)
+
+
+[Meeting Minutes for October 18](/Meetings/Meeting-Minutes:-2020-10-18) (Progress report)
