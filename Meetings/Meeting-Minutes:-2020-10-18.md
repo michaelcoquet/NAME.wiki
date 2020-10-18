@@ -18,7 +18,7 @@ October 18, 2020 1:00 pm on Discord
 
 # Notes
 
-Update on everyone’s tasks:
+**Update on everyone’s tasks:**
 
 Elizabeth will finish the Storyboards and make them nice and neat
 
@@ -32,7 +32,7 @@ Lawrence is working on the sequence diagram and is hoping to finish by tonight
 
 Elizabeth will finish completing the Appendix after everyone is completed the rest of the tasks, with help from the other members
 
-Talking about a desktop application vs a web based application:
+**Talking about a desktop application vs a web based application:**
 
 Everyone is good with making it a desktop application instead of a web based one, Elizabeth will make the necessary changes to the Storyboards while cleaning them up
 
