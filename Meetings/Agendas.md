@@ -54,3 +54,8 @@
 #### Agenda. [Friday, October 16](/Meetings/Meeting-Minutes:-2020-10-16)
 1. Anything left to do with domain models/storyboards
 1. Progress on the other tasks
+
+#### Agenda. [Sunday, October 18](/Meetings/Meeting-Minutes:-2020-10-18)
+1. Update on everyone's assigned tasks
+2. ETA for finishing things 
+3. Any questions/concerns?
