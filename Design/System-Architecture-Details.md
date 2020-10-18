@@ -3,5 +3,4 @@
 Include long form written description here
 
 ## UML Component Diagrams
-
-![ComponentDiagram2](uploads/590293e7e41baf466fbb8a257cc34cc4/ComponentDiagram2.PNG)
+![ComponentDiagram3](uploads/6fd876afa98e0737be24d2ba1052c6e6/ComponentDiagram3.PNG)
