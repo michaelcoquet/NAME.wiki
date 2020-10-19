@@ -42,4 +42,10 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 ### Use Case 017 - Get a new list of similar songs based on a Member's Spotify playlist, top songs, or recently played songs
 <!--- ![UseCase017](uploads/2a295fb2812e76427abc602e105ce1eb/UseCase017.jpg) --->
 ![case017](uploads/01ba1d273fc91a7c9775332382767b69/case017.PNG)
+### Use Case 018 - Edit Group
+### Use Case 019 - Save playlist locally (Guest)
+### Use Case 020 - Manage latest playlist (Member)
+### Use Case 021 - Edit latest playlist (Member)
+### Use Case 022 - Edit group playlist (Member)
+### Use Case 023 - Get sharable Account ID (Member)
 
