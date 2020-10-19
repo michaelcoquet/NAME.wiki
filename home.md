@@ -9,6 +9,20 @@
 
 [UML Diagrams](../Requirements/UML\ Diagrams)
 
+**Milestone 2: Design:**
+
+[Domain Model](../Design/Domain-Model)
+
+[Storyboards](../Design/Storyboards)
+
+[System Architecture Details](../Design/System-Architecture-Details) (Includes long form description and component diagrams)
+
+[Interaction Diagrams](../Design/Interaction-Diagrams)
+
+[Persistent Storage Details](../Design/Persistent-Storage-Details)
+
+[Appendix](../Design/Appendix)
+
 **Meetings:**
 
 [Agenda Log](../Meetings/Agendas)
