@@ -81,6 +81,7 @@
 | 020 | Manage latest playlist (Member) |
 | 021 | Edit latest playlist (Member) |
 | 022 | Edit group playlist (Member) | 
+| 023 | Get sharable Account ID (Member) |
 
 
 **Use Case 000 Login to Spotify account**
@@ -627,3 +628,29 @@ Preconditions:
 - Must be a member of the Group 
 - Must have at least one created group playlist 
 
+1. Go to Group page
+2. Click on desired playlist 
+3. Click Edit 
+4. Edit popup window presented 
+5. Edit title 
+6. Remove individual songs or delete playlist 
+7. Save result 
+8. Return to Group page 
+
+**Use Case 023 Get shareable Account ID (Member)**
+
+Primary Actors: 
+
+- Member 
+- Spotify API
+
+Preconditions: 
+
+- Must be logged in 
+
+1. Click Get shareable account ID
+2. Present consent page as popup window
+3. Collect account ID from Spotify API
+4. Present account ID to Member
+5. Copy account ID to clipboard
+6. Close popup window 
