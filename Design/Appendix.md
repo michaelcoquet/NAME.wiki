@@ -1,6 +1,8 @@
 ## Appendix
 
-As we worked on our design documents, we came across some use cases from Milestone 1 which needed to be modified slightly, as well as some use cases that needed to be added. This includes the following modifications: 
+As we worked on our design documents, we came across some use cases from Milestone 1 which needed to be modified slightly, as well as some use cases that needed to be added. 
+
+This includes the following modifications: 
 
 1. Use Case 000 alternate flow updated to allow Guest to re-enter password rather than be forced back to home page
 2. Use Case 007 was edited to get song comparisons/ info for the playlists created in the group, rather than for existing Spotify playlists owned by Friends. 
@@ -17,3 +19,6 @@ And the following additions:
 4. Use Case 021 (Edit latest playlist) added to show functionality of removing songs/ changing the title of the latest playlist 
 5. Use Case 022 (Edit group playlist) added to show functionality of removing songs/ changing the title of a group playlist 
 6. Use Case 023 (Get sharable account ID) now that we know Friends accounts can't be accessed directly, we needed to add this Use Case to show how we will get account IDs that can be shared with Friends
+
+
+Note that we also updated our project description based on feedback from Milestone 1, and included more detail on our non-functional requirements, GUI, and storage details in the written description of our software. 
