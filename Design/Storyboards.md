@@ -15,7 +15,7 @@ Corresponds to Use Case 000
 
 ### Member pages (must be logged in to Spotify Account) 
 
-Corresponds to Use Case 007
+Corresponds to Use Case 004, 005 (and need use case for latest playlist)
 ![member1](uploads/08964d036e09480585169e4c83d49d2a/member1.jpg)
 
 Corresponds to Use Case 004, 005, 009 (And add a use case for editing playlists) 
