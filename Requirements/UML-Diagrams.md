@@ -49,6 +49,7 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 ### Use Case 020 - Manage latest playlist (Member)
 ![uc020](uploads/9cb74e648869a00ecfe44e2d295871e3/uc020.png)
 ### Use Case 021 - Edit latest playlist (Member)
+![uc021](uploads/1815033341f770ee1c272bfa4c28c1c9/uc021.png)
 ### Use Case 022 - Edit group playlist (Member)
 ### Use Case 023 - Get sharable Account ID (Member)
 
