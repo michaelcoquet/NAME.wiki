@@ -35,7 +35,7 @@ Corresponds to Use Case (Add use case for editing group playlists + viewing last
 Corresponds to Use Case 013 (Add get share id)
 ![group2](uploads/34d9127fed301b9399dc1a16b8d0e715/group2.jpg)
 
-Corresponds to Use Case 014
+Corresponds to Use Case 014, 018
 ![group3](uploads/235454969c33532fb3e4c3ea97efe177/group3.jpg)
 
 Corresponds to Use Case 008, 015, 016
