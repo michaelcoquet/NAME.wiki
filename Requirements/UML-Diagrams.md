@@ -53,4 +53,5 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 ### Use Case 022 - Edit group playlist (Member)
 ![uc022](uploads/c1abf15aa14c063f4a2b45934382936c/uc022.png)
 ### Use Case 023 - Get sharable Account ID (Member)
+![uc023](uploads/f5a2af9dc9c5209fc28504e2f5d2933c/uc023.png)
 
