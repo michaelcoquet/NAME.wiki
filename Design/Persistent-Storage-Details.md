@@ -1,5 +1,8 @@
 ## Persistent Storage Details
 
+Note: Add what Ben said, plus something to save the last saved playlist
+
+
 **Guests**: When a Guest uses our system, they will not have access to any data from their previous sessions. They can still save any "playlists" that they create during a session locally (for a guest, a playlist will be saved to their local computer as a list of songs in a .txt file). 
 
 **Members**: When a Member uses our system, they will have access to playlists they created in previous sessions. Group information will also be stored for Members (what groups they belong to, and any playlists created in each group will also be saved). Like Guests, members can also save playlists. However, rather than saving a list of songs as a .txt file to their local computer, when a Member saves a playlist it will be added to their Spotify account. 
