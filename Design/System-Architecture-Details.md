@@ -1,7 +1,5 @@
 ## System Architecture Details
 
-Long-form System Architecture
-
 A ***Guest*** is a person who uses our application without logging into Spotify. They have access to the ***Guest Interface***, which gives them the ability to query a playlist of 25 similar songs from a single song or multiple and to store that playlist as a list of strings in a downloadable text file. The guest interface also allows a guest to enter two or more songs and compare them based on certain characteristics. It also allows them to enter one song, and receive information about that song and the song’s lyrics. 
 
 A ***Member*** is a person who uses our application after logging into Spotify. They have access to the ***Member Interface***, which allows them to do all of the same queries that the guest interface allows, plus some extra features. The member interface also allows members to create groups with other members and join groups when they are invited. They are also able to create playlists and add them automatically to their Spotify account. As an extra feature, their Saved Songs will be saved to their profile and we will assure that none of their saved songs will be suggested as songs for when they query a playlist.
