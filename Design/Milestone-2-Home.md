@@ -2,7 +2,7 @@
 
 ### Project Overview
 
-**NAME (Nearly Analogous Music Engine)** is a piece of software to compare songs using the Spotify API. **NAME** will help the user find other similar songs to the ones they are interested in, as well as detailed info about their favorite songs. We feel that Spotify's current "radio" system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre, artist, album, tempo, total number of bars, etc) and provide the user with a more in-depth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music.
+**NAME (Nearly Analogous Music Engine)** is a piece of software to compare songs using the Spotify API. **NAME** will help the user find other similar songs to the ones they are interested in, as well as detailed info about their favorite songs. We feel that Spotify's current "radio" system is sorely lacking, and would like to be able to have a better way to find lists of songs which are similar in various aspects (genre, artist, album, tempo, total number of bars, etc) and provide the user with a more in-depth way to unearth new tunes. We want our project to be accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music. For more details, check out [Requirements](../Requirements/Milestone-1-Home)
 
 ### Design Documents
 
@@ -19,7 +19,7 @@
 [Appendix](../Design/Appendix)
 
 
-**Meetings:** 
+###Meetings: 
 
 [Meeting Minutes for October 6](../Meetings/Meeting-Minutes:-2020-10-06) (Initial meeting to discuss timeline and assign first tasks) 
 
