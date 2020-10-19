@@ -5,14 +5,14 @@ Note: Add what Ben said, plus something to save the last saved playlist
 
 **Guests**: When a Guest uses our system, they will not have access to any data from their previous sessions. They can still save any "playlists" that they create during a session locally (for a guest, a playlist will be saved to their local computer as a list of songs in a .txt file). 
 
-**Members**: When a Member uses our system, they will have access to playlists they created in previous sessions. Group information will also be stored for Members (what groups they belong to, and any playlists created in each group will also be saved). Like Guests, members can also save playlists. However, rather than saving a list of songs as a .txt file to their local computer, when a Member saves a playlist it will be added to their Spotify account. 
+**Members**: When a Member uses our system, they will have access to the last playlist they created in a previous session, as well as any playlists they chose to save to their Spotify account. Group information will also be stored for Members (what groups they belong to, and any playlists created in each group will also be saved). Like Guests, members can also save playlists. However, rather than saving a list of songs as a .txt file to their local computer, when a Member saves a playlist it will be added to their Spotify account. Once again, note that the Member playlists saved in persistent storage include pre-existing playlists on the Member's Spotify account, as well as the last playlist they created with our app (which may not have been saved to their Spotify account). This will allow us to quickly check their existing playlists so that we don't repeat songs they may already know when we create a new playlist for them. However, note that the stored Group playlists are not pre-existing playlists from the Member and/or Friends' Spotify accounts, but rather the new playlists they have created through our app. 
 
 Therefore, all persistent storage requirements apply only to Members, and each entry in the dataset will be structured as follows: 
 
     {
-        encrypted_Spotify_ID: "a string with the Member's encrypted Spotify account ID" 
+        encrypted_Spotify_ID: "a string with the Member's encrypted Spotify account ID"  
         playlists: [
-                   {title: "a string with the playlist's title
+                   {title: "Special Identifier: Last Created Playlist"  + "a string with the playlist's title" 
                     songs: [
                            {spotifySongID: "a string with the unique Spotify song ID"
                             songTitle: "a string with the human readable song title"
@@ -22,7 +22,7 @@ Therefore, all persistent storage requirements apply only to Members, and each e
                            }
                            ]
                    },
-                   {title: "a string with the playlist's title
+                   {title: "a string with the playlist's title"
                     songs: [
                            {spotifySongID: "a string with the unique Spotify song ID"
                             songTitle: "a string with the human readable song title"
