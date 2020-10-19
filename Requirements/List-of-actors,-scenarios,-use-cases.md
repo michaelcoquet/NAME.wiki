@@ -66,16 +66,17 @@
 
 | **Use Case ID** | **Use Case Description** |
 | --- | --- |
-| 007 | Get information on a friend&#39;s playlists, favorites, etc. (Member) |
+| 007 | Get information on a group playlist (Member) |
 | 008 | Get similar tracks to a track from a friend&#39;s playlists, favorites, etc. (Member) |
 | 009 | Add a Spotify playlist to a Members account based on search results |
 | 010 | Get lyrics for a song |
 | 011 | Analyze lyrics of a song |
 | 012 | Compare lyrics of songs |
 | 013 | Create a friend group |
-| 014 | add friends to a group |
+| 014 | Add/ remove friends from a group |
 | 015 | Get a groups listening habits information |
 | 016 | Compare members of a friend group |
+| 018 | Edit Group | 
 
 
 **Use Case 000 Login to Spotify account**
@@ -103,7 +104,7 @@ Alternative Flow:
 
 3a. The Guest was not validated successfully  
   &nbsp;&nbsp;&nbsp;3a1. An error message is displayed  
-  &nbsp;&nbsp;&nbsp;3a2. The Guest is returned to the Guest home screen  
+  &nbsp;&nbsp;&nbsp;3a2. The Guest can re-enter username and password, or return to home screen 
 
 **Use Case 001 Find basic information for song(s)**
 
@@ -265,18 +266,14 @@ Preconditions:
 
 - Must be logged in
 - Must have 1 or more friends
-- Friend must have a least one playlist, favorite, recently played list
-- Must be able to pull a friends shared lists from Spotify (unknown if this is possible yet)\*\*\*\*
+- Group must have a least one playlist
 
 Basic Event Flow:
 
-1. Member clicks a button/tab to get their friends list
-2. Member selects their account
-3. Member selects their friends list
-4. Member selects a friend
-5. Member selects a friends shared song list (playlist etc)
-6. Retrieve data on the friends listening habits (if this does not violate privacy and is possible)
-7. Display retrieved data neatly to the user
+1. Member clicks a Group
+2. Member is taken to that Group's home page
+3. Member selects a playlist, and "get song stats" 
+4. Follow Use Case 004, steps 2-4
 
 **Use Case 008 Get similar tracks to a track from a friend&#39;s playlists, favorites, etc. (Member)**
 
@@ -294,14 +291,18 @@ Preconditions:
 
 Basic Event Flow:
 
-1. Follow use case 007, 1-5
-2. Member selects a song from their friends list(s)
-3. Follow Use Case 002, Basic Flow: 2-7
+1. Member clicks a Group
+2. Member is taken to that Group's home page
+3. Member selects "create new playlist" 
+4. Member selects a playlist from their friends list(s)
+5. Member adds one or more songs from this playlist
+6. Follow Use Case 002, Basic Flow: 2-7
 
 Alternative Flow:
 
-2a. Member selects multiple songs from their friends list(s)  
-    &nbsp;&nbsp;&nbsp;2a1.Follow step 3 of basic flow, but with multiple songs
+5a. Member also adds their own searched songs to the list 
+    &nbsp;&nbsp;&nbsp;5a1.Follow Use Case 002 steps 1-2
+    &nbsp;&nbsp;&nbsp;5a2.Follow step 6 of basic flow
 
 **Use Case 009 Add a Spotify playlist to a Members account based on search results**
 
@@ -412,22 +413,22 @@ Preconditions:
 Basic Event Flow:
 
 1. Member clicks button to create group
-2. Member is presented with list of friends
-3. Member selects friends to add
-4. Friends are sent a request to join group
+2. Member is prompted to create a name for the group
+3. Member enters friend IDs
+4. Friends are added to the group
 5. Group is created
 
 Alternative Flow:
 
-2a. User has no friends
+2a. Friend ID not found  
+    &nbsp;&nbsp;&nbsp;2a1. Display error message, prompt to re-enter ID
 
-&nbsp;&nbsp;&nbsp;2a1. User is informed of their lonliness
 
-3a. User selects no friends
+3a. User enters no friends
 
-&nbsp;&nbsp;&nbsp;3a1. Follow basic flow 3-5, group is created with only user as a member
+&nbsp;&nbsp;&nbsp;3a1. Follow basic flow, but group is created with only user as a member
 
-**Use Case 014 add friends to a group**
+**Use Case 014 add/remove friends from group**
 
 Primary Actors:
 
@@ -442,25 +443,20 @@ Preconditions:
 
 Basic Event Flow:
 
-1. Member clicks a button to open friends list
-2. Member selects a friend
-3. Member selects a group
-4. Friends are send requests to join group
-5. Friend accepts and is added to group
+1. Member selects a group
+2. Member selects "Edit Group"
+3. Member enters new Friend ID(s)
+4. Friends are added to the group
 
 Alternative Flow:
 
-2a. Member has no friends
+3a. Friend ID not found  
+    &nbsp;&nbsp;&nbsp;3a1. Display error message, prompt to re-enter ID  
+3b. Member removes existing friend instead of entering a new ID
+    &nbsp;&nbsp;&nbsp;3b1. Prompt with "are you sure?"
+    &nbsp;&nbsp;&nbsp;3b2. Remove friend from group
 
-&nbsp;&nbsp;&nbsp;2a1. Display error message
 
-3a. Member has no groups
-
-&nbsp;&nbsp;&nbsp;3a1. Display error message
-
-5a. Friend declines
-
-&nbsp;&nbsp;&nbsp;5a1. Friend not added to group
 
 **Use Case 015 Get a groups listening habits information**
 
@@ -478,10 +474,9 @@ Preconditions:
 
 Basic Event Flow:
 
-1. Member selects their account
-2. Member selects a friend group
-3. Select listening habits
-4. Return interesting information
+1. Member selects a friend group
+2. Select listening habits
+3. Return interesting information
 
 **Use Case 016 Compare members of a friend group**
 
@@ -529,3 +524,31 @@ Alternative Flow:
 
 4a. The Member chooses no search filters  
 &nbsp;&nbsp;&nbsp;4a1. Follow Basic Flow steps 3-5, using all possible features
+
+**Use Case 018 Edit Group**
+
+Primary Actors:
+
+- Member
+- Spotify API
+
+Preconditions: 
+
+- Must be logged in
+- Must be a Member of a group 
+
+1. Member selects the group 
+2. Member selects "Edit title"
+3. Member adds/ removes friends
+4. Member deletes the whole group 
+
+Alternate flow: 
+
+2a. The Member is not the Group owner  
+    &nbsp;&nbsp;&nbsp;2a1. Display message that only the owner may edit the title   
+3a. The Member is the Group owner  
+    &nbsp;&nbsp;&nbsp;3a1. Follow Use Case 014   
+3b. The Member is not the Group owner   
+    &nbsp;&nbsp;&nbsp;3b1. Display message that only the owner may edit members   
+4a. The Member is not the Group owner   
+    &nbsp;&nbsp;&nbsp;4a1. Show "leave group" option instead  
