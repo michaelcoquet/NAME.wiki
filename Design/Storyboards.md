@@ -2,7 +2,7 @@
 
 ### Home pages (Guest functionality, but can still be accessed by Members) 
 
-Corresponds to Use Case 002
+Corresponds to Use Case 002, 019
 ![home1](uploads/56d0bc7a79d6089d079b17986a398042/home1.jpg)
 
 Corresponds to Use Case 003, 001, 010, 011, 012
@@ -15,10 +15,10 @@ Corresponds to Use Case 000
 
 ### Member pages (must be logged in to Spotify Account) 
 
-Corresponds to Use Case 004, 005 (and need use case for latest playlist)
+Corresponds to Use Case 004, 005, 020
 ![member1](uploads/08964d036e09480585169e4c83d49d2a/member1.jpg)
 
-Corresponds to Use Case 004, 005, 009 (And add a use case for editing playlists) 
+Corresponds to Use Case 004, 005, 009, 021
 ![member2](uploads/b2334f2a052140b4c9d59224ef6b5061/member2.jpg)
 
 Corresponds to Use Case 017
@@ -29,10 +29,11 @@ Corresponds to Use Case 006
 
 ### Group pages (must be logged in to Spotify Account)
 
-Corresponds to Use Case (Add use case for editing group playlists + viewing last created) 
+Corresponds to Use Case 020, 022  
+Note that these playlists can also be clicked (as in the Member pg. 1 storyboard), and song stats will be returned. This corresponds to use case 007
 ![group1](uploads/35f39f58cf6e9e84da4137e9946bce03/group1.jpg)
 
-Corresponds to Use Case 013 (Add get share id)
+Corresponds to Use Case 013, 023
 ![group2](uploads/34d9127fed301b9399dc1a16b8d0e715/group2.jpg)
 
 Corresponds to Use Case 014, 018
