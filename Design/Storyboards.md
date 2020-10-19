@@ -2,6 +2,8 @@
 
 ### Home pages (Guest functionality, but can still be accessed by Members) 
 
+See [Actors/ Scenarios/ Use Cases](../Requirements/List-of-actors,-scenarios,-use-cases) for detailed Use Cases 
+
 Corresponds to Use Case 002, 019
 ![home1](uploads/56d0bc7a79d6089d079b17986a398042/home1.jpg)
 
