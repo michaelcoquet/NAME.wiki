@@ -30,7 +30,7 @@
 - A User clicks lyrics button(possibly a button)
 - A User views properties of lyrics
 - A User compares the lyrics properties of 2 or more songs
-- A Member logs in and is immediately presented with songs similar to their recently played songs
+- A Member logs in and is immediately presented with their last created playlist
 - A User listens to music while the search is running
 - A Member accesses a family/friend group to share songs
 - A Member views Friends listening habits
@@ -77,6 +77,10 @@
 | 015 | Get a groups listening habits information |
 | 016 | Compare members of a friend group |
 | 018 | Edit Group | 
+| 019 | Save playlist locally (Guest) |
+| 020 | Manage latest playlist (Member) |
+| 021 | Edit latest playlist (Member) |
+| 022 | Edit group playlist (Member) | 
 
 
 **Use Case 000 Login to Spotify account**
@@ -318,9 +322,15 @@ Preconditions:
 Basic Event Flow:
 
 1. Follow Use Case 002, Basic Flow 1-7
-2. Create a new playlist in Member's Spotify account through Spotify API
-3. Ask Member for a title for their new playlist
-4. Automatically import displayed songs into playlist
+2. Click Save
+3. Create a new playlist in Member's Spotify account through Spotify API
+4. Ask Member for a title for their new playlist
+5. Automatically import displayed songs into playlist
+
+Alternate Flow:
+
+1a. Go to latest playlist page, click save playlist to Spotify 
+    &nbsp;&nbsp;&nbsp;1a1. Follow basic flow steps 2-4
 
 **Use Case 010 Get lyrics for a song**
 
@@ -552,3 +562,68 @@ Alternate flow:
     &nbsp;&nbsp;&nbsp;3b1. Display message that only the owner may edit members   
 4a. The Member is not the Group owner   
     &nbsp;&nbsp;&nbsp;4a1. Show "leave group" option instead  
+
+**Use Case 019 Save Playlist locally (Guest)**
+
+Primary Actors:
+
+- Guest
+
+Preconditions:
+
+- Must have created a playlist already (see Use Case 002
+
+1. Go to Create Playlist Page (assuming one has already been created) 
+2. Click Save
+3. List of songs will download locally as a .txt file 
+
+
+**Use Case 020 Manage latest playlist (Member)**
+
+Primary Actors: 
+
+- Member
+- Spotify API
+
+Preconditions: 
+
+- Must be logged in 
+- Must have at least one Spotify playlist 
+
+1. Create new playlist from existing Spotify playlist (see Use Case 009)
+2. Save new playlist in Latest Playlist page
+3. Add to Persistent storage
+4. Get song info and comparison stats 
+
+**Use Case 021 Edit latest playlist (Member)**
+
+Primary Actors: 
+
+- Member
+- Spotify API
+
+Preconditions:
+
+- Must be logged in
+- Must have an existing Latest Playlist 
+
+1. Go to latest playlist page
+2. Click edit 
+3. Edit popup window presented
+4. Edit title 
+5. Remove individual songs
+6. Save result back to latest playlist page
+
+**Use Case 022 Edit Group playlists**
+
+Primary Actors:
+
+- Member
+- Friend
+
+Preconditions:
+
+- Must be logged in
+- Must be a member of the Group 
+- Must have at least one created group playlist 
+
