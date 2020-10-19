@@ -47,6 +47,7 @@ Note: Diagrams which include the Genius API are encapsulating the features from 
 ### Use Case 019 - Save playlist locally (Guest)
 ![uc019](uploads/21126d926a25c68892909782be162687/uc019.png)
 ### Use Case 020 - Manage latest playlist (Member)
+![uc020](uploads/9cb74e648869a00ecfe44e2d295871e3/uc020.png)
 ### Use Case 021 - Edit latest playlist (Member)
 ### Use Case 022 - Edit group playlist (Member)
 ### Use Case 023 - Get sharable Account ID (Member)
