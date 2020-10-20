@@ -31,3 +31,5 @@
 
 
 [Meeting Minutes for October 18](/Meetings/Meeting-Minutes:-2020-10-18) (Progress report)
+
+[Meeting Minutes for October 19](/Meetings/Meeting-Minutes:-2020-10-19) (Final progress report)
