@@ -1,7 +1,5 @@
 ## Persistent Storage Details
 
-Note: Add what Ben said, plus something to save the last saved playlist
-
 
 **Guests**: When a Guest uses our system, they will not have access to any data from their previous sessions. They can still save any "playlists" that they create during a session locally (for a guest, a playlist will be saved to their local computer as a list of songs in a .txt file). 
 
