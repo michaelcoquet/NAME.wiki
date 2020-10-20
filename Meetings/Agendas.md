@@ -64,3 +64,7 @@
 1. Update on everyone's assigned tasks
 2. ETA for finishing things
 3. Final issues?
+
+#### Agenda. Tuesday, October 20. (TA Meeting)
+1. Recap on Milestone 2
+2. Brief discussion on what to expect for Milestone 3
