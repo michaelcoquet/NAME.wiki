@@ -12,6 +12,8 @@
 
 ![Similarity](uploads/75120cd6c329ba8715d45cc8692e41c6/Similarity.png)
 
+![Get_similar_songs_from_a_friends_playlists](uploads/1959358eb3743958005b47c4fbb403f3/Get_similar_songs_from_a_friends_playlists.png)
+
 ![Add_a_playlist_to_a_member_s_account__1_](uploads/76f9c0856450ab0bc036461aacfac0d1/Add_a_playlist_to_a_member_s_account__1_.png)
 
 ### Manage latest playlist
