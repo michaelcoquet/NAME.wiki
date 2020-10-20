@@ -65,6 +65,6 @@
 2. ETA for finishing things
 3. Final issues?
 
-#### Agenda. Tuesday, October 20. (TA Meeting)
+#### Agenda. [Tuesday, October 20](/Meetings/Meeting-Minutes:-2020-10-20) (TA Meeting)
 1. Recap on Milestone 2
 2. Brief discussion on what to expect for Milestone 3
