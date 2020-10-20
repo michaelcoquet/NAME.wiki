@@ -59,3 +59,8 @@
 1. Update on everyone's assigned tasks
 2. ETA for finishing things 
 3. Any questions/concerns?
+
+#### Agenda. [Monday, October 19](/Meetings/Meeting-Minutes:-2020-10-19)
+1. Update on everyone's assigned tasks
+2. ETA for finishing things
+3. Final issues?
