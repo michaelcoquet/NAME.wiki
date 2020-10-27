@@ -68,3 +68,8 @@
 #### Agenda. [Tuesday, October 20](/Meetings/Meeting-Minutes:-2020-10-20) (TA Meeting)
 1. Recap on Milestone 2
 2. Brief discussion on what to expect for Milestone 3
+
+#### Agenda. Tuesday, October 27 (TA Meeting)
+1. Discuss what we need to fix from milestone 2 
+2. Discuss our unit test strategy + example 
+3. What to do for integration tests? 
