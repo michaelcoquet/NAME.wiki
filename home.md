@@ -23,6 +23,10 @@
 
 [Appendix](../Design/Appendix)
 
+**Milestone 3: Test Plan and Code Convention:**
+
+[Test Plan](../Test-Plan-and-Code-Convention/Test-Plan)
+
 **Meetings:**
 
 [Agenda Log](../Meetings/Agendas)
