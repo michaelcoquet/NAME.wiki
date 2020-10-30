@@ -69,6 +69,10 @@
 1. Recap on Milestone 2
 2. Brief discussion on what to expect for Milestone 3
 
+#### Agenda. [Sunday, October 25](/Meetings/Meeting-Minutes:-2020-10-25)
+1. Discuss what parts we will be testing
+2. How to test: pytest? Test drivers? What about the GUI?
+
 #### Agenda. [Tuesday, October 27](/Meetings/Meeting-Minutes:-2020-10-27) (TA Meeting)
 1. Discuss what we need to fix from milestone 2 
 2. Discuss our unit test strategy + example 
