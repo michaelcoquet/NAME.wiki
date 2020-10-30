@@ -6,6 +6,13 @@ Put our strategies for QA here: e.g. at least three group members must approve m
 
 ##  End-to-end Tests
 
+The end-to-end tests must be run manually, as they must test that all parts of our system are working as expected (including the GUI). It would be difficult to capture all the possible interactions with our system in one single series of steps, so we have broken these tests up into a few tests which should capture different large scale interactions with our system. These tests are constructed to correspond with our [storyboards](../Design/Storyboards)
+
+**TestID: Sys01** 
+- Description: A Guest user opens our app for the first time. They try all the possible Guest functionality, including creating a playlist, comparing songs, and getting song info. This test should also explore all sub features related to the main Guest functionality: for example, adding one or more filters to the playlist, removing all or some songs before searching, saving the playlist to the computer. For completeness, this test should also be run multiple times with different orders for the main features.
+- Steps: Test as much of the Guest functionality as possible, in different combinations. For example, open the app and create a playlist, then compare songs, then get song info, then go back and create a new playlist. Close the app, and repeat but with a different order: get song info, then compare songs, then create a playlist. 
+- Expected results: See the Home Page Storyboards for how the Guest functionality should look. 
+
 ## Integration Tests
 
 Our integration tests will test how multiple classes function together, and so they cannot (in most cases), be easily automated. However, we will be able to follow our unit test approach when testing a method from a class that uses methods from other classes to work. This is in contrast to the strict unit testing below, which should mock out any methods that are not part of the current class that is being tested. These simple integration tests will still be run using the same list of dictionaries and test driver approach, but will not mock out methods defined in other classes.
@@ -18,7 +25,7 @@ For more complicated unit tests, a simple call to a single method and an asserti
 
 The following is a list of more complicated integration tests that we expect to run: 
 
-1. ID: Int01  
+**TestID: Int01**  
 - Description: 
 - Steps: 
 - Expected result(s)
@@ -27,7 +34,7 @@ Finally, we also need to test the integration between our GUI and methods. These
 
 The following is a list of the manual integration tests that we expect to run: 
 
-1. ID: Gui01
+**TestID: Gui01**
 - Description: 
 - Steps:
 - Expected result(s)
