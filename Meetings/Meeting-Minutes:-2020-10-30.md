@@ -11,7 +11,8 @@ October 30, 2020 1:30pm on Discord
 
 # Agenda
 
-1.
+1. Discuss pytest for our testing platform
+2. Updates on progress
 
 # Notes
 1. Based on a few members own research pytest is a great option for us, and we decided to use it as our main testing platform
