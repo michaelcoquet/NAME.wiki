@@ -77,3 +77,7 @@
 1. Discuss what we need to fix from milestone 2 
 2. Discuss our unit test strategy + example 
 3. What to do for integration tests? 
+
+#### Agenda. [Friday, October 30](/Meetings/Meeting-Minutes:-2020-10-30)
+1. Discuss pytest for our testing platform
+2. Updates on progress
