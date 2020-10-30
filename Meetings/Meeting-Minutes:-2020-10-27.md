@@ -34,6 +34,6 @@ Interactions diagrams need to show how different classes connect to each other. 
 
 
 # Next Meeting
-Next meeting is scheduled for Thursday, October 30 at 1:30 pm
+Next meeting is scheduled for Friday, October 30 at 1:30 pm
 
 **Meeting Adjourned 5:15 pm**
