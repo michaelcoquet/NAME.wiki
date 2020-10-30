@@ -27,6 +27,8 @@
 
 [Test Plan](../Test-Plan-and-Code-Convention/Test-Plan)
 
+[Code Convention](../Test-Plan-and-Code-Convention/Code-Convention)
+
 **Meetings:**
 
 [Agenda Log](../Meetings/Agendas)
