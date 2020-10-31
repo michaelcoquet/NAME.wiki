@@ -43,7 +43,7 @@ The following is a list of the manual integration tests that we expect to run:
 
 Ideally we should have at least one unit test for every method in every class, though more complicated/ important methods might require multiple unit tests. The following tables (organized by class) outline the expected unit tests that should be run for each method. This is based upon our domain model classes and methods (see [the full model](../Design/Domain-Model) for more detail. 
 
-# Tests for the User class
+### Tests for the User class
 
 | Test ID | Method            | Test Description | 
 | ------- | ----------------- | ---------------- | 
@@ -52,11 +52,120 @@ Ideally we should have at least one unit test for every method in every class, t
 | User03  | isGuest() | Check if the method returns True when the user is not logged in to Spotify | 
 | User04  | isGuest() | Check if the method returns False when the user is logged in to Spotify | 
 
-# Tests for the Guest class 
+### Tests for the Guest class 
 
 | Test ID | Method            | Test Description | 
 | ------- | ----------------- | ---------------- | 
 | Guest01 | saveTempPlaylist() | Check if the method correctly saves the current playlist to a local file | 
+
+### Tests for the Query class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Query01 | getQuery() | Check if the user has entered a valid input entry |
+| Query02 | getQuery() | Check if user entered something |
+| Query03 | setFilters() | Check if selected filter is in filters list |
+| Query04 | setFilter() | Check if user selected a filter |
+| Query05 | setFilter() | Check if method is setting the correct filter from the filters list |
+| Query06 | searchQuery() | Check if the query is a legal input |
+| Query07 | searchQuery() | Check if the query does not contain illegal values |
+
+### Tests for Playlist class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Playlist01 | getSongs() | Check if method is returning a list of songs from the selected playlist |
+| Playlist02 | getSongs() | Check if the method is returning the correct number of songs base on the size of the playlist |
+| Playlist03 | updatePlaylistName() | Check if the method is correctly updating the name of the playlist |
+| Playlist04 | updatePlaylistName() | Check if the given new name for the playlist contains legal values |
+| Playlist05 | UpdatePlaylistName() | Check if the given new name for the playlist does not contain illegal values |
+| Playlist06 | addSongs() | Check if method is correctly adding the song to the playlist |
+| Playlist07 | addSongs() | Check if song is already in the playlist |
+| Playlist08 | addSongs() | Check if the size of the playlist is updated upon adding a new song |
+| Playlist09 | removeSong() | Check if the song is correctly removed from the playlist |
+| Playlist10 | removeSong() | Check if the to be removed song exist in the playlist |
+| Playlist11 | removeSong() | Check if the size of the playlist is being updated upon removing a song |
+| Playlist12 | getSongFeatures() | Check if method is returning the correct set of data for each song in the playlist |
+| Playlist13 | getSongSimilarity() | Check if the method conducted a correct comparison betweentwo songs |
+| Playlist14 | getSongSimilarity() | Check if method is correctly comparing two or more songs |
+| Playlist15 | getSongSimilarity() | Check if method is correctly returning the correct set of data for two or more songs |
+| Playlist16 | savePlaylist() | Check if playlist is correctly saved or updated |
+
+### Tests for Song class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Song01 | getSongName() | Check if method is correctly returning the correct song name |
+| Song02 | getSongDetails() | Check if method is returning the correct details of the song |
+
+### Tests for SongDetails class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| SongDetails01 | getDuration() | Check if method is returning the correct duration of the given song |
+| SongDetails02 | getKey() | Check if the method is returning the correct key of the given song |
+| SongDetails03 | getTempo() | Check if the method is returning the correct tempo of the given song |
+| SongDetails04 | getSongID() | Check if the method is returning the correct id of the given song |
+
+### Tests for Album class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Album01 | getAlbumID() | Check if method is returning the correct album ID |
+| Album02 | getAlbumName() | Check if method is returning the correct albumName |
+
+### Tests for Artist class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Artist01 | getArtistID() | Check if method is returning the correct artist ID |
+| Artist02 | getArtistName() | Check if method is returning the correct artist name |
+
+### Tests for member class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Member01 | createGroup() | Check if method is correctly creating a group for the member |
+| Member02 | getAccountID() | Check if method is returning the correct account ID of the member |
+| Member03 | getGroupList() | Check if method is returning the list of groups that the members are currently in |
+| Member04 | getPlaylist() | Check if the method is returning the correct playlist of the member |
+| Member05 | getPlaylist() | Check if there is member to be retrieved |
+| Member06 | getListeningHabits() | Check if the method is returning the correct statistics about the member&#39;s listening habits |
+| Member07 | getListeningHabits() | Check if there is sufficient data to retrieved for the member&#39;s listening habits |
+
+### Tests for Group class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Group01 | getGroupID() | Check if method is returning the correct group ID |
+| Group02 | getMembers() | Check if method is returning the correct list of members of the selected group |
+| Group03 | searchMember() | check if the member being searched exists in the group |
+| Group04 | searchMember() | Check if method correctly found the selected member |
+| Group05 | inviteToGroup() | Check if the method is correctly sending an invite to another member |
+| Group06 | inviteToGroup() | Check if the member to be invited exists or the member ID is valid |
+| Group07 | getGroupHabits() | Check if the method is returning the correct data set for the group&#39;s listening habits |
+| Group08 | getGroupHabits() | Check if there is sufficient data to retrieve |
+| Group09 | removeMember() | Check fi the member to be removed exists in the group |
+| Group10 | removeMember() | Check if the method correctly removes the member from a group |
+| Group11 | getGroupOwner() | Check if method is returning the correct group owner of the group |
+| Group12 | getPlaylist() | Check if there is a playlist to return |
+| Group13 | getPlaylist() | Check if method is correctly returning the correct playlist of the group |
+| Group14 | createPlaylist() | Check if the method is correctly creating a playlist object |
+| Group15 | createPlaylist() | Check if the newly created playlist is visible to all members of the group |
+| Group16 | analyzeGroupHabits() | (not sure how to test this) |
+
+### Tests for Lyrics class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| Lyrics01 | getLyrics() | Check if method is returning the correct lyrics of the selected song |
+| Lyrics02 | getLyrics() | Check if the selected song has a lyric |
+| Lyrics03 | getNumWords() | Check if the method is returning the correct number of words |
+| Lyrics04 | getNumChorus() | Check if the method is returning the correct number of chorus |
+| Lyrics05 | getNumChorus() | Check if the lyrics has a chorus |
+| Lyrics06 | getNumVerse() | Check if method is correctly returning the correct number of verses |
+| Lyrics07 | getVariability() | Check if method is returning the correct variability |
+| Lyrics08 | analyzeLyrics() | (not sure how to test this) |
 
 
 # notes as I'm doing this: 
