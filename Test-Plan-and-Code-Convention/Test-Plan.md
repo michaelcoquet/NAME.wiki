@@ -170,9 +170,34 @@ Ideally we should have at least one unit test for every method in every class, t
 | Lyrics07 | getVariability() | Check if method is returning the correct variability |
 | Lyrics08 | analyzeLyrics() | Check that data on lyrics similarity is being returned (likely more detail will be added to this test later) |
 
+### Tests for Genius API class
+
+| Test ID | Method | Test Description |
+| --- | --- | --- | 
+| Genius01 | search() | Check that the method returns the correct song lyrics back from the Genius API | 
+| Genius02 | search() | Check that no lyrics are returned if the song is an instrumental | 
+| Genius03 | seearch() | Check that a meaninful message is returned if the given song cannot be found in the Genius API database | 
+
+### Tests for the Spotify API class 
+
+| Test ID | Method | Test Description | 
+| --- | --- | --- | 
+| Spotify01 | getSongID() | Given a valid song, check this returns the correct song ID | 
+| Spotify02 | getSongID() | Given invalid input, check this returns None | 
+| Spotify03 | getArtistID() | Given a valid artist, check this returns the correct artist ID | 
+| Spotify04 | getArtistID() | Given invalid input, check this returns None |
+| Spotify05 | getAlbumID() | Given a valid album, check this returns the correct album ID | 
+| Spotify06 | getAlbumID() | Given invalid input, check this returns None | 
+| Spotify07 | getUserID() | Check this returns the current Member user ID | 
+| Spotify08 | getUserID() | If a Guest, check this returns None | 
+| Spotify09 | songAudioFeatures() | Check this returns a json formatted list of audio features for a given song ID | 
+| Spotify10 | songAudioAnalysis() | Check this returns a json formatted list of audio analysis results for a given song ID | 
+
 
 # notes as I'm doing this: 
 - shouldn't the linkAccount feature be a part of the guest class, not the member class?  
+- I feel like we should have a more explicit link between playlists/songs and the Spotify API class
+- Same thing for Member
 
 
 
