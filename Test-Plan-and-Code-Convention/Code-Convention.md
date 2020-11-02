@@ -34,6 +34,14 @@ def toomanyarguments(argOne, argTwo,
     proceed()    #Code proceeds here with 4 space indentation
 ```
 
+When necessary, binary operators will appear after a line break and never before:
+
+```python
+adding = (number
+          + otherNumber
+          - numbers)
+```
+
 Closing braces, parenthesis and brackets will be aligned with all the other elements if split across multiple lines as follows:
 
 ```python
