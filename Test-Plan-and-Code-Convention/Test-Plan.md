@@ -1,6 +1,10 @@
 # Quality Assurance Strategies
 
-Put our strategies for QA here: e.g. at least three group members must approve merge requests, we must run the full test suite before pushing, etc. 
+1. At least three group members must review and approve merge requests.
+2. Before initiating a merge request, the full automated unit and integration test suite must be run. Additionally, at least some manual integration testing should be run, and if significant changes have been made, or important modules have been changed, manual integration tests must be run. 
+3. A linter must be used to ensure all code is conforming to the code convention standard. 
+4. End-to-end testing must be run at least once a week. 
+
 
 # Test Plan 
 
