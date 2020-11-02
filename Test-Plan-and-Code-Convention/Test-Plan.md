@@ -4,14 +4,68 @@ Put our strategies for QA here: e.g. at least three group members must approve m
 
 # Test Plan 
 
+Overview: We will be using Pytest for all of our unit tests, as well as the integration tests that don't also involve testing the GUI. For examples and instructions on how to run Pytest, see the testing folder in our repository and read the README.md file for instructions on how to run the test suite. The end-to-end tests will all be run manually, and so will the integration tests that involve the GUI. Note that the following plan includes tests we expect for the most important features, as well as the current expected structure of our classes/ methods. It is highly likely that some things may change once we start to code, and therefore some of these tests may be edited, deleted, and new tests may be added. 
+
 ##  End-to-end Tests
 
-The end-to-end tests must be run manually, as they must test that all parts of our system are working as expected (including the GUI). It would be difficult to capture all the possible interactions with our system in one single series of steps, so we have broken these tests up into a few tests which should capture different large scale interactions with our system. These tests are constructed to correspond with our [storyboards](../Design/Storyboards)
+The end-to-end tests must be run manually, as they must test that all parts of our system are working as expected (including the GUI). The following is a list of the most important features and interactions the user would have with our app, which should inform how we conduct the end-to-end tests: 
 
-**TestID: Sys01** 
-- Description: A Guest user opens our app for the first time. They try all the possible Guest functionality, including creating a playlist, comparing songs, and getting song info. This test should also explore all sub features related to the main Guest functionality: for example, adding one or more filters to the playlist, removing all or some songs before searching, saving the playlist to the computer. For completeness, this test should also be run multiple times with different orders for the main features.
-- Steps: Test as much of the Guest functionality as possible, in different combinations. For example, open the app and create a playlist, then compare songs, then get song info, then go back and create a new playlist. Close the app, and repeat but with a different order: get song info, then compare songs, then create a playlist. 
-- Expected results: See the Home Page Storyboards for how the Guest functionality should look. 
+1. User must open the app and view the Home page
+2. User must be able to close the app
+3. User must be able to click the Link to Spotify button
+4. User must be able to click the create playlist button
+5. User must be able to click the compare songs button
+6. User must be able to click the get song info button
+7. User must be able to enter songs to search
+8. User must be able to set specific filters
+9. User must be able to add/ remove songs from their working search list
+10. User must be able to create a similarity playlist
+11. User must be able to save the playlist they create locally
+12. User must be able to get song stats on the playlist they create
+13. The system must generate a meaninful song comparison page
+14. The system must generate meaninful information about a single song
+15. User must be able to link their Spotify account
+16. Once an account is linked, the link account button must become the Member menu
+17. Members must be able to click on each button within the Member menu
+18. Members must be able to unlink their Spotify account 
+19. Members must be able to return to the Home pages
+20. Members must be able to see their last created playlist
+21. Members must be able to edit their last created playlist
+22. Members must be able to get song similarity results for their last created playlist
+23. Members must be able to save their last created playlist to Spotify
+24. Members must be able to view all their existing Spotify playlists
+25. Members must be able to create a new playlist based on their existing playlists
+26. Members must be able to select filters when creating their new playlists
+27. Members must be able to get song similarity results for their existing Spotify playlists
+28. Members must be able to get song info for each song in their existing Spotify playlists
+29. Members must be able to get information on their listening habits
+30. Members must be able to create a new Group (create name, add members) 
+31. Members must be able to view a list of the existing Groups they belong to
+32. Members must be able to edit the Group if they are the Group owner (e.g. change name, add or remove members) 
+33. Members must be able to leave the Group if they are not the Group owner
+34. Members must be able to delete the Group if they are the Group owner 
+35. Members must be able to get their Spotify Account ID to share with friends
+36. Members must be able to view Group playlists
+37. Members must be able to create new Group playlists based on the Group members' existing Spotify playlists
+38. Members must be able to edit Group playlists
+39. Members must be able to save Group playlists
+40. Members must be able to get statistics on the Group's listening habits
+41. Members must be able to log out
+42. Once logged out, the Member menu must go back to the link account button
+
+Note that some of these features may require multiple steps. If this is the case, then each of these substeps should also be explored during testing. 
+
+At some point before the final product is released, we must run through all of the above steps in as many configurations as possible (different orders each time!). Also note that once the User has logged in as a Member, test 19 implies that we must re-run tests 1-15, but as a logged in Member, as they should all still work.
+
+Because these tests must be done manually, we will not run through the full list upon every merge request. However, after significant changes to a class has been made, all the relevant steps from the above list should be run (in multiple orders) to test that the class is working as expected within the system.
+
+For example, after making significant changes to the Guest class, tests 1-15 should be run.
+
+For the Member class, at least tests 15-29, 41, and 42 should be run, but if time all tests could be run. 
+
+For the Group class, tests 30-40 should be run. 
+
+For details on what the expected result for each test should be, consult the more granular integration and unit tests below, as well as the [storyboards](..\Design\Storyboards). 
 
 ## Integration Tests
 
