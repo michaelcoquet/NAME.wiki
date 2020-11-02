@@ -65,7 +65,7 @@ For the Member class, at least tests 15-29, 41, and 42 should be run, but if tim
 
 For the Group class, tests 30-40 should be run. 
 
-For details on what the expected result for each test should be, consult the more granular integration and unit tests below, as well as the [storyboards](..\Design\Storyboards). 
+For details on what the expected result for each test should be, consult the more granular integration and unit tests below, as well as the [storyboards](../Design/Storyboards). 
 
 ## Integration Tests
 
