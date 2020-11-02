@@ -4,6 +4,8 @@
 
 [Code Convention](../Test-Plan-and-Code-Convention/Code-Convention)
 
+[Proof of Concept Code](https://git.cs.usask.ca/CMPT370-01-2020/group5/-/tree/testing/testing)
+
 ### Meetings: 
 
 [Meeting Minutes for October 25](../Meetings/Meeting-Minutes:-2020-10-25) (Meeting to decide testing strategy) 
