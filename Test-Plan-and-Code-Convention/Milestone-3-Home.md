@@ -4,4 +4,9 @@
 
 [Code Convention](../Test-Plan-and-Code-Convention/Code-Convention)
 
-Link to meetings here
+### Meetings: 
+
+[Meeting Minutes for October 25](../Meetings/Meeting-Minutes:-2020-10-25) (Meeting to decide testing strategy) 
+
+[Meeting Minutes for October 27](../Meetings/Meeting-Minutes:-2020-10-27) (Meeting to discuss unit and integration tests and code convention)
+[Meeting Minutes for October 30](../Meetings/Meeting-Minutes:-2020-10-30) (Progress report and meeting with TA) 
