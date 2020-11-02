@@ -10,7 +10,7 @@ A link to the PEP 8 style guide can be found [here](https://www.python.org/dev/p
 
 ## Lexical Conventions
 
-The PEP 8 style guide allows for multiple options concerning several aspects of code convention. The options we have chosen and some examples are below with examples of how they should appear.
+The PEP 8 style guide allows for multiple options concerning several aspects of code convention. The options we have chosen are below with examples of how they should appear.
 
 Spaces are to be used for indentation and blocks of code will be preceded by 4 spaces. 
 
