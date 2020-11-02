@@ -43,6 +43,17 @@ list = [
     ]
 ```
 
+An example of how indentation and formatting may look with multiple blocks of code:
+
+```python
+def example(arg):
+    if(this or that):      #4 spaces of indentation
+        while(True):       #8 spaces
+            print(arg)     #12 spaces
+        print("Done")
+    return 0
+```
+
 
 ## Documentation Conventions
 
