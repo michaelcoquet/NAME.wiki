@@ -76,19 +76,49 @@ def example(arg):
 ## Documentation Conventions
 
 All comments are to be written in proper and complete sentences and begin with a capitalized letter. Docstrings will be written at the beginning of each method and class. Inline comments are to be used to explain functionality of basic lines of code when necessary.
-Comments relating to a block of code must be indented to the same level the block in which it refers to. We should try to avoid using inline comments unless we deem them to be absolutely necessary. Lines of comments shall not exceed 72 characters.  
+Comments relating to a block of code must be indented to the same level the block in which it refers to. Lines of comments shall not exceed 72 characters.  
 
 Doc strings should always use triple """. If the docstring is a single line the closing quotations should be included on the same line. If the docstring covers multiple lines the closing quotations should be on a newline at the bottom.
 
+Example of a single line docstring:
 
-## Code Examples of Convention
+```python
+def singledoc():
+    """This is a single line"""
+```
+
+Example of a multiline docstring:
 
 
 ```python
-def notabsallowed():
-    #4 spaces precede this line
-    
+def multidoc():
+    """This is a single line
+    and this is where the second line starts
+    """
 ```
+
+An example of how a larger piece of code should be documented:
+
+```python
+def example(arg):
+    """This is an example piece of code
+    it does nothing but it is well documented
+    """
+    #This comment block describes this if
+    #statement and code which is on the same level
+    #indentation
+    if(this or that):
+        #Now this comment block describes what the
+        #while loop is doing      
+        while(True):       #This will always be true and the program never ends
+            print(arg)
+        #Comment block will continue here     
+        print("Done")
+    #And finally the block would
+    #Come back to this indentation
+    return 0
+```
+
                           
 
 
