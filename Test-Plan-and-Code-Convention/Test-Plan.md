@@ -114,7 +114,7 @@ The following is a list of these more complicated integration tests that we expe
 - Steps: Run createGroup(), getGroupList(), editGroupName(), and finally getGroupList() again. This test should also be repeated with editing Group Members via inviteToGroup() and removeMember().  
 - Expected result(s): After getGroupList() is called, the new group should be added to the list. After it is called a second time, the relevant changes from editing the group should appear. 
 
-** TestID: Int 05**
+**TestID: Int 05**
 - Description: Test that the Playlist and Song classes behave nicely together. Specifically, check that for each song in a playlist the Song, SongDetails, Album, and Artist class return appropriate information, and that everything still works once a song has been deleted. 
 - Steps: Given an instance of the Playlist class, run getSongs(), and for each song run getSongName() and getSongDetails(), as well as getArtistName(), getAlbumName(), etc. Then use removeSong() to remove one of the songs, and repeat. This test could also be expanded to include methods from the Lyrics class. 
 - Expected result(s): Each method should return appropriate data for each song in the playlist, and after a song has been removed, they should all still work as expected. 
@@ -124,9 +124,24 @@ Finally, we also need to test the integration between our GUI and methods. These
 The following is a list of the manual integration tests that we expect to run: 
 
 **TestID: Gui01**
-- Description: 
-- Steps:
-- Expected result(s)
+- Description: Test that all the buttons on the home page work. 
+- Steps: Click on each button on the home page. Ensure that each is responsive, and if it should call a backend function, that that function is indeed called and produces the expected output.
+- Expected result(s): Consult the [storyboards](../Design/Storyboards) page for what the visual results should be. If something was supposed to be saved to persistent storage or as a local file, check that it has indeed been saved. 
+
+**TestID: Gui02**
+- Description: Test how the GUI behaves when logging in/out of a Spotify account. 
+- Steps: Log in to Spotify. Ensure that the menu is updated to include Member functionality, and that the user can actually interact with and use these features without error. Check that the user can also still interact with the Guest pages. Log out, and check that the Member functionality is no longer accessible. 
+- Expected results(s): Pages should be updated to reflect User type. Ensure that the methods work as expected once the login/ logout process has occurred. 
+
+**TestID: Gui03**
+- Description: Test that all the buttons on the Member pages work. 
+- Steps: Click on each button on the Member pages, and ensure they are responsive and that the methods that may be called work as expected.
+- Expected result(s): Consult the [storyboards](../Design/Storyboards). Check that if persistent storage was supposed to be updated, that it actually was updated. 
+
+**TestID: Gui04**
+- Description: Test that all the buttons on the Groups pages work.
+- Steps: Click on each button on the Groups pages, and ensure they are responsive and that the methods they call work as expected. 
+- Expected result(s): As before, consult the [storyboards](../Design/Storyboards), and check storage. 
 
 ## Unit Tests
 
