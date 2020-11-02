@@ -67,22 +67,47 @@ These simple integration tests are listed in the following tables:
 
 ### Member + Spotify API
 
+| Test ID | Method | Test Description | 
+| --- | --- | --- | 
 | IntMember02 | getAccountID() | Same as Member02, but actually call getUserID() from the Spotify API class |
 | IntMember04 | getPlaylist() | Same as Member04, but actually call getUserPlaylist() from the Spotify API class |
 | IntMember05 | getPlaylist() | Same as Member05, but actually call getUserPlaylist() from the Spotify API class |
 | IntMember06 | getListeningHabits() | Same as Member06, but actually call the relevant methods from the Spotify API class |
 | IntMember07 | getListeningHabits() | Same as Member07, but actually call the relevant methods from the Spotify API class |
 
+### Group + Spotify API
 
+| Test ID | Method | Description | 
+| --- | --- | --- | 
+| IntGroup07 | getGroupHabits() | Same as Group07, but actually call the relevant methods from the Spotify API class |
+| IntGroup08 | getGroupHabits() | Same as Group08, but actually call the relevant methods from the Spotify API class |
+| IntGroup17 | analyzeGroupHabits() | Same as Group 17, but actually call the relevant methods from the Spotify API class |
 
-For more complicated unit tests, a simple call to a single method and an assertion will not suffice. These will need to have multiple steps, to test the more complicated relationships between different classes. Therefore, these more complicated integration tests will be defined as functions, where each function comprises the series of steps to be run with a final assertion or assertions at the end to check that everything behaved as expected. 
+### Lyrics + Genius API 
 
-The following is a list of more complicated integration tests that we expect to run: 
+| Test ID | Method | Description |
+| --- | --- | --- |
+| IntLyrics01 | getLyrics() | Same as Lyrics01, but actually call search() from the Genius API |
+| IntLyrics02 | getLyrics() | Same as Lyrics02, but actually call search() from the Genius API |
+
+We will also need integration tests for more complicated methods/ actions, i.e. for methods that require multiple different classes to work or for actions that would require the user to interact with multiple different classes. 
+
+The following is a list of these more complicated integration tests that we expect to run: 
 
 **TestID: Int01**  
-- Description: 
-- Steps: 
-- Expected result(s)
+- Description: Test the createPlaylist() method in the Member class, that it effectively collects songs from existing Spotify playlists, that the user can select filters via the Query class, and that the Spotify API class will return a new playlist. 
+- Steps: Run the createPlaylist() method, specifying a specific existing Member playlist, as well as specific filters. This test should be repeated with different playlists/ filters. 
+- Expected result(s): A new playlist should be created. Check that this new playlist does not contain any songs from the Member's existing Spotify library
+
+**TestID: Int02**  
+- Description: Test the createPlaylist() method in the Group class, that it effectively collects songs from existing Spotify group member's playlists, that the user can select filters via the Query class, and that the Spotify API class will return a new playlist. 
+- Steps: Create a group and populate it with a few example members. Then run the createPlaylist() method, specifying specific existing Member playlists to base the new playlist on, as well as specific filters. This test should be repeated with different playlists/ filters.  
+- Expected result(s): A new playlist should be created. Check that this new playlist does not contain any songs from the any of the members' existing Spotify libraries. 
+
+**TestID: Int03**
+- Description: Test the linkAccount() method in the user class. Specifically, that it communicates effectively with the Spotify API class and calls the setUserType() method from the User class to update whether the user is now considered a Guest or Member. 
+- Steps: Test two versions: First, start with the User type as a Guest, and then call linkAccount(). Alternatively, start as a Member and then call linkAccount(). 
+- Expected result(s): In the first case, the user should be taken to an authentication page, and the User class type should be updated to Member. In the second case, the User class type should be updated to Guest. 
 
 Finally, we also need to test the integration between our GUI and methods. These tests will be run manually after all the unit tests and coded integration tests have been run and have passed, as at this point we're really just checking that the GUI communicates with the rest of the code properly.
 
@@ -121,10 +146,10 @@ Also, note that some of the methods tested here may call functions from other cl
 | Query01 | getQuery() | Check if the method passes when valid input is entered |
 | Query02 | getQuery() | Check if the method fails or responds appropriately when invalid input is entered |
 | Query03 | setFilters() | Check that the filter list is not updated when no filters are selected |
-| Query04 | setFilter() | Check if the filter list is updated correctly when one filter is selected |
-| Query05 | setFilter() | Check if the filter list is updated correctly when multiple filters are selected |
-| Query06 | setFilter() | Check if the filter list is updated correctly when one filter is deselected | 
-| Query07 | setFilter() | Check if the filter list is updated correctly when multiple filters are deselcted |
+| Query04 | setFilters() | Check if the filter list is updated correctly when one filter is selected |
+| Query05 | setFilters() | Check if the filter list is updated correctly when multiple filters are selected |
+| Query06 | setFilters() | Check if the filter list is updated correctly when one filter is deselected | 
+| Query07 | setFilters() | Check if the filter list is updated correctly when multiple filters are deselcted |
 | Query08 | searchQuery() | Check if the search returns expected results given valid input |
 | Query09 | searchQuery() | Check if the search fails or returns an appropriate error message for invalid input |
 
@@ -232,7 +257,7 @@ Also, note that some of the methods tested here may call functions from other cl
 | --- | --- | --- | 
 | Genius01 | search() | Check that the method returns the correct song lyrics back from the Genius API | 
 | Genius02 | search() | Check that no lyrics are returned if the song is an instrumental | 
-| Genius03 | seearch() | Check that a meaninful message is returned if the given song cannot be found in the Genius API database | 
+| Genius03 | search() | Check that a meaninful message is returned if the given song cannot be found in the Genius API database | 
 
 ### Tests for the Spotify API class 
 
@@ -258,8 +283,8 @@ Also, note that some of the methods tested here may call functions from other cl
 - I feel like we should have a more explicit link between playlists/songs and the Spotify API class
 - Same thing for Member
 - change hasSpotifyAccount to setUserType() because that's a more clear name
-- we also need to add more to the Spotify API class, like getUserPlaylists(), addUserPlaylist()
-
+- we also need to add more to the Spotify API class, like getUserPlaylists(), addUserPlaylist(), and probably login()
+- I don't think we need the verifyLink() method
 
 
 
