@@ -18,7 +18,7 @@ No line of code should exceed 96 characters.
 
 Strings are to be denoted using double quotes. ", not '
 
-Naming conventions will generally be as follows. Variable names will follow a mixedCase format. Function names will be entirely lower case. Class names will be written in the CapWords style, exception classes should follow the name convention but with 'Error' at the beginning of its name. Attribute names should not have any leading underscores. Modules and package names should be entirely lowercase. Anything that is set to public or is visible in anyway to the user shall be named based on usage, not named based on its implementation.
+Naming conventions will generally be as follows. Variable names will follow a mixedCase format. Function names will be entirely lower case. Class names will be written in the CapWords style, exception classes should follow the name convention but with 'Error' at the beginning of its name. Attribute names should not have any leading underscores. Modules and package names should be entirely lowercase. Anything that is set to public or is visible in any way to the user shall be named based on usage, not named based on its implementation.
 
 In cases where the conditional of an if statement needs to be split into multiple lines, we will use the following format:
 
@@ -106,7 +106,7 @@ def example(arg):
     """
     #This comment block describes this if
     #statement and code which is on the same level
-    #indentation
+    #of indentation
     if(this or that):
         #Now this comment block describes what the
         #while loop is doing      
