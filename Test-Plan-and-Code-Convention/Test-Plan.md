@@ -3,12 +3,17 @@
 1. At least three group members must review and approve merge requests.
 2. Before initiating a merge request, the full automated unit and integration test suite must be run. Additionally, at least some manual integration testing should be run, and if significant changes have been made, or important modules have been changed, manual integration tests must be run. 
 3. A linter must be used to ensure all code is conforming to the code convention standard. 
-4. End-to-end testing must be run at least once a week. 
+4. The chosen linter must be the same across all group members.
+5. The version of Python must be the same across all group members, and module versions must also be the same. 
+6. End-to-end testing must be run at least once a week. 
+7. All group members must report at least twice a week on progress, as well as any blockers/ issues they are facing so we may address these issues as a group. 
 
 
 # Test Plan 
 
 Overview: We will be using Pytest for all of our unit tests, as well as the integration tests that don't also involve testing the GUI. For examples and instructions on how to run Pytest, see the testing folder in our repository and read the README.md file for instructions on how to run the test suite. The end-to-end tests will all be run manually, and so will the integration tests that involve the GUI. Note that the following plan includes tests we expect for the most important features, as well as the current expected structure of our classes/ methods. It is highly likely that some things may change once we start to code, and therefore some of these tests may be edited, deleted, and new tests may be added. 
+
+Tests will be run in the following order: Unit, Automated Integration, Manual Integration, Manual End-To-End
 
 ##  End-to-end Tests
 
