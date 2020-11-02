@@ -10,6 +10,8 @@ A link to the PEP 8 style guide can be found [here](https://www.python.org/dev/p
 
 ## Lexical Conventions
 
+The PEP 8 style guide allows for multiple options concerning several aspects of code convention. The options we have chosen and some examples are below with examples of how they should appear.
+
 Spaces are to be used for indentation and blocks of code will be preceded by 4 spaces. 
 
 No line of code should exceed 96 characters.
@@ -42,6 +44,14 @@ adding = (number
           - numbers)
 ```
 
+In general binary operators will have one space on either side. If mixing multiple operators in a single line, operations with a higher priority will have no space:
+
+```python
+t = t - 5      #A normal line with a space on both sides of the operators
+t = t*9 + 6*9  #Multiplication has a higher priority than addition so no space is used
+t = (t-9) * (9-10) #Operations in the brackets now have a higher priority than multiplication so no space is used
+```
+
 Closing braces, parenthesis and brackets will be aligned with all the other elements if split across multiple lines as follows:
 
 ```python
@@ -72,8 +82,6 @@ Doc strings should always use triple """. If the docstring is a single line the 
 
 
 ## Code Examples of Convention
-
-More will be added later today
 
 
 ```python
