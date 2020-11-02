@@ -15,11 +15,65 @@ The end-to-end tests must be run manually, as they must test that all parts of o
 
 ## Integration Tests
 
-Our integration tests will test how multiple classes function together, and so they cannot (in most cases), be easily automated. However, we will be able to follow our unit test approach when testing a method from a class that uses methods from other classes to work. This is in contrast to the strict unit testing below, which should mock out any methods that are not part of the current class that is being tested. These simple integration tests will still be run using the same list of dictionaries and test driver approach, but will not mock out methods defined in other classes.
+Our integration tests will test how multiple classes function together. In some cases, this includes tests that were previously mocked out in our unit testing, since some methods required function calls to other classes. As part of our integration tests, we will run the same tests again but without mocks.
 
-These simple integration tests are listed in the following table: 
+These simple integration tests are listed in the following tables: 
 
-put it here once we've finished working on the unit tests
+### Query + Spotify API and Genius API 
+
+| Test ID | Method | Description |
+| --- | --- | --- |
+| IntQuery08 | searchQuery() | Run searchQuery, which should call the getSongID() and search() methods from the Spotify and Genius API classes respectively. Should have the same expected result as the unit test for  Query08 |
+| IntQuery09 | searchQuery() | Same as Query09, but without mocks for getSongID() and search() | 
+
+### Playlist + Spotify API 
+
+| Test ID | Method | Description | 
+| --- | --- | --- | 
+| IntPlaylist01 | getSongs() | If the selected playlist is a Member's Spotify playlist, actually call the appropriate methods from the Spotify API class to get the list of songs back, and run as in the Playlist01 test |
+| IntPlaylist02 | getSongs() | Same as Playlist02, but actually calling the methods from the Spotify API class | 
+| IntPlaylist12 | getSongFeatures() | Same as Playlist12, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API on each song in the playlist | 
+| IntPlaylist13 | getSongSimilarity() | Same as Playlist13, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API class | 
+| IntPlaylist14 | getSongSimilarity() | Same as Playlist14, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API class |
+
+### Song + SongDetails 
+
+| Test ID | Method | Description | 
+| --- | --- | --- | 
+| IntSong02 | getSongDetails() | Same as Song02, but actually call any of the necessary methods from the SongDetails class | 
+
+### SongDetails + Spotify API
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| IntSongDetails01 | getDuration() | Same as SongDetails01, but actually call songAudioFeatures() from the Spotify API class |
+| IntSongDetails02 | getKey() | Same as SongDetails02, but actually call songAudioFeatures() from the Spotify API class  |
+| IntSongDetails03 | getTempo() | Same as SongDetails03, but actually call songAudioFeatures() from the Spotify API class |
+| IntSongDetails04 | getSongID() | Same as SongDetails04, but actually call songAudioFeatures() from the Spotify API class |
+
+### Album + Spotify API
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| IntAlbum01 | getAlbumID() | Same as Album01, but actually call getAlbumID from the Spotify API class |
+| IntAlbum02 | getAlbumName() | Same as Album02, but actually call getAlbumID from the Spotify API class |
+
+### Artist + Spotify API 
+
+| Test ID | Method | Test Description |
+| --- | --- | --- |
+| IntArtist01 | getArtistID() | Same as Artist01, but actually call getArtistID from the Spotify API class |
+| IntArtist02 | getArtistName() | Same as Artist02, but actually call getArtistID from the Spotify API class |
+
+### Member + Spotify API
+
+| IntMember02 | getAccountID() | Same as Member02, but actually call getUserID() from the Spotify API class |
+| IntMember04 | getPlaylist() | Same as Member04, but actually call getUserPlaylist() from the Spotify API class |
+| IntMember05 | getPlaylist() | Same as Member05, but actually call getUserPlaylist() from the Spotify API class |
+| IntMember06 | getListeningHabits() | Same as Member06, but actually call the relevant methods from the Spotify API class |
+| IntMember07 | getListeningHabits() | Same as Member07, but actually call the relevant methods from the Spotify API class |
+
+
 
 For more complicated unit tests, a simple call to a single method and an assertion will not suffice. These will need to have multiple steps, to test the more complicated relationships between different classes. Therefore, these more complicated integration tests will be defined as functions, where each function comprises the series of steps to be run with a final assertion or assertions at the end to check that everything behaved as expected. 
 
@@ -43,12 +97,14 @@ The following is a list of the manual integration tests that we expect to run:
 
 Ideally we should have at least one unit test for every method in every class, though more complicated/ important methods might require multiple unit tests. The following tables (organized by class) outline the expected unit tests that should be run for each method. This is based upon our domain model classes and methods (see [the full model](../Design/Domain-Model) for more detail). 
 
+Also, note that some of the methods tested here may call functions from other classes in order to run. For a strict unit test approach, these methods from other classes should be mocked out. During our integration tests however, mocks will not be used. See the table of integration tests above to reference which of the unit tests here require mocks. 
+
 ### Tests for the User class
 
 | Test ID | Method            | Test Description | 
 | ------- | ----------------- | ---------------- | 
-| User01  | hasSpotifyAccount() | Check if the method returns True when the user has linked their Spotify account this session |
-| User02  | hasSpotifyAccount() | Check if the method returns False when the user has not linked their Spotify account | 
+| User01  | setUserType() | Check if the method updates User type to "Member" when the user links their Spotify account |
+| User02  | setUserType() | Check if the method updates User type to "Guest" when the user unlinks their Spotify account | 
 | User03  | isGuest() | Check if the method returns True when the user is not logged in to Spotify | 
 | User04  | isGuest() | Check if the method returns False when the user is logged in to Spotify | 
 
@@ -192,12 +248,17 @@ Ideally we should have at least one unit test for every method in every class, t
 | Spotify08 | getUserID() | If a Guest, check this returns None | 
 | Spotify09 | songAudioFeatures() | Check this returns a json formatted list of audio features for a given song ID | 
 | Spotify10 | songAudioAnalysis() | Check this returns a json formatted list of audio analysis results for a given song ID | 
+| Spotify11 | getUserPlaylists() | Check this returns a list of all the Member's Spotify playlists | 
+| Spotify12 | getUserPlaylists() | Check this returns None when the Member has no playlists | 
+| Spotify13 | addUserPlaylist() | Test this actually added the given playlist to the Member's Spotify account | 
 
 
 # notes as I'm doing this: 
 - shouldn't the linkAccount feature be a part of the guest class, not the member class?  
 - I feel like we should have a more explicit link between playlists/songs and the Spotify API class
 - Same thing for Member
+- change hasSpotifyAccount to setUserType() because that's a more clear name
+- we also need to add more to the Spotify API class, like getUserPlaylists(), addUserPlaylist()
 
 
 
