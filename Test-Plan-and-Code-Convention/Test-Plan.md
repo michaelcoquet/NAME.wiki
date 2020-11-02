@@ -109,6 +109,16 @@ The following is a list of these more complicated integration tests that we expe
 - Steps: Test two versions: First, start with the User type as a Guest, and then call linkAccount(). Alternatively, start as a Member and then call linkAccount(). 
 - Expected result(s): In the first case, the user should be taken to an authentication page, and the User class type should be updated to Member. In the second case, the User class type should be updated to Guest. 
 
+**TestID: Int 04**
+- Description: Test that the Member and Group classes behave nicely together. Specifically, create a new group and check that it has been added via getGroupList(). Then edit the group, and check that the changes have been saved via getGroupList(). 
+- Steps: Run createGroup(), getGroupList(), editGroupName(), and finally getGroupList() again. This test should also be repeated with editing Group Members via inviteToGroup() and removeMember().  
+- Expected result(s): After getGroupList() is called, the new group should be added to the list. After it is called a second time, the relevant changes from editing the group should appear. 
+
+** TestID: Int 05**
+- Description: Test that the Playlist and Song classes behave nicely together. Specifically, check that for each song in a playlist the Song, SongDetails, Album, and Artist class return appropriate information, and that everything still works once a song has been deleted. 
+- Steps: Given an instance of the Playlist class, run getSongs(), and for each song run getSongName() and getSongDetails(), as well as getArtistName(), getAlbumName(), etc. Then use removeSong() to remove one of the songs, and repeat. This test could also be expanded to include methods from the Lyrics class. 
+- Expected result(s): Each method should return appropriate data for each song in the playlist, and after a song has been removed, they should all still work as expected. 
+
 Finally, we also need to test the integration between our GUI and methods. These tests will be run manually after all the unit tests and coded integration tests have been run and have passed, as at this point we're really just checking that the GUI communicates with the rest of the code properly.
 
 The following is a list of the manual integration tests that we expect to run: 
@@ -285,6 +295,6 @@ Also, note that some of the methods tested here may call functions from other cl
 - change hasSpotifyAccount to setUserType() because that's a more clear name
 - we also need to add more to the Spotify API class, like getUserPlaylists(), addUserPlaylist(), and probably login()
 - I don't think we need the verifyLink() method
-
+- The Guest class needs a createPlaylist() method. Or else the User class needs it, and both Member and Guest can inherit from it
 
 
