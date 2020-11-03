@@ -366,13 +366,3 @@ Also, note that some of the methods tested here may call functions from other cl
 | Spotify13 | addUserPlaylist() | Test this actually added the given playlist to the Member's Spotify account | 
 
 
-# notes as I'm doing this: 
-- shouldn't the linkAccount feature be a part of the guest class, not the member class?  
-- I feel like we should have a more explicit link between playlists/songs and the Spotify API class
-- Same thing for Member
-- change hasSpotifyAccount to setUserType() because that's a more clear name
-- we also need to add more to the Spotify API class, like getUserPlaylists(), addUserPlaylist(), and probably login()
-- I don't think we need the verifyLink() method
-- The Guest class needs a createPlaylist() method. Or else the User class needs it, and both Member and Guest can inherit from it
-
-
