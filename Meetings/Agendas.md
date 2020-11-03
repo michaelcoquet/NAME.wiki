@@ -86,3 +86,5 @@
 1. How to set up boards for tasks
 2. Standup schedule? 
 3. Pair programming stuff
+4. When should we update the Domain model + sequence diagrams? 
+5. Are we still happy about a desktop app vs web?
