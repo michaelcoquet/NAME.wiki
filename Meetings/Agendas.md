@@ -82,7 +82,7 @@
 1. Discuss pytest for our testing platform
 2. Updates on progress
 
-#### Agenda. Tuesday, November 3 (TA Meeting)
+#### Agenda. [Tuesday, November 3](/Meetings/Meeting-Minutes:-2020-11-03)  (TA Meeting)
 1. How to set up boards for tasks
 2. Standup schedule? 
 3. Pair programming stuff
