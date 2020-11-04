@@ -37,7 +37,7 @@ November 3, 2020 4:40pm on Discord
 4. Create an issue on git of what we are currently doing 
 
 # Next Meeting
-First standup is scheduled for Friday, November 6
-Next meeting is scheduled for Tuesday, November 10 at 4:40 pm
+- First standup is scheduled for Friday, November 6
+- Next meeting is scheduled for Tuesday, November 10 at 4:40 pm
 
 **Meeting Adjourned 5:08 pm**
