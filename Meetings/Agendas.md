@@ -88,3 +88,7 @@
 3. Pair programming stuff
 4. When should we update the Domain model + sequence diagrams? 
 5. Are we still happy about a desktop app vs web?
+
+#### Agenda. Tuesday, November 17  (TA Meeting)
+1. What do we want to accomplish for the presentation? 
+2. Check in on how things are going and what we need to prioritize
