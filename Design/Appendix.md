@@ -22,3 +22,7 @@ And the following additions:
 
 
 Note that we also updated our project description based on feedback from Milestone 1, and included more detail on our non-functional requirements, GUI, and storage details in the written description of our software. 
+
+
+After the Milestone due date more was added to the design the following is a list of these additions
+1. GUI State diagram added to describe the switching of gui frames as in a FSM
