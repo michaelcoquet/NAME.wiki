@@ -1,0 +1,1 @@
+![NAME_GUI_FSM](uploads/5466aea09f8b62e687ac7b5eeb21f60a/NAME_GUI_FSM.png)
