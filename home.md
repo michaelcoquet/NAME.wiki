@@ -21,6 +21,8 @@
 
 [Persistent Storage Details](../Design/Persistent-Storage-Details)
 
+[GUI State Diagram](../Design/NAME_GUI_FSM)
+
 [Appendix](../Design/Appendix)
 
 **Milestone 3: Test Plan and Code Convention:**
