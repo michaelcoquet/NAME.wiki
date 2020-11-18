@@ -21,7 +21,7 @@
 
 [Persistent Storage Details](../Design/Persistent-Storage-Details)
 
-[GUI State Diagram](../Design/NAME_GUI_FSM)
+[GUI State Diagram](../Design/GUI-FSM-DIAGRAM)
 
 [Appendix](../Design/Appendix)
 
