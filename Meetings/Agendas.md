@@ -92,3 +92,7 @@
 #### Agenda. Tuesday, November 17  (TA Meeting)
 1. What do we want to accomplish for the presentation? 
 2. Check in on how things are going and what we need to prioritize
+
+#### Agenda. Tuesday, November 24  (TA Meeting)
+1. Go over GUI demo
+2. Update on videos
