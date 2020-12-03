@@ -96,3 +96,9 @@
 #### Agenda. [Tuesday, November 24](/Meetings/Meeting-Minutes:-2020-11-24)  (TA Meeting)
 1. Go over GUI demo
 2. Update on videos
+
+#### Agenda. [Wednesday, December 2](/Meetings/Meeting-Minutes:-2020-12-02)
+1. What still needs to get done
+1. What do we need to do
+1. Updating documentation
+
