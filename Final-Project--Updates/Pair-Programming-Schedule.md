@@ -1,0 +1,31 @@
+# Pair programming schedule
+
+### Session 1
+Time: November 17, 2020 over Discord, 5:00pm – 6:00pm
+Participants: Elizabeth Reid, Ben Camplin
+Goals: 
+- Improve song similarity class
+- Design new methods for key and time signature similarity calculation
+Results: 
+- Made some small changes to the song similarity class (e.g. more meaningful variables, got rid of some hard coded values, etc.)
+- Came up with a design plan for the new methods, though we didn't fully implement these in code yet
+
+### Session 2
+Time: November 21, 2020 over Discord, 2:30pm – 5:00pm
+Participants: Elizabeth Reid, Michael Coquet
+Goals: 
+- Set up the Query class
+- Plug in some of the Query class methods to the GUI so we can do an initial song search
+Results: 
+- Fully set up the Query class with all methods (which still needed to be fully tested)
+- Added GUI functionality for the initial song search (needed to be cleaned up a bit though) 
+
+### Session 3
+Time: November 22, 2020 over Discord, 4:00pm – 5:00pm
+Participants: Elizabeth Reid, Laurence Craig Garcia
+Goals: 
+- Set up interaction between Spotify API manager and playlist class
+- Refactor Spotify API manager and song class so they aren't dependent on each other
+Results: 
+- Made some changes to the Spotify API manager and playlist class so they work together more cleanly
+- Changed some of the functionality in the playlist class, and set up the get member playlists function so that it returns our playlist objects correctly
