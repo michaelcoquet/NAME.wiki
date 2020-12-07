@@ -48,6 +48,22 @@ Add the rest once we clean up the gui buttons
 
 ### As-Built Requirements
 
+We met nearly all of our must have requirements, except for the following minor changes: 
+
+- We got rid of the must have requirement to display information hierarchically (e.g. if they selected the tempo filter, sort through all the songs they entered and then organize how the songs are displayed based on their tempo). We didn't feel like this was actually a very useful feature, and probably would be more confusing then beneficial. 
+- Similarly, we did not implement any song reductions before hand in the similar song search (e.g. if the user selected tempo as the filter, first narrow down the songs in the list that have a similar tempo and then search only based on those songs). Again, we felt like this feature wasn't very beneficial and somewhat deceptive, since then not all of the entered songs would technically count in the similarity search. 
+- We decided to only allow similar song searches from existing Spotify playlists, not frequently played songs. This was simply due to time constraints, and could theoretically be implemented in the future
+- Our goal of songs returned under 2 minutes was almost met: in some cases this is true, but it is not guaranteed. However, we did add threading so that the user could do other things in our app while they wait for the similar song playlist to be returned
+- In terms of security, we didn't do anything in our system to add to the existing security features of Spotify and MongoDB. So to some extent things are still reasonably secure, but probably could be more secure. 
+
+We also partially added the following should have requirements: 
+- Partially implemented the friends/ group mode
+
+We did not add any could have requirements, but we did end up adding a few things not originally specified: 
+- In the song info display, also display the song's lyrics
+- In the Member listening habits display, also display the top five genres for their top songs 
+- In the similarity search, if genres can be found for the entered songs, take these into consideration so the search results are more relevant
+
 # Programmer Documentation
 
 ### Compilation Instructions
