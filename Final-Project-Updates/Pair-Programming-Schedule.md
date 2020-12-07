@@ -29,3 +29,13 @@ Goals:
 Results: 
 - Made some changes to the Spotify API manager and playlist class so they work together more cleanly
 - Changed some of the functionality in the playlist class, and set up the get member playlists function so that it returns our playlist objects correctly
+
+### Session 4
+Time: November 26, 2020 over Discord, 5:00pm – 6:00pm
+Participants: Ben Camplin, Michael Coquet
+Goals: 
+- Set up the similarity search class
+- Connect up the similarity search and sim score functionality with the GUI frontend
+Results:
+- Got the search plugged in to the GUI
+- Got the similarity score analysis backend plugged into the frontend 
