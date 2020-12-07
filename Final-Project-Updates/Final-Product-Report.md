@@ -2,6 +2,14 @@
 
 ### As-Built Product Description
 
+**NAME (Nearly Analogous Music Engine)** is a piece of software to compare and discover new songs using the Spotify API. **NAME** helps the user find other similar songs to the ones they are interested in, as well as detailed info about their favorite songs. We feel that Spotify's current "radio" system is sorely lacking, and wanted to provide a better way to find lists of songs which are similar in various aspects (key, tempo, valence, energy, etc.) and provide the user with a more in-depth way to unearth new tunes. Our project is accessible to anyone who is interested in learning more about their musical taste and the qualities of the songs they are interested in, whether or not they have a Spotify account already. Therefore, our project is targeted towards anyone who wants a more transparent way to explore and discover new music.
+
+**NAME** provides users with a platform to learn more about the songs they like, and have precise control over how they can discover new songs. With an easy to use GUI and an understandable feature set, users can quickly start exploring their musical taste. The driving force behind **NAME** is its commitment to user-driven control: Spotify's current song recommendation system provides users with no insight into how the music they are interested in is related to the songs Spotify recommends. From our app, users can search for new similar song lists by selecting specific filters (tempo, key, energy), and they can visualize the results and compare how similar the new songs are with our compare songs feature. Users can also search for more detailed information about particular songs they are interested in, and can get back song lyrics from the Genius API as well. 
+
+Users don't need to have a Spotify account to use these features, but if they want, they can link an existing Spotify account through our app, which provides even more ways to learn about their musical taste. Once an account has been linked, users can retrieve information about their existing Spotify playlists (such as detailed song information for each song and an overall similarity score), as well as learn about their listening habits on Spotify, including their most recently played tracks, top tracks, top artists, and top five genres. Users can also generate new similar playlists from existing Spotify playlists, and save the new playlists they create to their Spotify account. 
+
+If we get it done, write about group stuff here. 
+
 ### Usage Instructions
 
 To start our program, run the name.py file from the command line. This will open up the GUI to the home page: 
