@@ -4,6 +4,48 @@
 
 ### Usage Instructions
 
+To start our program, run the name.py file from the command line. This will open up the GUI to the home page: 
+
+![HomePageScreenshot](uploads/99d30d5e8debb3623cba81c1de2b8954/HomePageScreenshot.png)
+
+From here, you can navigate to any of the other guest features via the top row of buttons. N.A.M.E. will also go back to the home page, which is especially useful when on the Member pages. On this home page, you can add songs to create a similarity playlist: 
+
+![SelectSongScreenshot](uploads/b1fb9460ba6a3250c22d9132614e4531/SelectSongScreenshot.png)
+
+Select the desired song from Spotify to proceed. If no song matches, just select one anyway and then use the remove or remove all button to delete it and search again. At this point, you can press the find similar songs button to get back a new list of similar songs. 
+
+The compare songs page follows a similar format: 
+
+![CompareSongsScreenshot](uploads/5b307ae9c1d9a6a33da87d07068c9486/CompareSongsScreenshot.png)
+
+Enter at least two songs, and click the get stats button to go to this page that displays the similarity score and song stats for the entered songs: 
+
+![CompareSongsResultScreenshot](uploads/235a575fb5d5150014207395b1baedaf/CompareSongsResultScreenshot.png)
+
+To leave this screen, either press start over or N.A.M.E. to return to the create playlist home screen. 
+
+For the get song info page, again enter a song in the search bar and select one of the songs that appears in the popup: 
+
+![GetSongInfoScreenshot](uploads/b389da9e65c17a6904f8cead4b7ca7a2/GetSongInfoScreenshot.png)
+
+After selecting a song, the following page will be displayed: 
+
+![GetSongInfoResultsScreenshot](uploads/d80d0549ef03c67907a87947beaf881f/GetSongInfoResultsScreenshot.png)
+
+Either press the start over button to clear the search and return to the previous page, or simply use the search bar to type in a new song to get its song info. 
+
+To link a Spotify account, click on the login button. Once the account has been linked, the button will change to the My Account menu: 
+
+![MemberMenuScreenshot](uploads/64089097fd0c00d87d8fd1f803869268/MemberMenuScreenshot.png)
+
+From here, you can navigate to the member home page or the group pages, as well as get your sharable account id to share with others so they can add you to groups. 
+
+![MemberMenuScreenshot](uploads/2bb1117b82ea8257f035fbc56b970d01/MemberMenuScreenshot.png)
+
+This is the member home page. From here you can see any songs searched for or playlists created from the guest pages initially, unless you have already created a new playlist from your Spotify playlists. To do that, click on the all playlists button, which will display a list of all your Spotify playlists: 
+
+Add the rest once we clean up the gui buttons
+
 ### As-Built Requirements
 
 # Programmer Documentation
