@@ -55,78 +55,7 @@ Initially we had planned to mock out API calls as well as calls to methods from 
 
 The following is a list of all the automated tests for our app: 
 
-### Query + Spotify API and Genius API 
 
-| Test ID | Method | Description |
-| --- | --- | --- |
-| IntQuery08 | searchQuery() | Run searchQuery, which should call the getSongID() and search() methods from the Spotify and Genius API classes respectively. Should have the same expected result as the unit test for  Query08 |
-| IntQuery09 | searchQuery() | Same as Query09, but without mocks for getSongID() and search() | 
-
-### Playlist + Spotify API 
-
-| Test ID | Method | Description | 
-| --- | --- | --- | 
-| IntPlaylist01 | getSongs() | If the selected playlist is a Member's Spotify playlist, actually call the appropriate methods from the Spotify API class to get the list of songs back, and run as in the Playlist01 test |
-| IntPlaylist02 | getSongs() | Same as Playlist02, but actually calling the methods from the Spotify API class | 
-| IntPlaylist12 | getSongFeatures() | Same as Playlist12, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API on each song in the playlist | 
-| IntPlaylist13 | getSongSimilarity() | Same as Playlist13, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API class | 
-| IntPlaylist14 | getSongSimilarity() | Same as Playlist14, but actually call songAudioFeatures()/songAudioAnalysis() from the Spotify API class |
-
-### Song + SongDetails 
-
-| Test ID | Method | Description | 
-| --- | --- | --- | 
-| IntSong02 | getSongDetails() | Same as Song02, but actually call any of the necessary methods from the SongDetails class | 
-
-### SongDetails + Spotify API
-
-| Test ID | Method | Test Description |
-| --- | --- | --- |
-| IntSongDetails01 | getDuration() | Same as SongDetails01, but actually call songAudioFeatures() from the Spotify API class |
-| IntSongDetails02 | getKey() | Same as SongDetails02, but actually call songAudioFeatures() from the Spotify API class  |
-| IntSongDetails03 | getTempo() | Same as SongDetails03, but actually call songAudioFeatures() from the Spotify API class |
-| IntSongDetails04 | getSongID() | Same as SongDetails04, but actually call songAudioFeatures() from the Spotify API class |
-
-### Album + Spotify API
-
-| Test ID | Method | Test Description |
-| --- | --- | --- |
-| IntAlbum01 | getAlbumID() | Same as Album01, but actually call getAlbumID from the Spotify API class |
-| IntAlbum02 | getAlbumName() | Same as Album02, but actually call getAlbumID from the Spotify API class |
-
-### Artist + Spotify API 
-
-| Test ID | Method | Test Description |
-| --- | --- | --- |
-| IntArtist01 | getArtistID() | Same as Artist01, but actually call getArtistID from the Spotify API class |
-| IntArtist02 | getArtistName() | Same as Artist02, but actually call getArtistID from the Spotify API class |
-
-### Member + Spotify API
-
-| Test ID | Method | Test Description | 
-| --- | --- | --- | 
-| IntMember02 | getAccountID() | Same as Member02, but actually call getUserID() from the Spotify API class |
-| IntMember04 | getPlaylist() | Same as Member04, but actually call getUserPlaylist() from the Spotify API class |
-| IntMember05 | getPlaylist() | Same as Member05, but actually call getUserPlaylist() from the Spotify API class |
-| IntMember06 | getListeningHabits() | Same as Member06, but actually call the relevant methods from the Spotify API class |
-| IntMember07 | getListeningHabits() | Same as Member07, but actually call the relevant methods from the Spotify API class |
-
-### Group + Spotify API
-
-| Test ID | Method | Description | 
-| --- | --- | --- | 
-| IntGroup07 | getGroupHabits() | Same as Group07, but actually call the relevant methods from the Spotify API class |
-| IntGroup08 | getGroupHabits() | Same as Group08, but actually call the relevant methods from the Spotify API class |
-| IntGroup17 | analyzeGroupHabits() | Same as Group 17, but actually call the relevant methods from the Spotify API class |
-
-### Lyrics + Genius API 
-
-| Test ID | Method | Description |
-| --- | --- | --- |
-| IntLyrics01 | getLyrics() | Same as Lyrics01, but actually call search() from the Genius API |
-| IntLyrics02 | getLyrics() | Same as Lyrics02, but actually call search() from the Genius API |
-
-We will also need integration tests for more complicated methods/ actions, i.e. for methods that require multiple different classes to work or for actions that would require the user to interact with multiple different classes. 
 
 The following is a list of these more complicated integration tests that we expect to run: 
 
@@ -204,15 +133,15 @@ Also, note that some of the methods tested here may call functions from other cl
 
 | Test ID | Method | Test Description |
 | --- | --- | --- |
-| Query01 | getQuery() | Check if the method passes when valid input is entered |
-| Query02 | getQuery() | Check if the method fails or responds appropriately when invalid input is entered |
-| Query03 | setFilters() | Check that the filter list is not updated when no filters are selected |
-| Query04 | setFilters() | Check if the filter list is updated correctly when one filter is selected |
-| Query05 | setFilters() | Check if the filter list is updated correctly when multiple filters are selected |
-| Query06 | setFilters() | Check if the filter list is updated correctly when one filter is deselected | 
-| Query07 | setFilters() | Check if the filter list is updated correctly when multiple filters are deselcted |
-| Query08 | searchQuery() | Check if the search returns expected results given valid input |
-| Query09 | searchQuery() | Check if the search fails or returns an appropriate error message for invalid input |
+| Query03 | update_filter_list() | Check that the filter list is not updated when no filters are selected |
+| Query04 | update_filter_list() | Check if the filter list is updated correctly when one filter is selected |
+| Query05 | update_filter_list() | Check if the filter list is updated correctly when multiple filters are selected |
+| Query06 | update_filter_list() | Check if the filter list is updated correctly when one filter is deselected | 
+| Query07 | update_filter_list() | Check if the filter list is updated correctly when multiple filters are deselcted |
+| Query08 | search_single_song() | Check if the search returns expected results given valid input |
+| Query09 | search_single_song() | Check if the search fails or returns an appropriate error message for invalid input |
+| Query10 | get_song_info() | Tests that the query returns song info for the specified filters in the filter list | 
+| Query11 | get_similarity_score() | Tests that the method returns a similarity score between 0 and 1 for different numbers of filters | 
 
 ### Tests for Playlist class
 
@@ -245,10 +174,7 @@ Also, note that some of the methods tested here may call functions from other cl
 
 | Test ID | Method | Test Description |
 | --- | --- | --- |
-| SongDetails01 | getDuration() | Check if method is returning the correct duration of the given song |
-| SongDetails02 | getKey() | Check if the method is returning the correct key of the given song |
-| SongDetails03 | getTempo() | Check if the method is returning the correct tempo of the given song |
-| SongDetails04 | getSongID() | Check if the method is returning the correct id of the given song |
+| SongDetails01 - SongDetails013| checks attributes directly | Checks that the song details object stores all the expected values correctly. Each test id would correspond to each individual attribute we store, but basically it's all the same test | 
 
 ### Tests for Album class
 
@@ -324,18 +250,18 @@ Also, note that some of the methods tested here may call functions from other cl
 
 | Test ID | Method | Test Description | 
 | --- | --- | --- | 
-| Spotify01 | getSongID() | Given a valid song, check this returns the correct song ID | 
-| Spotify02 | getSongID() | Given invalid input, check this returns None | 
-| Spotify03 | getArtistID() | Given a valid artist, check this returns the correct artist ID | 
-| Spotify04 | getArtistID() | Given invalid input, check this returns None |
-| Spotify05 | getAlbumID() | Given a valid album, check this returns the correct album ID | 
-| Spotify06 | getAlbumID() | Given invalid input, check this returns None | 
-| Spotify07 | getUserID() | Check this returns the current Member user ID | 
-| Spotify08 | getUserID() | If a Guest, check this returns None | 
-| Spotify09 | songAudioFeatures() | Check this returns a json formatted list of audio features for a given song ID | 
-| Spotify10 | songAudioAnalysis() | Check this returns a json formatted list of audio analysis results for a given song ID | 
-| Spotify11 | getUserPlaylists() | Check this returns a list of all the Member's Spotify playlists | 
-| Spotify12 | getUserPlaylists() | Check this returns None when the Member has no playlists | 
-| Spotify13 | addUserPlaylist() | Test this actually added the given playlist to the Member's Spotify account | 
-
+| Spotify03 | get_artist() | Given a valid artist id, check this returns the correct artist object| 
+| Spotify05 | get_album() | Given a valid album id, check this returns the correct album object |  
+| Spotify07 | get_user_id() | Check this returns the current Member user ID | 
+| Spotify08 | get_user_id() | If a Guest, check this returns None | 
+| Spotify11 | get_member_playlists() | Check this returns a list of all the Member's Spotify playlists | 
+| Spotify13 | add_member_playlist() | Test this actually added the given playlist to the Member's Spotify account | 
+| Spotify14 | link_spotify_account() | Tests that we can get back spotify credentials when a user tries to link their account | 
+| Spotify15 | search_songs() | Tests that the method returns an empty list for the found songs when Spotify couldn't find any results. Has some subtests for when the user has linked their account or not | 
+| Spotify16 | search_songs() | Tests that the method returns a non-empty list of songs when Spotify should have been able to find the songs. Also has some subtests for logged in/ not logged in users | 
+| Spotify18 | get_recently_played_songs() | Tests that the method returns a list of recently played songs as song objects | 
+| Spotify19 | get_top_songs() | Tests that the method returns a list of top songs as song objects | 
+| Spotify20 | refresh_auth_token() | Tests that the authorization still works correctly after the auth token has been refreshed | 
+| Spotify21 | get_top_artists() | Since our testing account was too new to have a list of top artists, this tests that it returns an empty list when no artists are found. Manual tests were done for other accounts to make sure it works when there are top artists |
+| Spotify22 | get_song_genres() | Tests that song genres are returned back as a list of strings, and that the results are reasonable | 
 
