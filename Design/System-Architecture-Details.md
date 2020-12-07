@@ -19,3 +19,10 @@ The ***Persistent Storage*** is where member and group information is stored. Me
 ## UML Component Diagrams
 <!--- ![ComponentDiagram3](uploads/6fd876afa98e0737be24d2ba1052c6e6/ComponentDiagram3.PNG) --->
 ![ComponentDiagram4](uploads/02ba7f6701e30a897fb626ac65ad37db/ComponentDiagram4.PNG)
+
+## Updated diagrams
+
+Many changes to our project's components were made which necessitated an update to the component diagram. The separate Guest and Member interfaces were merged into a single User interface as there was no longer a necessity to distinguish between the two. A GUI was added which the user uses to interface with the program. The compare lyrics component was removed as it was decided the feature would be removed for the sake of time and it was not necessary for comparing songs in the end. A secondary diagram was made to show how the program interacts with other components over the internet. We changed out persistant storage component from a local JSON file to an online solutution using MongoDB.
+
+![newDiagram](uploads/3e6afbd501751b005c92800ebd43d435/newDiagram.PNG)
+![serverDiagram](uploads/9634a934f357969f467dcde30c1f3263/serverDiagram.PNG)
