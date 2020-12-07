@@ -76,6 +76,16 @@ We did not add any could have requirements, but we did end up adding a few thing
 
 ### Compilation Instructions
 
+For instructions on how to build and run our app, see the [README](https://git.cs.usask.ca/CMPT370-01-2020/group5/-/blob/master/README.md)
+
+We used the following third party libraries: 
+
+- [spotipy](https://spotipy.readthedocs.io/en/2.16.1/) version 2.16.1. This was used to access the [Spotify Web API](https://developer.spotify.com/documentation/web-api/). 
+- [lyricsgenius](https://pypi.org/project/lyricsgenius/) version 2.0.2. This was used to access the [Genius API](https://docs.genius.com/). 
+- [numpy](https://numpy.org/) version 1.19.3. This was used to help with our similarity score calculations.
+- [pymongo](https://pymongo.readthedocs.io/en/stable/) version 3.11.2. This was used so we could set up a database with [MongoDB](https://www.mongodb.com/)
+- [dnspython](https://www.dnspython.org/) version 2.0.0. This module was required to use pymongo. 
+
 ### Testing Documentation and Instructions
 
 For instructions on running our automated tests, see [our testing README](https://git.cs.usask.ca/CMPT370-01-2020/group5/-/blob/master/name/testing/README.md)
