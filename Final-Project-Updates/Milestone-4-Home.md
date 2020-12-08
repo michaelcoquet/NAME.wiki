@@ -10,6 +10,8 @@
 
 [Domain Model](../Final-Project-Updates/Update-Domain-Model)
 
+[Interaction Diagrams](../Final-Project-Updates/Updated-Interaction-Diagrams)
+
 ### Pair Programming
 [Pair Programming Schedule](../Final-Project-Updates/Pair-Programming-Schedule)
 
