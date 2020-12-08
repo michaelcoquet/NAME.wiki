@@ -48,11 +48,40 @@ To link a Spotify account, click on the login button. Once the account has been 
 
 From here, you can navigate to the member home page or the group pages, as well as get your sharable account id to share with others so they can add you to groups. 
 
-![MemberMenuScreenshot](uploads/2bb1117b82ea8257f035fbc56b970d01/MemberMenuScreenshot.png)
+![MemberHomeScreenshot](uploads/6b89fe8b9cdda9cfb0d06c74e8e585c7/MemberHomeScreenshot.png)
 
-This is the member home page. From here you can see any songs searched for or playlists created from the guest pages initially, unless you have already created a new playlist from your Spotify playlists. To do that, click on the all playlists button, which will display a list of all your Spotify playlists: 
+This is the member home page. From here you can see any songs searched for or playlists created from the guest pages initially, unless you have already created a new playlist from your Spotify playlists. By selecting one of the existing songs and clicking get song info, song information can also be returned from this page. Playlists generated to this page can also be saved directly to spotify. Any existing playlist can be edited by clicking the edit button, which will take you to this screen: 
 
-Add the rest once we clean up the gui buttons
+![MemberEditPlaylistScreenshot](uploads/6b9379d7ec6c965fae1a6a9b40fdedd2/MemberEditPlaylistScreenshot.png)
+
+From here a similar playlist can be generated, and songs can be added or removed. 
+
+Similar songs can also be generated from existing Spotify playlists. To do that, from the Member home page navigate to all playlists: 
+
+![AllPlaylistsScreenshot](uploads/f48ad87beca82c37bff8b6dd52dccc07/AllPlaylistsScreenshot.png)
+
+Select one of the playlists (it will highlight in blue) and then similar songs can be generated via the find similar songs to this playlist button. Alternatively, you can get song details and playlist similarity by clicking the playlist similarity analysis button. 
+
+To save a created playlist to Spotify, on the Member home page click save to Spotify, and the following page will pop up: 
+
+![SaveToSpotifyScreenshot](uploads/89d79009d88e20e85147d9d46fc655b2/SaveToSpotifyScreenshot.png)
+
+Here you can name the playlist and save it to your Spotify account. 
+
+Finally, when logged in you can access the Groups:
+
+![GroupMenu](uploads/787ddc58689308f15733e999b4e9b5c8/GroupMenu.png)
+
+Existing groups may be selected, or a new group may be created. After clicking create group, the following page will be displayed where you can add members via their Spotify id's and change the name of the group.
+
+![CreateGroupScreenshot](uploads/cb80fd2fea179aad9046c76468cb289c/CreateGroupScreenshot.png)
+
+After the group has been created, you will be taken to that group's home page: 
+
+![SelectedGroupScreenshot](uploads/3ed44aa67fc69723ed2f372362681896/SelectedGroupScreenshot.png)
+
+To edit the existing playlist, click edit playlist. To edit the group details, click edit group (from here members can be added or removed, and the group name changed). To view all the existing playlists for the group, click on working playlist. Finally, to create a new playlist click on new playlist. This can then optionally be saved to the group playlists via the save to group button on the group home page. 
+
 
 ### As-Built Requirements
 
