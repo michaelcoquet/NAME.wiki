@@ -5,3 +5,5 @@ The majority of our storyboards actually matched our final design very closely a
 ![UpdatedGroup2](uploads/f0a16a36da5301fc15040d1ef08ffba5/UpdatedGroup2.png)
 
 ![UpdatedGroup3](uploads/13297427db94e73dadec7dbb1dc412ea/UpdatedGroup3.png)
+
+We implemented the group features with very little time before the deadline, so we weren't able to refine things as much as we would have liked. This is the main reason for the design change, since we weren't able to implement some of our original features.
