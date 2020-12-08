@@ -1,6 +1,10 @@
+### Final Report
+
+[Final Product Report](../Final-Project-Updates/Final-Product-Report)
+
 ### Updated Design Documents
 
-links here
+[Test Documentation](../Final-Project-Updates/Test-Documentation)
 
 ### Pair Programming
 [Pair Programming Schedule](../Final-Project-Updates/Pair-Programming-Schedule)
