@@ -94,7 +94,7 @@ We met nearly all of our must have requirements, except for the following minor 
 - In terms of security, we didn't do anything in our system to add to the existing security features of Spotify and MongoDB. So to some extent things are still reasonably secure, but probably could be more secure. 
 
 We also partially added the following should have requirements: 
-- Partially implemented the friends/ group mode
+- Partially implemented the friends/ group mode (groups can be created and edited and friends can share playlists they build over the groups, but no information about the groups' listening habits are displayed) 
 
 We did not add any could have requirements, but we did end up adding a few things not originally specified: 
 - In the song info display, also display the song's lyrics
