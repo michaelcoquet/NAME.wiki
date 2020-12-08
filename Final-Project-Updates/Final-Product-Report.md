@@ -113,7 +113,7 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 #### Changes from Milestone 2
 
-Changes to the original Milestone 2 deliverables are discussed and shown on their respective pages linked below. Storyboards are unchanges from their original design.
+Changes to the original Milestone 2 deliverables are discussed and shown on their respective pages linked below. Storyboards are unchanged from their original design.
 
 [Updated System Architecture Details and Component Diagrams](../Final-Project-Updates/Updated-System-Architecture-Details)
 
