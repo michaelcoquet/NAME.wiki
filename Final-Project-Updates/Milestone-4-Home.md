@@ -6,6 +6,8 @@
 
 [Test Documentation](../Final-Project-Updates/Test-Documentation)
 
+[System Architecture and Component Diagrams](../Final-Project-Updates/Updated-System-Architecture-Details)
+
 ### Pair Programming
 [Pair Programming Schedule](../Final-Project-Updates/Pair-Programming-Schedule)
 
