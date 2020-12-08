@@ -31,6 +31,10 @@
 
 [Code Convention](../Test-Plan-and-Code-Convention/Code-Convention)
 
+**Milestone 4: Final Project:**
+
+[Milestone 4 Home](../Final-Project-Updates/Milestone-4-Home)
+
 **Meetings:**
 
 [Agenda Log](../Meetings/Agendas)
