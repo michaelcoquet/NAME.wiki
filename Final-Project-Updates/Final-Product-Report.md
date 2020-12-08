@@ -8,7 +8,7 @@
 
 Users don't need to have a Spotify account to use these features, but if they want, they can link an existing Spotify account through our app, which provides even more ways to learn about their musical taste. Once an account has been linked, users can retrieve information about their existing Spotify playlists (such as detailed song information for each song and an overall similarity score), as well as learn about their listening habits on Spotify, including their most recently played tracks, top tracks, top artists, and top five genres. Users can also generate new similar playlists from existing Spotify playlists, and save the new playlists they create to their Spotify account. 
 
-If we get it done, write about group stuff here. 
+Users who have logged into Spotify through our app also have the option to create groups and add their friends (assuming their friends have also allowed our app access to their Spotify accounts). In these groups, users can add new playlists that can be accessed by all group members, thus providing a way to build and share playlists together.  
 
 ### Usage Instructions
 
