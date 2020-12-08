@@ -1,8 +1,8 @@
-## Domain Model
+![backend_domain_model](uploads/9ae9c9170cf52a5828a377243950a08d/backend_domain_model.jpeg)## Domain Model
 
 We have applied changes to our domain model. From rewriting the classes’ methods and attributes to adding new classes and deleting old classes. Our team decided to just make a single class for the User, deleting the Member and Guest classes, because we thought that it is kind of redundant having both classes and easier if we just put them together in one class. There are also new classes that we have added. The PersistentStorage, TemporaryStorage, SongSimilarity, CheckingSongSimilarity, and GUI classes. The PersistentStorage class was supposed to be included at our first diagram, but our team completely forgot about it on the 2nd Milestone. The PersistentStorage class is responsible for communicating with our chosen database, which is MongoDB. While the TemporaryStorage class is for storing generated similarity playlist into the User’s local machine. As for the Song Similarity and CheckingSongSimilarity, our team realized that it is better to have classes for comparing songs. The SongSimilarity class is responsible for the comparison of songs base on the user’s input and the CheckingSongSimilarity class acts as a wrapper class for the SongSimilarity class. We also added a GUI class into the domain model to indicate that it has a connection between the User, Query, Playlist, and PersistentStorage classes.
 
-![domain_model_updated2](uploads/433614817b854d333f5b5136f10c91f4/domain_model_updated2.png)
+![backend_domain_model](uploads/dff688b6715cdfa5b99104c6b75c4332/backend_domain_model.jpeg)
 
 A **User** is a person who uses our system. They are either a member or a guest.
 
