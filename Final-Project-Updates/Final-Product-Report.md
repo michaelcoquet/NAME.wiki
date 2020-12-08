@@ -154,3 +154,20 @@ Changes to the original Milestone 2 deliverables are discussed and shown on thei
 
 ### Known Bugs, Incomplete Features, and Workarounds
 
+- depending where the cursor is when you click the search button for a song search it can open in unreachable spots
+- you can click the login button while logging in and basically log in twice
+- the popup windows seem to popup in strangely random spots on screen
+- the logout button doesnt log you out on spotify.com if you wanted to switch accounts you'd have to go to spotify.com and click sign out
+- if you push the menu button and keep it open while logging it you'll get blank menu items
+- you can delete the owner of the group
+- the managing of the groups is very primitive and untested and very likely doesnt track the members properly
+- You need to close the app and reopen it to have a newly created group show up in the group home page
+- The working playlist option no longer shows up in the playlist select dropdown on a group home page this was needed to save new playlists to a group entry in mongodb
+- The edit group page will save a new entry to the database when save instead of overwritting the old entry which will make unnecessary entries in our database
+- pushing the remove/remove all button wont actually remove them from the group member list in the database see previous known issue
+- the done button on the edit group playlist page returns to the previous page as normal until a similar song search is completed then it wont return to the previous page anymore
+- occasional 404 printouts which dont actually break the search
+- deleting members from the group doesnt seem to do anything
+- there is never any check done to see whether a member of a group is the owner or not, since only the owner should have priviledge to invite/remove members to the group
+- declining an invitation should remove the invitee from the invite list so they dont get invited again
+
