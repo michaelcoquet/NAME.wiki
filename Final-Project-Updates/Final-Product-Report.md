@@ -156,20 +156,39 @@ Changes to the original Milestone 2 deliverables are discussed and shown on thei
 
 ### Known Bugs, Incomplete Features, and Workarounds
 
+bug reports:
+
 - depending where the cursor is when you click the search button for a song search it can open in unreachable spots
+    	workaround: do calculations when you open the popup to make sure it wont be hidden of screen
 - you can click the login button while logging in and basically log in twice
+    	workaround: disable the login button until the login thread returns
 - the popup windows seem to popup in strangely random spots on screen
+    	workaround: use the same mechanism to make the popups open on the curson unless your close to the edge of the screen 
 - the logout button doesnt log you out on spotify.com if you wanted to switch accounts you'd have to go to spotify.com and click sign out
+    	workaround: unknown, there must be some way to do this in the spotify API but we were unable to find the solution
 - if you push the menu button and keep it open while logging it you'll get blank menu items
+	workaround: same as second known issue
 - you can delete the owner of the group
+	workaround: this will require refactoring persistent_storage.py to store the members better
 - the managing of the groups is very primitive and untested and very likely doesnt track the members properly
+	workaround: same as previous
 - You need to close the app and reopen it to have a newly created group show up in the group home page
+	workaround: unknown, the group must be added to both the list of users group and dropdown items after creating but it seems to be very difficult to find where this happens
 - The working playlist option no longer shows up in the playlist select dropdown on a group home page this was needed to save new playlists to a group entry in mongodb
+	workaround: figure out how to properly use tkinter optionmenu widgets
 - The edit group page will save a new entry to the database when save instead of overwritting the old entry which will make unnecessary entries in our database
+	workaround: again with a refactor/redesign of the persistent_storage.py class would solve these issues. Basically do a check in mongodb for the given group, return that group replace the data and overwrite that entry in mongodb
 - pushing the remove/remove all button wont actually remove them from the group member list in the database see previous known issue
+	workaround: this is the exact same problem as above just manifested differently the persistent_storage was decided to use mongodb in the last couple days before due date so another week would have had this section polished
 - the done button on the edit group playlist page returns to the previous page as normal until a similar song search is completed then it wont return to the previous page anymore
+	workaround: this is a strange bug that has been very difficult to track down
 - occasional 404 printouts which dont actually break the search
+	workaround: does this really need a workaround?
 - deleting members from the group doesnt seem to do anything
+	workaroud: again a refactor/redesign of the storing/retrieving of group information from mongodb would likely solve most of the group issues
 - there is never any check done to see whether a member of a group is the owner or not, since only the owner should have priviledge to invite/remove members to the group
+	workaround: as soon as a user enters the group edit screen you check the group owner id from mongdb against the current users id and dont allow them only read priviledge here
 - declining an invitation should remove the invitee from the invite list so they dont get invited again
+	workaround: finish the function in name_frame.py
+
 
