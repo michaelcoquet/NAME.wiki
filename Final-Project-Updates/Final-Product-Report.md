@@ -116,16 +116,15 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 **Domain Model**: Several classes had to be added to the Domain Model. A GUI class was added as the original model was designed before we decided to add a GUI interface. The former Member() and Guest() classes were merged into a single User() class. It no longer made sense to have Members and Guests separate with how the User was implemented by the GUI. A class for calculating the song similarity was created, SongSimiliarty(), as the process to calculate the similarity was much more complicated than initially planned. A helper class, CheckingSongSimilarity(), was also created to aid in this function. A class for persistent storage was created. This change was necessary as we completely revamped how our storage would work and managing all the group storage features was a complicated issue.
 
-
 **System Architecture Details**: With the addition of a GUI implemented using TKinter, a Event-Based system architecture was incorporated into our program to handle the GUI. The backend classes remained designed in an Object-Oriented programming style. 
 
 **Component Diagrams**: Changes to the component diagram reflect the same changes made to the Domain Model. With the merging of the Guest and Member roles into a Single User it was no longer necessary to have two separate interface components. A new component to represent the GUI interface was added, as when the original diagram was made we were not planning on having a GUI yet. The compare lyrics component was removed as this feature was dropped in order to save time. A secondary diagram was made to show how the program interacts with other components over the internet.
 
-**Persistent Storage Details**: 
+**Persistent Storage Details**: The persistent storage system was completely revamped. It would have been nearly impossible to implement our group features using a local JSON file so instead it was decided to pursue an online database solution. We went with MongoDB to implement our database as it was relatively simple to set up and fulfilled its role adequately.
 
-**Sequence Diagrams**:
+**Sequence Diagrams**: All sequence diagrams were remade and expanded upon. The initial diagrams were lacking and changes based on feedback from Milestone 2 were incorporated to make them better and more clear. Changes were also necessary to accomodate the updates to our program flow with the incorporation of a GUI.
 
-**Storyboards**: 
+**Storyboards**: No changes to the Storyboards were deemed necessary. 
 
 
 ### Known Bugs, Incomplete Features, and Workarounds
