@@ -8,6 +8,8 @@
 
 [System Architecture and Component Diagrams](../Final-Project-Updates/Updated-System-Architecture-Details)
 
+[Domain Model](../Final-Project-Updates/Update-Domain-Model)
+
 ### Pair Programming
 [Pair Programming Schedule](../Final-Project-Updates/Pair-Programming-Schedule)
 
