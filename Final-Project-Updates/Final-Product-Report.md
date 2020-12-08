@@ -142,7 +142,7 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 #### Changes from Milestone 2
 
-Changes to the original Milestone 2 deliverables are discussed and shown on their respective pages linked below. Storyboards are unchanged from their original design.
+Changes to the original Milestone 2 deliverables are discussed and shown on their respective pages linked below.
 
 [Updated System Architecture Details and Component Diagrams](../Final-Project-Updates/Updated-System-Architecture-Details)
 
@@ -151,6 +151,8 @@ Changes to the original Milestone 2 deliverables are discussed and shown on thei
 [Updated Sequence Diagrams](../Final-Project-Updates/Updated-Interaction-Diagrams)
 
 [Updated Persistent Storage Details](../Final-Project-Updates/Updated-Persistent-Storage-Details)
+
+[Updated Storyboards](../Final-Project-Updates/Updated-Storyboards)
 
 ### Known Bugs, Incomplete Features, and Workarounds
 
