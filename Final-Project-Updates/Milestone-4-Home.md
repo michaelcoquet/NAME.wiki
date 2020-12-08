@@ -12,6 +12,8 @@
 
 [Interaction Diagrams](../Final-Project-Updates/Updated-Interaction-Diagrams)
 
+[Storyboards](../Final-Project-Updates/Updated-Storyboards)
+
 [Persistent Storage Details](../Final-Project-Updates/Updated-Persistent-Storage-Details)
 
 ### Pair Programming
