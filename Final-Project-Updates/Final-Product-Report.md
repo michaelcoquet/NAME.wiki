@@ -237,6 +237,22 @@ mongdb against the current users id and dont allow them only read priviledge her
 
   - workaround: finish the function in name_frame.py
 
+- once groups are created, they cant be deleted
+
+ - workaround: none for now, this just didn't get implemented
+
+- there is a small chance that obscure songs or a list of obscure songs that aren't very similar will take an unreasonable amount of time to complete a similarity song search. This likely happens when Spotify can't find any genre info about the songs. 
+
+ - currently if this happens, just close the app and start it up again. In the future we would improve the similarity search so that this doesn't happen
+
+- occasionally the Genius API will return lyrics in a weird format (not lyrics at all, but other data). Again, this tends to happen with obscure songs
+
+ - currently no workaround for this is known 
+
+Summary: 
+
+In general, most of our bugs were for the group feature, which is something that we didn't get to fully implement as we wanted. This is simply due to time constraints, and most of the bugs should be fixable in the future. To avoid most of these bugs, just be careful when using the group features, and restarting the app should generally solve most problems.
+
 
 
 
