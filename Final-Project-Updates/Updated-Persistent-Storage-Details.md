@@ -1,5 +1,7 @@
 ## Persistent Storage Details
 
+*In Milestone 2, we believed we could save any necessary persistent storage locally in a JSON file. However, because of the addition of the group feature and the realization that information would have to be passed from user to user, we decided to set up a database. We set one up with mongodb, and it is working quite well, with very few hiccups.*
+
 **Guests**: For our guests, which are users who are not logged into Spotify, we made the decision to save their songs that they generated via similarity score to a text file locally on their computer. The class to achieve this is set up, unfortunately, we have not had the opportunity to attach this functionality to our GUI, so it is a known bug.
 
 **Members**: As previously mentioned, Members are users who have logged into Spotify. They have access to the last playlist they created before logging out of the app. They also have the ability to save any playlists they choose to their Spotify account. Saving to a member's Spotify account only requires they be logged in, so nothing has to get entered into persistent storage. However, we must save the current playlist in persistent storage every time they create a new playlist. We have the backend class to achieve this set up, but it is also not attached to our GUI, so it is a known bug. Either way, a member is set up in persistent storage thusly:
