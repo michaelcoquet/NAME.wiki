@@ -235,7 +235,7 @@ mongdb against the current users id and dont allow them only read priviledge her
 
 - declining an invitation should remove the invitee from the invite list so they dont get invited again
 
-# workaround: finish the function in name_frame.py
+workaround: finish the function in name_frame.py
 
 
 
