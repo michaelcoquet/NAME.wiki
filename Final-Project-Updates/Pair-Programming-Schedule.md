@@ -31,6 +31,16 @@ Results:
 - Changed some of the functionality in the playlist class, and set up the get member playlists function so that it returns our playlist objects correctly
 
 ### Session 4
+Time: November 23, 2020 over Discord, 4:00pm – 5:00pm
+Participants: Elizabeth Reid, Michael Coquet
+Goals: 
+- Go over tests for the Query class
+- Clean up the initial code we put into the GUI for similarity searches
+Results: 
+- Fixed a couple of small things in the Query class
+- Improved the overall look of the similarity search results
+
+### Session 5
 Time: November 26, 2020 over Discord, 5:00pm – 6:00pm
 Participants: Ben Camplin, Michael Coquet
 Goals: 
@@ -39,3 +49,5 @@ Goals:
 Results:
 - Got the search plugged in to the GUI
 - Got the similarity score analysis backend plugged into the frontend 
+
+Notes: We had trouble scheduling the other pair programming sessions due to the online environment, plus there were some issues with internet lag making it nearly impossible to view each other's screens actively. Therefore, a lot of our collaborative work happened over our Discord chat in a more informal setting, especially in the last week leading up to our final project deadline. 
