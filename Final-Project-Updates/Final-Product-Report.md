@@ -134,5 +134,7 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 [Updated Sequence Diagrams](../Final-Project-Updates/Updated-Interaction-Diagrams)
 
+[Updated Persistent Storage Details](../Final-Project-Updates/Updated-Persistent-Storage-Details)
+
 ### Known Bugs, Incomplete Features, and Workarounds
 
