@@ -111,5 +111,14 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 ### As-Built-Design
 
+#### Changes from Milestone 2
+
+
+**Domain Model**: Several classes had to be added to the Domain Model. A GUI class was added as the original model was designed before we decided to add a GUI interface. The former Member() and Guest() classes were merged into a single User() class. It no longer made sense to have Members and Guests separate with how the User was implemented by the GUI. A class for calculating the song similarity was created, SongSimiliarty(), as the process to calculate the similarity was much more complicated than initially planned. A helper class, CheckingSongSimilarity(), was also created to aid in this function. A class for persistant storage was created. This change was necessary as we completely revamped how our storage would work and managing all the group storage features was a complicated issue.
+
+
+**System Architecture Details**: 
+
+**Component Diagrams**
 ### Known Bugs, Incomplete Features, and Workarounds
 
