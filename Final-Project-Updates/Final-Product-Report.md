@@ -130,8 +130,9 @@ We did deviate slightly from our original test plan as we added/ changed some of
 
 [Updated System Architecture Details and Component Diagrams](../Final-Project-Updates/Final-Product-Report)
 
-[Updated Domain Model](../Final-Project-Updates/Final-Product-Report)
+[Updated Domain Model](../Final-Project-Updates/Updated-Domain-Model)
 
+[Updated Sequence Diagrams](../Final-Project-Updates/(Updated-Interaction-Diagrams)
 
 ### Known Bugs, Incomplete Features, and Workarounds
 
