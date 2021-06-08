@@ -40,4 +40,3 @@ September 25, 2020 1:00pm on Discord
 Next meeting is scheduled for Sunday September 27 at 1:00 pm.
 
 **Meeting Adjourned 1:40 pm**
-
